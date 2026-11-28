@@ -201,6 +201,10 @@ O pacote de recursos `pack/config/openloader/resources/terras_partidas_ptbr/` tr
 - **Placas das estruturas:** o texto de uma placa fica gravado dentro do arquivo da estrutura, então não passa pela tradução normal. O script `tools/traduzir_placas.py` copia as estruturas que têm placa em inglês para o datapack, com o texto em português. São 74 placas em 10 estruturas, a maioria nomes de quadros do Dungeons Arise. Placas com números de quebra-cabeça e nomes próprios ficam como estão.
 - **Inventory Profiles Next:** os 192 textos que faltavam no português do mod (trocas com aldeões, configurações) estão em `tools/traducao_ajustes.json`.
 
+## Livro de feitiços não cai na morte
+
+O espaço do livro de feitiços (do Curios, criado pelo Iron's Spells) tem a regra `ALWAYS_KEEP` em `pack/config/openloader/data/terras_partidas/data/irons_spellbooks/curios/slots/spellbook.json`. Quem morre volta com o livro equipado e os feitiços dele. O resto dos itens vai para o corpo (mod Corpse), como sempre. Um livro guardado no inventário comum, fora desse espaço, cai normalmente.
+
 ## Jogar com amigos (aliança)
 
 O pacote funciona em mundo aberto para a rede (LAN) ou com host. Cada jogador ganha o seu Mestre Vellan na primeira entrada.

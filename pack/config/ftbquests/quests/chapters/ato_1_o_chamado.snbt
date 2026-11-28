@@ -216,7 +216,7 @@
 			y: 4.5d
 			icon: "irons_spellbooks:copper_spell_book"
 			shape: "diamond"
-			description: ["&6Mestre Vellan&r: \"Então você é um &5Mago&r.\"", "", "Você usa magia. Seu &flivro de feitiços&r já vem com 4 feitiços gravados, que &fnão são gastos&r: cada uso só gasta mana. O livro já chega &eequipado no espaço do livro&r: aperte &eV&r para lançar o feitiço escolhido e &eZ&r para abrir a roda de feitiços. Pergaminhos avulsos somem quando usados: grave-os no livro na &eMesa de Inscrição&r para usar sempre.", "", "&eÁrvore de habilidades:&r esta classe libera uma árvore só dela. Aperte &eK&r para abrir.", "Você ganha pontos matando monstros e &f+1 ponto a cada chefe&r derrotado.", "", "&7Para escolher esta classe, converse com o Mestre Vellan.&r"]
+			description: ["&6Mestre Vellan&r: \"Então você é um &5Mago&r.\"", "", "Você usa magia. Seu &flivro de feitiços&r já vem com 4 feitiços gravados, que &fnão são gastos&r: cada uso só gasta mana. O livro já chega &eequipado no espaço do livro&r: aperte &eV&r para lançar o feitiço escolhido e &eZ&r para abrir a roda de feitiços. Pergaminhos avulsos somem quando usados: grave-os no livro na &eMesa de Inscrição&r para usar sempre. &aO livro equipado no espaço do livro não cai quando você morre:&r você volta com os seus feitiços.", "", "&eÁrvore de habilidades:&r esta classe libera uma árvore só dela. Aperte &eK&r para abrir.", "Você ganha pontos matando monstros e &f+1 ponto a cada chefe&r derrotado.", "", "&7Para escolher esta classe, converse com o Mestre Vellan.&r"]
 			dependencies: ["7705A346645D703A"]
 			tasks: [
 				{

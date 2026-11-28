@@ -478,7 +478,8 @@ def ato1():
         ("mago", "&5Mago", 1, "irons_spellbooks:copper_spell_book",
          "Você usa magia. Seu &flivro de feitiços&r já vem com 4 feitiços gravados, que &fnão são gastos&r: cada uso só gasta mana. "
          "O livro já chega &eequipado no espaço do livro&r: aperte &eV&r para lançar o feitiço escolhido e &eZ&r para abrir a roda de feitiços. "
-         "Pergaminhos avulsos somem quando usados: grave-os no livro na &eMesa de Inscrição&r para usar sempre.",
+         "Pergaminhos avulsos somem quando usados: grave-os no livro na &eMesa de Inscrição&r para usar sempre. "
+         "&aO livro equipado no espaço do livro não cai quando você morre:&r você volta com os seus feitiços.",
          [c.r_item(livro_de_feiticos([("irons_spellbooks:firebolt", 2), ("irons_spellbooks:magic_missile", 2),
                                       ("irons_spellbooks:icicle", 1), ("irons_spellbooks:heal", 1)])),
           c.r_item("irons_spellbooks:wandering_magician_helmet"), c.r_item("irons_spellbooks:wandering_magician_chestplate"),
