@@ -30,11 +30,11 @@ hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ato_1_o_chamado.snbt"
-hash = "89d5de2c9611420868f77877d655fd7e97dc95a5b572e647e45bd456595aec5b"
+hash = "91fd2637277aff0bdfbfa8dfd3520d989f6e2ba3e123a835f0bf378adf996ecc"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ato_2_terras_selvagens.snbt"
-hash = "84777fd024b0e3bd0631efac83bd1cae68660bf67fd75a52f72c8e67a2ec4105"
+hash = "dcfae637cc1f65865d0f3888a43fc90a8670008c32fe1bcbf67cebb540548e35"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ato_3_abismo_e_fogo.snbt"
@@ -341,6 +341,26 @@ file = "config/openloader/data/terras_partidas/data/mowziesmobs/tags/worldgen/bi
 hash = "0ee75ac9e4f5bbcd3fa6ce4f54e081f57590cc6c8831cefcd1870afa88d32ba2"
 
 [[files]]
+file = "config/openloader/data/terras_partidas/data/terras_partidas/advancements/classe/assassino.json"
+hash = "22dc7b6573eb98cd2139656234635f177197919a7a8931fc7233b1fd02ce4751"
+
+[[files]]
+file = "config/openloader/data/terras_partidas/data/terras_partidas/advancements/classe/cacador.json"
+hash = "f6e578beb0bf24db8d67b229fdbfa8b6ad1cb487b009b3e153f0459746a85079"
+
+[[files]]
+file = "config/openloader/data/terras_partidas/data/terras_partidas/advancements/classe/guerreiro.json"
+hash = "4de131c1fd78c34cfbb603226f514a78d2de9fa4c154bc18614d6e7a05d0b59e"
+
+[[files]]
+file = "config/openloader/data/terras_partidas/data/terras_partidas/advancements/classe/mago.json"
+hash = "d7090545f282739a971a4053b66463fa8df6bc41d116ed833f88333eb466d6c3"
+
+[[files]]
+file = "config/openloader/data/terras_partidas/data/terras_partidas/advancements/classe/tanque.json"
+hash = "b38eea90a52afc55eb4b26257eb6f185cd40eb32b5da3f4fd472312b0a265ce6"
+
+[[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/advancements/falou_gabriel.json"
 hash = "1ee44783c63a027f2e4b7d77d7fb82ea60d0069ed619aa580527a67df188d6cb"
 
@@ -358,7 +378,7 @@ hash = "55d8689bd4789acbd2e3bb0cfba8d108727dab33f2a7224d7badf6b7d8e3a6ad"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/easy_npc/preset/humanoid/mestre_vellan.npc.snbt"
-hash = "189387c4978eaf92405ced5e484ae3f68d7a8a132f5668c380e4c1f9b3c8daa7"
+hash = "36c2fab57a083cdd852b809699132688fcd1878b5ca4aa4ee41edf9eaeaf70db"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/boas_vindas/carregar.mcfunction"
@@ -383,6 +403,46 @@ hash = "43a1bd896bdfda1389b6420cdebf9f637572b765fafdbc3bb421adaeb16bfb50"
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/chamar_vellan.mcfunction"
 hash = "b8adb0ec4feb34d0118e764ad646a1fc3cef70f43fc84694ef910259d34f31f0"
+
+[[files]]
+file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/classe/assassino.mcfunction"
+hash = "3fe61d902806ccdc07337364bbef9af3910f4abf5b23e43eeea0533fe3b6e78a"
+
+[[files]]
+file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/classe/assassino_aplicar.mcfunction"
+hash = "50fffeaf354b6bee88fa5dca17a63e45f1f04f286141b6f6d39a3ad8ff724016"
+
+[[files]]
+file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/classe/cacador.mcfunction"
+hash = "03ffe8ac5cc8aab2110d7aecab50f7dabba197209cb74b7e96ae1e75b446b1f2"
+
+[[files]]
+file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/classe/cacador_aplicar.mcfunction"
+hash = "43a7792b50e997ab5b3d233a14e43f159e5b749086e0e084713073c3a8d192c5"
+
+[[files]]
+file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/classe/guerreiro.mcfunction"
+hash = "c8df42800ffd8bd20c7f8f3c75b36337b665c1a4b24cf2c3539dde478e1d094b"
+
+[[files]]
+file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/classe/guerreiro_aplicar.mcfunction"
+hash = "c6e9d9093b3980bb6f803193ff76b1d0e687d613ba36b9e322652c86405463ac"
+
+[[files]]
+file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/classe/mago.mcfunction"
+hash = "8f31a130681b95c69ec6b25e6773dbf8511f9cf32594d0760b291f55b040d5e7"
+
+[[files]]
+file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/classe/mago_aplicar.mcfunction"
+hash = "1b7bb3f8a6b3dc177d97a4f1ea38a454fdfa484150e8111c8906ed833b5b5950"
+
+[[files]]
+file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/classe/tanque.mcfunction"
+hash = "fa8a65e3637b7f0225894f876d39608f83e7823896d2cecf3e32b630343d87fb"
+
+[[files]]
+file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/classe/tanque_aplicar.mcfunction"
+hash = "2b6618dedec8f6fe79c041d97d76a42539c2d77c542adb7f8f52a4a5e92872c0"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/gabriel/aparecer.mcfunction"
@@ -431,6 +491,22 @@ hash = "ea51aaf2f70b9969fb3a04e2de9baa3fd02b6e41e4bef4fb44066753840afad9"
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/mestre_cacador.mcfunction"
 hash = "a95b81a58d5c5a297e52dd286f2342475e40230cc00d4f7b93003b97d7c5ac22"
+
+[[files]]
+file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/ovo/ovo_agua.mcfunction"
+hash = "cb0ec7d8a66c13ce361ad59c7880294f50dea1faf80a983eff80459965ba3b36"
+
+[[files]]
+file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/ovo/ovo_floresta.mcfunction"
+hash = "fa84e078693f4699c5b68a6de713f18c2f90bd749e41b8de8ee378d420a1d004"
+
+[[files]]
+file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/ovo/ovo_fogo.mcfunction"
+hash = "3c894d30b8698b84c60355c669046404d810003899f1598de30b3e6ecf11a9dc"
+
+[[files]]
+file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/ovo/ovo_gelo.mcfunction"
+hash = "d440a63dc78ee38113b16a371f0776d06fcda9aa74eac17680f75b8ca36215ff"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/ponto_de_habilidade.mcfunction"
