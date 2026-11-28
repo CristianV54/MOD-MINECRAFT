@@ -150,7 +150,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 
 > Mestre Vellan: "Então você é um Mago."
 >
-> Você usa magia. Seu livro de feitiços já vem com 4 feitiços gravados, que não são gastos: cada uso só gasta mana. O livro já chega equipado no espaço do livro: aperte V para lançar o feitiço escolhido e Z para abrir a roda de feitiços. Pergaminhos avulsos somem quando usados: grave-os no livro na Mesa de Inscrição para usar sempre.
+> Você usa magia. Seu livro de feitiços já vem com 4 feitiços gravados, que não são gastos: cada uso só gasta mana. O livro já chega equipado no espaço do livro: aperte V para lançar o feitiço escolhido e Z para abrir a roda de feitiços. Pergaminhos avulsos somem quando usados: grave-os no livro na Mesa de Inscrição para usar sempre. O livro equipado no espaço do livro não cai quando você morre: você volta com os seus feitiços.
 >
 > Árvore de habilidades: esta classe libera uma árvore só dela. Aperte K para abrir.
 > Você ganha pontos matando monstros e +1 ponto a cada chefe derrotado.
@@ -235,14 +235,20 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Pegue a Isca Fóssil na recompensa, prepare-se e use-a (clique direito) perto do pântano quando estiver pronto para chamar a criatura.
 >
 > Equipamento recomendado: pedra ou ferro.
+>
+> Luta de perto? Os dois primeiros chefes voam. Junto com a isca vem um arco com flechas: use nos momentos em que eles estiverem longe.
 
 **Tarefa:** Estou pronto
-**Recompensas:** Isca Fóssil; Poção de Cura x2
+**Recompensas:** Isca Fóssil; Poção de Cura x2; Arco; Flecha x32
 
 ### 16. Chefe: Swampjaw  (chefe)
 **Depois de:** Algo no Pântano
 
 > Use a Isca Fóssil e derrote Swampjaw.
+>
+> Como ele luta: ele fica rodando no alto e desce num rasante para te morder.
+> • De perto (espada, adaga, lança): espere o rasante, esquive para o lado (Alt) e bata enquanto ele passa baixo. Quando ele ficar tonto depois de um ataque, bata com tudo.
+> • De longe (arco, magia): acerte enquanto ele roda no alto e se mexa para não ficar na linha do rasante.
 >
 > Recompensa especial: o livro de Ascensão Fantasma (pulo duplo no ar).
 >
@@ -278,6 +284,11 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 **Depois de:** O Sino Assombrado
 
 > Toque o Sino Assombrado (clique direito com ele na mão) para chamar o Bellringer e derrote-o.
+>
+> Como ele luta: ele flutua e dá investidas em linha reta. Com a vida baixa, entra em fúria e ataca mais rápido.
+> • De perto: fique parado esperando a investida, esquive para o lado no último segundo (Alt) e bata enquanto ele ainda está perto.
+> • De longe: use o arco ou a magia enquanto ele se prepara para a próxima investida.
+> • Na fúria, recue e beba uma poção de cura antes de voltar.
 >
 > Se morrer, o sino é gasto. A missão "Outro Sino" dá outro.
 

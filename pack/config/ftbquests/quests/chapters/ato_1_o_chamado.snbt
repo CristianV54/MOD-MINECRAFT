@@ -424,7 +424,7 @@
 			y: 4.0d
 			subtitle: "Primeiro fragmento"
 			icon: "meetyourfight:fossil_bait"
-			description: ["&6Mestre Vellan&r: \"Pescadores sumiram perto dos pântanos. Algo enorme come qualquer coisa que se move por lá... e eu sinto um fragmento do Selo dentro dele.\"", "", "Pegue a &fIsca Fóssil&r na recompensa, prepare-se e use-a (clique direito) perto do pântano quando estiver pronto para chamar a criatura.", "", "&7Equipamento recomendado: pedra ou ferro.&r"]
+			description: ["&6Mestre Vellan&r: \"Pescadores sumiram perto dos pântanos. Algo enorme come qualquer coisa que se move por lá... e eu sinto um fragmento do Selo dentro dele.\"", "", "Pegue a &fIsca Fóssil&r na recompensa, prepare-se e use-a (clique direito) perto do pântano quando estiver pronto para chamar a criatura.", "", "&7Equipamento recomendado: pedra ou ferro.&r", "", "&eLuta de perto?&r Os dois primeiros chefes voam. Junto com a isca vem um &farco&r com flechas: use nos momentos em que eles estiverem longe."]
 			dependencies: ["5557D1E7A6BCD19E"]
 			tasks: [
 				{
@@ -451,6 +451,17 @@
 					}
 					count: 2
 				}
+				{
+					id: "7AF2A59C25BADE35"
+					type: "item"
+					item: "minecraft:bow"
+				}
+				{
+					id: "69A87CF518EF7403"
+					type: "item"
+					item: "minecraft:arrow"
+					count: 32
+				}
 			]
 		}
 		{
@@ -461,7 +472,7 @@
 			icon: "meetyourfight:fossil_bait"
 			shape: "octagon"
 			size: 1.5d
-			description: ["Use a Isca Fóssil e derrote &cSwampjaw&r.", "", "&dRecompensa especial:&r o livro de &eAscensão Fantasma&r (pulo duplo no ar).", "", "&7Se morrer, a isca é gasta. Volte aqui: a missão &e\"Mais uma Isca\"&7 dá outra."]
+			description: ["Use a Isca Fóssil e derrote &cSwampjaw&r.", "", "&eComo ele luta:&r ele fica rodando no alto e desce num &frasante&r para te morder.", "• &fDe perto (espada, adaga, lança):&r espere o rasante, esquive para o lado (&eAlt&r) e bata enquanto ele passa baixo. Quando ele ficar &ftonto&r depois de um ataque, bata com tudo.", "• &fDe longe (arco, magia):&r acerte enquanto ele roda no alto e se mexa para não ficar na linha do rasante.", "", "&dRecompensa especial:&r o livro de &eAscensão Fantasma&r (pulo duplo no ar).", "", "&7Se morrer, a isca é gasta. Volte aqui: a missão &e\"Mais uma Isca\"&7 dá outra."]
 			dependencies: ["328C587F2C229F2B"]
 			tasks: [
 				{
@@ -602,7 +613,7 @@
 			icon: "meetyourfight:haunted_bell"
 			shape: "octagon"
 			size: 1.5d
-			description: ["Toque o &fSino Assombrado&r (clique direito com ele na mão) para chamar o &cBellringer&r e derrote-o.", "", "&7Se morrer, o sino é gasto. A missão &e\"Outro Sino\"&7 dá outro.&r"]
+			description: ["Toque o &fSino Assombrado&r (clique direito com ele na mão) para chamar o &cBellringer&r e derrote-o.", "", "&eComo ele luta:&r ele flutua e dá &finvestidas&r em linha reta. Com a vida baixa, entra em &cfúria&r e ataca mais rápido.", "• &fDe perto:&r fique parado esperando a investida, esquive para o lado no último segundo (&eAlt&r) e bata enquanto ele ainda está perto.", "• &fDe longe:&r use o arco ou a magia enquanto ele se prepara para a próxima investida.", "• Na fúria, recue e beba uma poção de cura antes de voltar.", "", "&7Se morrer, o sino é gasto. A missão &e\"Outro Sino\"&7 dá outro.&r"]
 			dependencies: ["45A12E1B413F8922"]
 			tasks: [
 				{

@@ -555,13 +555,18 @@ def ato1():
             subtitulo="Primeiro fragmento",
             descricao=[f"{M}: \"Pescadores sumiram perto dos pântanos. Algo enorme come qualquer coisa que se move por lá... e eu sinto um fragmento do Selo dentro dele.\"",
                        "", "Pegue a &fIsca Fóssil&r na recompensa, prepare-se e use-a (clique direito) perto do pântano quando estiver pronto para chamar a criatura.",
-                       "", "&7Equipamento recomendado: pedra ou ferro.&r"],
+                       "", "&7Equipamento recomendado: pedra ou ferro.&r",
+                       "", "&eLuta de perto?&r Os dois primeiros chefes voam. Junto com a isca vem um &farco&r com flechas: use nos momentos em que eles estiverem longe."],
             tarefas=[c.t_check("Estou pronto")],
-            recompensas=[c.r_item("meetyourfight:fossil_bait"), c.r_item(pocao("minecraft:healing"), 2)])
+            recompensas=[c.r_item("meetyourfight:fossil_bait"), c.r_item(pocao("minecraft:healing"), 2),
+                         c.r_item("minecraft:bow"), c.r_item("minecraft:arrow", 32)])
 
     c.quest("swampjaw", "Chefe: Swampjaw", 15, 2.5, icone="meetyourfight:fossil_bait",
             deps=["isca"], forma="octagon", tamanho=1.5,
             descricao=["Use a Isca Fóssil e derrote &cSwampjaw&r.",
+                       "", "&eComo ele luta:&r ele fica rodando no alto e desce num &frasante&r para te morder.",
+                       "• &fDe perto (espada, adaga, lança):&r espere o rasante, esquive para o lado (&eAlt&r) e bata enquanto ele passa baixo. Quando ele ficar &ftonto&r depois de um ataque, bata com tudo.",
+                       "• &fDe longe (arco, magia):&r acerte enquanto ele roda no alto e se mexa para não ficar na linha do rasante.",
                        "", "&dRecompensa especial:&r o livro de &eAscensão Fantasma&r (pulo duplo no ar).",
                        "", "&7Se morrer, a isca é gasta. Volte aqui: a missão &e\"Mais uma Isca\"&7 dá outra."],
             tarefas=[c.t_matar("meetyourfight:swampjaw", 1, "Derrotar Swampjaw")],
@@ -587,7 +592,12 @@ def ato1():
 
     c.quest("bellringer", "Chefe: Bellringer", 20, 0, icone="meetyourfight:haunted_bell",
             deps=["sino"], forma="octagon", tamanho=1.5,
-            descricao=["Toque o &fSino Assombrado&r (clique direito com ele na mão) para chamar o &cBellringer&r e derrote-o.", "", "&7Se morrer, o sino é gasto. A missão &e\"Outro Sino\"&7 dá outro.&r"],
+            descricao=["Toque o &fSino Assombrado&r (clique direito com ele na mão) para chamar o &cBellringer&r e derrote-o.",
+                       "", "&eComo ele luta:&r ele flutua e dá &finvestidas&r em linha reta. Com a vida baixa, entra em &cfúria&r e ataca mais rápido.",
+                       "• &fDe perto:&r fique parado esperando a investida, esquive para o lado no último segundo (&eAlt&r) e bata enquanto ele ainda está perto.",
+                       "• &fDe longe:&r use o arco ou a magia enquanto ele se prepara para a próxima investida.",
+                       "• Na fúria, recue e beba uma poção de cura antes de voltar.",
+                       "", "&7Se morrer, o sino é gasto. A missão &e\"Outro Sino\"&7 dá outro.&r"],
             tarefas=[c.t_matar("meetyourfight:bellringer", 1, "Derrotar o Bellringer")],
             recompensas=[c.r_item(fragmento(1, 2, 3)), c.r_skill("epicfight:technician"), c.r_xp(7),
                          c.r_item("minecraft:diamond", 2)])
