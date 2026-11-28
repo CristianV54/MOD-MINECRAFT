@@ -18,3 +18,16 @@ Arquivo pronto para instalar: **SealCraft-0.22.2.zip**
 **Sem shaders:** o pacote não traz mais shaders, porque eles derrubavam o jogo em placas de vídeo integradas. Se você importou por cima de um perfil antigo que tinha shader, crie um perfil novo.
 
 O app vai baixar os mods sozinho na primeira vez, então demora alguns minutos.
+
+## Atualizar sem perder o mundo
+
+1. **Faça uma cópia do mundo:** abra a pasta do perfil antigo (botão direito no perfil > **Open Folder**), entre em `saves` e copie a pasta do mundo para outro lugar.
+2. Importe o zip novo no CurseForge, como um perfil novo.
+3. Abra a pasta do perfil novo, crie a pasta `saves` (se não existir) e cole a pasta do mundo dentro dela.
+4. Entre no mundo. O progresso das missões continua.
+5. **Chame o Mestre de novo:** no Ato 1, pegue a recompensa da missão **"Chamar o Mestre"**. O Mestre que já estava no mundo guarda as falas antigas, e o novo vem com as falas e botões novos (aliança e final). Se já conheceu o Gabriel, faça o mesmo com **"Chamar o Gabriel"**.
+6. As árvores de habilidade mudaram: abra a tecla **K** e gaste de novo os pontos que voltaram.
+
+## Jogar com um amigo
+
+Converse com o Mestre Vellan e use o botão **"Jogar com amigos"**. Quem é o dono do mundo cria a aliança e convida o amigo, que aceita pelo chat. Na aliança, chefe derrotado conta para os dois, e cada um escolhe a própria classe e o próprio ovo de dragão.

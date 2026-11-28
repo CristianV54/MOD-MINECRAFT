@@ -142,9 +142,8 @@
 			icon: "minecraft:compass"
 			shape: "hexagon"
 			size: 1.25d
-			description: ["&6Mestre Vellan&r: \"Todo caçador tem um estilo. Qual é o seu?\"", "", "Escolha &cuma&r das cinco missões de classe ao lado. Cada uma dá um kit inicial diferente.", "&cAtenção:&r depois de completar uma classe, as outras ficam bloqueadas.", "", "&cGuerreiro&r: espada longa e armadura. Equilibrado.", "&9Tanque&r: escudo, armadura pesada e técnica de aparar.", "&8Assassino&r: duas adagas, velocidade e esquiva rápida.", "&5Mago&r: livro de feitiços e pergaminhos de magia.", "&aCaçador&r: arco, flechas e mobilidade."]
+			description: ["&6Mestre Vellan&r: \"Todo caçador tem um estilo. Qual é o seu?\"", "", "&eComo escolher:&r converse com o &6Mestre Vellan&r (clique direito nele). Ele mostra os prós e contras de cada classe, e o botão \"Escolher\" te dá a classe, o kit e a árvore de habilidades.", "&cAtenção:&r cada jogador escolhe &cuma&r classe, e é para sempre. Jogando em aliança, cada um escolhe a sua.", "", "&cGuerreiro&r: espada longa e armadura. Equilibrado.", "&9Tanque&r: escudo, armadura pesada e técnica de aparar.", "&8Assassino&r: duas adagas, velocidade e esquiva rápida.", "&5Mago&r: livro de feitiços e pergaminhos de magia.", "&aCaçador&r: arco, flechas e mobilidade."]
 			dependencies: ["3BB64CCD28B4E329"]
-			max_completable_dependents: 1
 			tasks: [
 				{
 					id: "5C3E27DF3F615975"
@@ -160,45 +159,15 @@
 			y: 0.0d
 			icon: "epicfight:iron_longsword"
 			shape: "diamond"
-			description: ["&6Mestre Vellan&r: \"Então você é um &cGuerreiro&r.\"", "", "Você luta de frente, com espada longa e armadura. Bom para quem está começando.", "", "&eÁrvore de habilidades:&r esta classe libera uma árvore só dela. Aperte &eK&r para abrir.", "Você ganha pontos matando monstros e &f+1 ponto a cada chefe&r derrotado."]
+			description: ["&6Mestre Vellan&r: \"Então você é um &cGuerreiro&r.\"", "", "Você luta de frente, com espada longa e armadura. Bom para quem está começando.", "", "&eÁrvore de habilidades:&r esta classe libera uma árvore só dela. Aperte &eK&r para abrir.", "Você ganha pontos matando monstros e &f+1 ponto a cada chefe&r derrotado.", "", "&7Para escolher esta classe, converse com o Mestre Vellan.&r"]
 			dependencies: ["7705A346645D703A"]
 			tasks: [
 				{
 					id: "7CCA56F2EC1ED52B"
-					type: "checkmark"
-					title: "Eu escolho ser &cGuerreiro"
-				}
-			]
-			rewards: [
-				{
-					id: "6387F9F8B7D899AA"
-					type: "command"
-					command: "/execute as {p} at @s run function terras_partidas:kit/guerreiro"
-					elevate_perms: true
-					silent: true
-					auto: "enabled"
-					title: "Kit da classe (vai direto para o inventário)"
-					icon: "epicfight:iron_longsword"
-				}
-				{
-					id: "42538C34B5C39B79"
-					type: "command"
-					command: "/puffish_skills category unlock {p} terras_partidas:guerreiro"
-					elevate_perms: true
-					silent: true
-					auto: "enabled"
-					title: "Libera a árvore de habilidades da classe"
-					icon: "minecraft:enchanted_book"
-				}
-				{
-					id: "23B66E5EFA1E6672"
-					type: "command"
-					command: "/tag {p} add terras_partidas_classe"
-					elevate_perms: true
-					silent: true
-					auto: "enabled"
-					title: "Classe escolhida"
-					icon: "minecraft:name_tag"
+					type: "advancement"
+					advancement: "terras_partidas:classe/guerreiro"
+					criterion: ""
+					title: "Escolher &cGuerreiro&r com o Mestre Vellan"
 				}
 			]
 		}
@@ -209,45 +178,15 @@
 			y: 1.5d
 			icon: "minecraft:shield"
 			shape: "diamond"
-			description: ["&6Mestre Vellan&r: \"Então você é um &9Tanque&r.\"", "", "Você aguenta pancada. Lança e escudo (dá para usar os dois juntos), armadura de ferro completa e a técnica de &eAparar&r do Epic Fight.", "", "&eÁrvore de habilidades:&r esta classe libera uma árvore só dela. Aperte &eK&r para abrir.", "Você ganha pontos matando monstros e &f+1 ponto a cada chefe&r derrotado."]
+			description: ["&6Mestre Vellan&r: \"Então você é um &9Tanque&r.\"", "", "Você aguenta pancada. Lança e escudo (dá para usar os dois juntos), armadura de ferro completa e a técnica de &eAparar&r do Epic Fight.", "", "&eÁrvore de habilidades:&r esta classe libera uma árvore só dela. Aperte &eK&r para abrir.", "Você ganha pontos matando monstros e &f+1 ponto a cada chefe&r derrotado.", "", "&7Para escolher esta classe, converse com o Mestre Vellan.&r"]
 			dependencies: ["7705A346645D703A"]
 			tasks: [
 				{
 					id: "7CDBE944A485C055"
-					type: "checkmark"
-					title: "Eu escolho ser &9Tanque"
-				}
-			]
-			rewards: [
-				{
-					id: "6323F3CEA83EDCF3"
-					type: "command"
-					command: "/execute as {p} at @s run function terras_partidas:kit/tanque"
-					elevate_perms: true
-					silent: true
-					auto: "enabled"
-					title: "Kit da classe (vai direto para o inventário)"
-					icon: "minecraft:shield"
-				}
-				{
-					id: "35A4C0546F8AA28B"
-					type: "command"
-					command: "/puffish_skills category unlock {p} terras_partidas:tanque"
-					elevate_perms: true
-					silent: true
-					auto: "enabled"
-					title: "Libera a árvore de habilidades da classe"
-					icon: "minecraft:enchanted_book"
-				}
-				{
-					id: "139AF163BEDC3D79"
-					type: "command"
-					command: "/tag {p} add terras_partidas_classe"
-					elevate_perms: true
-					silent: true
-					auto: "enabled"
-					title: "Classe escolhida"
-					icon: "minecraft:name_tag"
+					type: "advancement"
+					advancement: "terras_partidas:classe/tanque"
+					criterion: ""
+					title: "Escolher &9Tanque&r com o Mestre Vellan"
 				}
 			]
 		}
@@ -258,45 +197,15 @@
 			y: 3.0d
 			icon: "epicfight:iron_dagger"
 			shape: "diamond"
-			description: ["&6Mestre Vellan&r: \"Então você é um &8Assassino&r.\"", "", "Você é rápido. Duas adagas (uma em cada mão), poções de velocidade e o &ePasso&r, uma esquiva mais curta e ágil.", "", "&eÁrvore de habilidades:&r esta classe libera uma árvore só dela. Aperte &eK&r para abrir.", "Você ganha pontos matando monstros e &f+1 ponto a cada chefe&r derrotado."]
+			description: ["&6Mestre Vellan&r: \"Então você é um &8Assassino&r.\"", "", "Você é rápido. Duas adagas (uma em cada mão), poções de velocidade e o &ePasso&r, uma esquiva mais curta e ágil.", "", "&eÁrvore de habilidades:&r esta classe libera uma árvore só dela. Aperte &eK&r para abrir.", "Você ganha pontos matando monstros e &f+1 ponto a cada chefe&r derrotado.", "", "&7Para escolher esta classe, converse com o Mestre Vellan.&r"]
 			dependencies: ["7705A346645D703A"]
 			tasks: [
 				{
 					id: "14C11AAC8FA86A33"
-					type: "checkmark"
-					title: "Eu escolho ser &8Assassino"
-				}
-			]
-			rewards: [
-				{
-					id: "4CEE3815DDC9387D"
-					type: "command"
-					command: "/execute as {p} at @s run function terras_partidas:kit/assassino"
-					elevate_perms: true
-					silent: true
-					auto: "enabled"
-					title: "Kit da classe (vai direto para o inventário)"
-					icon: "epicfight:iron_dagger"
-				}
-				{
-					id: "57A54354A0CF9E64"
-					type: "command"
-					command: "/puffish_skills category unlock {p} terras_partidas:assassino"
-					elevate_perms: true
-					silent: true
-					auto: "enabled"
-					title: "Libera a árvore de habilidades da classe"
-					icon: "minecraft:enchanted_book"
-				}
-				{
-					id: "7F8B1122A4D0AD11"
-					type: "command"
-					command: "/tag {p} add terras_partidas_classe"
-					elevate_perms: true
-					silent: true
-					auto: "enabled"
-					title: "Classe escolhida"
-					icon: "minecraft:name_tag"
+					type: "advancement"
+					advancement: "terras_partidas:classe/assassino"
+					criterion: ""
+					title: "Escolher &8Assassino&r com o Mestre Vellan"
 				}
 			]
 		}
@@ -307,45 +216,15 @@
 			y: 4.5d
 			icon: "irons_spellbooks:copper_spell_book"
 			shape: "diamond"
-			description: ["&6Mestre Vellan&r: \"Então você é um &5Mago&r.\"", "", "Você usa magia. Seu &flivro de feitiços&r já vem com 4 feitiços gravados, que &fnão são gastos&r: cada uso só gasta mana. O livro já chega &eequipado no espaço do livro&r: aperte &eV&r para lançar o feitiço escolhido e &eZ&r para abrir a roda de feitiços. Pergaminhos avulsos somem quando usados: grave-os no livro na &eMesa de Inscrição&r para usar sempre.", "", "&eÁrvore de habilidades:&r esta classe libera uma árvore só dela. Aperte &eK&r para abrir.", "Você ganha pontos matando monstros e &f+1 ponto a cada chefe&r derrotado."]
+			description: ["&6Mestre Vellan&r: \"Então você é um &5Mago&r.\"", "", "Você usa magia. Seu &flivro de feitiços&r já vem com 4 feitiços gravados, que &fnão são gastos&r: cada uso só gasta mana. O livro já chega &eequipado no espaço do livro&r: aperte &eV&r para lançar o feitiço escolhido e &eZ&r para abrir a roda de feitiços. Pergaminhos avulsos somem quando usados: grave-os no livro na &eMesa de Inscrição&r para usar sempre.", "", "&eÁrvore de habilidades:&r esta classe libera uma árvore só dela. Aperte &eK&r para abrir.", "Você ganha pontos matando monstros e &f+1 ponto a cada chefe&r derrotado.", "", "&7Para escolher esta classe, converse com o Mestre Vellan.&r"]
 			dependencies: ["7705A346645D703A"]
 			tasks: [
 				{
 					id: "45679C2A030ED605"
-					type: "checkmark"
-					title: "Eu escolho ser &5Mago"
-				}
-			]
-			rewards: [
-				{
-					id: "6B3BF95586B070C9"
-					type: "command"
-					command: "/execute as {p} at @s run function terras_partidas:kit/mago"
-					elevate_perms: true
-					silent: true
-					auto: "enabled"
-					title: "Kit da classe (vai direto para o inventário)"
-					icon: "irons_spellbooks:copper_spell_book"
-				}
-				{
-					id: "0CAB45F8CA8F85B4"
-					type: "command"
-					command: "/puffish_skills category unlock {p} terras_partidas:mago"
-					elevate_perms: true
-					silent: true
-					auto: "enabled"
-					title: "Libera a árvore de habilidades da classe"
-					icon: "minecraft:enchanted_book"
-				}
-				{
-					id: "22D4FBDE3290B4ED"
-					type: "command"
-					command: "/tag {p} add terras_partidas_classe"
-					elevate_perms: true
-					silent: true
-					auto: "enabled"
-					title: "Classe escolhida"
-					icon: "minecraft:name_tag"
+					type: "advancement"
+					advancement: "terras_partidas:classe/mago"
+					criterion: ""
+					title: "Escolher &5Mago&r com o Mestre Vellan"
 				}
 			]
 		}
@@ -356,45 +235,15 @@
 			y: 6.0d
 			icon: "minecraft:bow"
 			shape: "diamond"
-			description: ["&6Mestre Vellan&r: \"Então você é um &aCaçador&r.\"", "", "Você ataca de longe. Arco, muitas flechas e uma adaga para quando o inimigo chegar perto.", "", "&eÁrvore de habilidades:&r esta classe libera uma árvore só dela. Aperte &eK&r para abrir.", "Você ganha pontos matando monstros e &f+1 ponto a cada chefe&r derrotado."]
+			description: ["&6Mestre Vellan&r: \"Então você é um &aCaçador&r.\"", "", "Você ataca de longe. Arco, muitas flechas e uma adaga para quando o inimigo chegar perto.", "", "&eÁrvore de habilidades:&r esta classe libera uma árvore só dela. Aperte &eK&r para abrir.", "Você ganha pontos matando monstros e &f+1 ponto a cada chefe&r derrotado.", "", "&7Para escolher esta classe, converse com o Mestre Vellan.&r"]
 			dependencies: ["7705A346645D703A"]
 			tasks: [
 				{
 					id: "65D0131A2870B5FF"
-					type: "checkmark"
-					title: "Eu escolho ser &aCaçador"
-				}
-			]
-			rewards: [
-				{
-					id: "3E40D21813BEEA4E"
-					type: "command"
-					command: "/execute as {p} at @s run function terras_partidas:kit/cacador"
-					elevate_perms: true
-					silent: true
-					auto: "enabled"
-					title: "Kit da classe (vai direto para o inventário)"
-					icon: "minecraft:bow"
-				}
-				{
-					id: "479675F7A04521A2"
-					type: "command"
-					command: "/puffish_skills category unlock {p} terras_partidas:cacador"
-					elevate_perms: true
-					silent: true
-					auto: "enabled"
-					title: "Libera a árvore de habilidades da classe"
-					icon: "minecraft:enchanted_book"
-				}
-				{
-					id: "1DDFF0D970F23DCC"
-					type: "command"
-					command: "/tag {p} add terras_partidas_classe"
-					elevate_perms: true
-					silent: true
-					auto: "enabled"
-					title: "Classe escolhida"
-					icon: "minecraft:name_tag"
+					type: "advancement"
+					advancement: "terras_partidas:classe/cacador"
+					criterion: ""
+					title: "Escolher &aCaçador&r com o Mestre Vellan"
 				}
 			]
 		}

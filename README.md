@@ -201,6 +201,19 @@ O pacote de recursos `pack/config/openloader/resources/terras_partidas_ptbr/` tr
 - **Placas das estruturas:** o texto de uma placa fica gravado dentro do arquivo da estrutura, então não passa pela tradução normal. O script `tools/traduzir_placas.py` copia as estruturas que têm placa em inglês para o datapack, com o texto em português. São 74 placas em 10 estruturas, a maioria nomes de quadros do Dungeons Arise. Placas com números de quebra-cabeça e nomes próprios ficam como estão.
 - **Inventory Profiles Next:** os 192 textos que faltavam no português do mod (trocas com aldeões, configurações) estão em `tools/traducao_ajustes.json`.
 
+## Jogar com amigos (aliança)
+
+O pacote funciona em mundo aberto para a rede (LAN) ou com host. Cada jogador ganha o seu Mestre Vellan na primeira entrada.
+- **Sem aliança:** cada um tem o próprio livro de missões, mas uma missão de chefe só conta para quem deu o último golpe.
+- **Com aliança (time do FTB Teams):** o livro é um só, e as mortes de chefe contam para todos.
+  - **Criar:** no Mestre Vellan, botão **"Jogar com amigos"**. O dono do mundo aperta **"Criar aliança"**, que roda `ftbteams party create Ordem` como ele.
+  - **Convidar:** **"Convidar quem está perto"** convida quem estiver a até 10 blocos. O amigo aceita clicando no convite que aparece no chat.
+  - **Progresso:** o FTB Quests copia para a aliança o progresso de **quem criou**. Quem entra passa a usar o da aliança.
+- **Por jogador mesmo na aliança:**
+  - **Classe:** o botão "Escolher" do Mestre dá a conquista invisível `terras_partidas:classe/<classe>` só para quem clicou. A função dela entrega as tags, libera a árvore, dá o kit e completa as missões. A missão da classe no livro completa quando alguém do time vira aquela classe, e as cinco ficam abertas para cada um escolher a sua.
+  - **Ovo de dragão:** a recompensa de cada ovo roda `terras_partidas:ovo/<ovo>`, que entrega um ovo só por jogador (tag `tp_ovo_recebido`).
+  - **Árvores de habilidade, falas do Mestre e do Gabriel e o final:** já eram de cada jogador.
+
 ## Gabriel, o Guardião dos Dragões
 
 Homenagem a um amigo do autor do pacote. É um NPC do Easy NPC com a aparência pronta de cavaleiro (`KNIGHT_02`), nome em azul, espada e escudo. Sério e corajoso, ele guarda os últimos ovos de dragão da Ordem.

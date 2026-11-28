@@ -965,9 +965,8 @@
 			icon: "dragonmounts:dragon_egg"
 			shape: "hexagon"
 			size: 1.5d
-			description: ["&bGabriel&r: \"Guardei estes ovos a vida inteira. Hoje um deles é seu.\"", "", "&o\"Um dragão não é uma arma. É um companheiro, e vai te seguir até o fogo se você cuidar dele. Escolha com calma: não existe segunda escolha.\"", "", "Escolha &cum&r dos quatro ovos ao lado. Depois de escolher, os outros ficam bloqueados.", "", "&6Fogo&r: resiste a fogo e lava. Bom para o Nether.", "&bGelo&r: aguenta o frio e as terras nevadas.", "&3Água&r: nada e respira embaixo d'água.", "&aFloresta&r: o mais calmo, ótimo para viajar."]
+			description: ["&bGabriel&r: \"Guardei estes ovos a vida inteira. Hoje um deles é seu.\"", "", "&o\"Um dragão não é uma arma. É um companheiro, e vai te seguir até o fogo se você cuidar dele. Escolha com calma: não existe segunda escolha.\"", "", "Escolha &cum&r dos quatro ovos ao lado e pegue a recompensa. Cada jogador recebe &cum ovo só&r: depois do primeiro, os outros recusam.", "&7Jogando em aliança, cada um pega o seu.&r", "", "&6Fogo&r: resiste a fogo e lava. Bom para o Nether.", "&bGelo&r: aguenta o frio e as terras nevadas.", "&3Água&r: nada e respira embaixo d'água.", "&aFloresta&r: o mais calmo, ótimo para viajar."]
 			dependencies: ["3A664B5E35E678BC"]
-			max_completable_dependents: 1
 			tasks: [
 				{
 					id: "308CD81AD7F2295E"
@@ -1003,8 +1002,12 @@
 			rewards: [
 				{
 					id: "484DA69B959C591F"
-					type: "item"
-					item: {
+					type: "command"
+					command: "/execute as {p} at @s run function terras_partidas:ovo/ovo_fogo"
+					elevate_perms: true
+					silent: true
+					title: "&6Ovo de Dragão de Fogo&r, 8 blocos do habitat, sela e 32 bifes"
+					icon: {
 						id: "dragonmounts:dragon_egg"
 						Count: 1b
 						tag: {
@@ -1013,23 +1016,6 @@
 							}
 						}
 					}
-				}
-				{
-					id: "279BB84763456C37"
-					type: "item"
-					item: "minecraft:magma_block"
-					count: 8
-				}
-				{
-					id: "0794E3864029E974"
-					type: "item"
-					item: "minecraft:saddle"
-				}
-				{
-					id: "4BDBF3A51A9940EE"
-					type: "item"
-					item: "minecraft:cooked_beef"
-					count: 32
 				}
 			]
 		}
@@ -1060,8 +1046,12 @@
 			rewards: [
 				{
 					id: "1EF9D87856034FA9"
-					type: "item"
-					item: {
+					type: "command"
+					command: "/execute as {p} at @s run function terras_partidas:ovo/ovo_gelo"
+					elevate_perms: true
+					silent: true
+					title: "&bOvo de Dragão de Gelo&r, 8 blocos do habitat, sela e 32 bifes"
+					icon: {
 						id: "dragonmounts:dragon_egg"
 						Count: 1b
 						tag: {
@@ -1070,23 +1060,6 @@
 							}
 						}
 					}
-				}
-				{
-					id: "0B82B6E5F95A4A91"
-					type: "item"
-					item: "minecraft:packed_ice"
-					count: 8
-				}
-				{
-					id: "16B75BE64CADD499"
-					type: "item"
-					item: "minecraft:saddle"
-				}
-				{
-					id: "5D0F0CEE1604F85A"
-					type: "item"
-					item: "minecraft:cooked_beef"
-					count: 32
 				}
 			]
 		}
@@ -1117,8 +1090,12 @@
 			rewards: [
 				{
 					id: "34B47460FFA9DA4E"
-					type: "item"
-					item: {
+					type: "command"
+					command: "/execute as {p} at @s run function terras_partidas:ovo/ovo_agua"
+					elevate_perms: true
+					silent: true
+					title: "&3Ovo de Dragão de Água&r, 8 blocos do habitat, sela e 32 bifes"
+					icon: {
 						id: "dragonmounts:dragon_egg"
 						Count: 1b
 						tag: {
@@ -1127,23 +1104,6 @@
 							}
 						}
 					}
-				}
-				{
-					id: "74279D60E163E98A"
-					type: "item"
-					item: "minecraft:prismarine"
-					count: 8
-				}
-				{
-					id: "7DAA10E23C46549C"
-					type: "item"
-					item: "minecraft:saddle"
-				}
-				{
-					id: "5185105226D1CF3F"
-					type: "item"
-					item: "minecraft:cooked_beef"
-					count: 32
 				}
 			]
 		}
@@ -1174,8 +1134,12 @@
 			rewards: [
 				{
 					id: "076F402DDE4DF942"
-					type: "item"
-					item: {
+					type: "command"
+					command: "/execute as {p} at @s run function terras_partidas:ovo/ovo_floresta"
+					elevate_perms: true
+					silent: true
+					title: "&aOvo de Dragão de Floresta&r, 8 blocos do habitat, sela e 32 bifes"
+					icon: {
 						id: "dragonmounts:dragon_egg"
 						Count: 1b
 						tag: {
@@ -1184,23 +1148,6 @@
 							}
 						}
 					}
-				}
-				{
-					id: "78986C45358A984A"
-					type: "item"
-					item: "minecraft:moss_block"
-					count: 8
-				}
-				{
-					id: "622485E698F3BB1A"
-					type: "item"
-					item: "minecraft:saddle"
-				}
-				{
-					id: "727331CE51AD34D9"
-					type: "item"
-					item: "minecraft:cooked_beef"
-					count: 32
 				}
 			]
 		}

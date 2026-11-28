@@ -92,8 +92,8 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 
 > Mestre Vellan: "Todo caçador tem um estilo. Qual é o seu?"
 >
-> Escolha uma das cinco missões de classe ao lado. Cada uma dá um kit inicial diferente.
-> Atenção: depois de completar uma classe, as outras ficam bloqueadas.
+> Como escolher: converse com o Mestre Vellan (clique direito nele). Ele mostra os prós e contras de cada classe, e o botão "Escolher" te dá a classe, o kit e a árvore de habilidades.
+> Atenção: cada jogador escolhe uma classe, e é para sempre. Jogando em aliança, cada um escolhe a sua.
 >
 > Guerreiro: espada longa e armadura. Equilibrado.
 > Tanque: escudo, armadura pesada e técnica de aparar.
@@ -112,9 +112,10 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 >
 > Árvore de habilidades: esta classe libera uma árvore só dela. Aperte K para abrir.
 > Você ganha pontos matando monstros e +1 ponto a cada chefe derrotado.
+>
+> Para escolher esta classe, converse com o Mestre Vellan.
 
-**Tarefa:** Eu escolho ser Guerreiro
-**Recompensas:** Kit da classe (vai direto para o inventário) (automática); Libera a árvore de habilidades da classe (automática); Classe escolhida (automática)
+**Tarefa:** Escolher Guerreiro com o Mestre Vellan
 
 ### 6. Tanque
 **Depois de:** Escolha seu Caminho
@@ -125,9 +126,10 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 >
 > Árvore de habilidades: esta classe libera uma árvore só dela. Aperte K para abrir.
 > Você ganha pontos matando monstros e +1 ponto a cada chefe derrotado.
+>
+> Para escolher esta classe, converse com o Mestre Vellan.
 
-**Tarefa:** Eu escolho ser Tanque
-**Recompensas:** Kit da classe (vai direto para o inventário) (automática); Libera a árvore de habilidades da classe (automática); Classe escolhida (automática)
+**Tarefa:** Escolher Tanque com o Mestre Vellan
 
 ### 7. Assassino
 **Depois de:** Escolha seu Caminho
@@ -138,9 +140,10 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 >
 > Árvore de habilidades: esta classe libera uma árvore só dela. Aperte K para abrir.
 > Você ganha pontos matando monstros e +1 ponto a cada chefe derrotado.
+>
+> Para escolher esta classe, converse com o Mestre Vellan.
 
-**Tarefa:** Eu escolho ser Assassino
-**Recompensas:** Kit da classe (vai direto para o inventário) (automática); Libera a árvore de habilidades da classe (automática); Classe escolhida (automática)
+**Tarefa:** Escolher Assassino com o Mestre Vellan
 
 ### 8. Mago
 **Depois de:** Escolha seu Caminho
@@ -151,9 +154,10 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 >
 > Árvore de habilidades: esta classe libera uma árvore só dela. Aperte K para abrir.
 > Você ganha pontos matando monstros e +1 ponto a cada chefe derrotado.
+>
+> Para escolher esta classe, converse com o Mestre Vellan.
 
-**Tarefa:** Eu escolho ser Mago
-**Recompensas:** Kit da classe (vai direto para o inventário) (automática); Libera a árvore de habilidades da classe (automática); Classe escolhida (automática)
+**Tarefa:** Escolher Mago com o Mestre Vellan
 
 ### 9. Caçador
 **Depois de:** Escolha seu Caminho
@@ -164,9 +168,10 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 >
 > Árvore de habilidades: esta classe libera uma árvore só dela. Aperte K para abrir.
 > Você ganha pontos matando monstros e +1 ponto a cada chefe derrotado.
+>
+> Para escolher esta classe, converse com o Mestre Vellan.
 
-**Tarefa:** Eu escolho ser Caçador
-**Recompensas:** Kit da classe (vai direto para o inventário) (automática); Libera a árvore de habilidades da classe (automática); Classe escolhida (automática)
+**Tarefa:** Escolher Caçador com o Mestre Vellan
 
 ### 10. Uma Picareta de Ferro
 **Depois de:** Guerreiro ou Tanque ou Assassino ou Mago ou Caçador
@@ -603,7 +608,8 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 >
 > "Um dragão não é uma arma. É um companheiro, e vai te seguir até o fogo se você cuidar dele. Escolha com calma: não existe segunda escolha."
 >
-> Escolha um dos quatro ovos ao lado. Depois de escolher, os outros ficam bloqueados.
+> Escolha um dos quatro ovos ao lado e pegue a recompensa. Cada jogador recebe um ovo só: depois do primeiro, os outros recusam.
+> Jogando em aliança, cada um pega o seu.
 >
 > Fogo: resiste a fogo e lava. Bom para o Nether.
 > Gelo: aguenta o frio e as terras nevadas.
@@ -625,7 +631,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Depois de chocar: alimente o filhote com carne. Quando ele crescer, coloque a sela e monte.
 
 **Tarefa:** Escolher o Ovo de Dragão de Fogo
-**Recompensas:** Ovo de dragão (fire); Bloco de Magma x8; Sela; Bife x32
+**Recompensas:** Ovo de Dragão de Fogo, 8 blocos do habitat, sela e 32 bifes
 
 ### 26. Ovo de Dragão de Gelo
 **Depois de:** O Presente de Gabriel
@@ -640,7 +646,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Depois de chocar: alimente o filhote com carne. Quando ele crescer, coloque a sela e monte.
 
 **Tarefa:** Escolher o Ovo de Dragão de Gelo
-**Recompensas:** Ovo de dragão (ice); Gelo Compactado x8; Sela; Bife x32
+**Recompensas:** Ovo de Dragão de Gelo, 8 blocos do habitat, sela e 32 bifes
 
 ### 27. Ovo de Dragão de Água
 **Depois de:** O Presente de Gabriel
@@ -655,7 +661,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Depois de chocar: alimente o filhote com carne. Quando ele crescer, coloque a sela e monte.
 
 **Tarefa:** Escolher o Ovo de Dragão de Água
-**Recompensas:** Ovo de dragão (water); Prismarinho x8; Sela; Bife x32
+**Recompensas:** Ovo de Dragão de Água, 8 blocos do habitat, sela e 32 bifes
 
 ### 28. Ovo de Dragão de Floresta
 **Depois de:** O Presente de Gabriel
@@ -670,7 +676,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Depois de chocar: alimente o filhote com carne. Quando ele crescer, coloque a sela e monte.
 
 **Tarefa:** Escolher o Ovo de Dragão de Floresta
-**Recompensas:** Ovo de dragão (forest); Bloco de Musgo x8; Sela; Bife x32
+**Recompensas:** Ovo de Dragão de Floresta, 8 blocos do habitat, sela e 32 bifes
 
 ### 29. Primeiro Voo  (opcional)
 **Depois de:** Ovo de Dragão de Fogo ou Ovo de Dragão de Gelo ou Ovo de Dragão de Água ou Ovo de Dragão de Floresta
@@ -1683,35 +1689,35 @@ Clique nele com o botão direito. Ele mostra a fala do ato mais avançado que o 
 >
 > Seu kit já está no inventário, e suas primeiras missões estão no livro de missões. Quando quiser conversar, é só voltar aqui.
 
-**Botões:** Abrir o livro de missões · Conte a história do Selo · Dicas de combate · Até mais, Mestre
+**Botões:** Abrir o livro de missões · Conte a história do Selo · Dicas de combate · Jogar com amigos · Até mais, Mestre
 
 ### Terras Selvagens (quando o jogador tem a marca `terras_partidas_ato1`)
 > Três fragmentos, [seu nome]. Melhor do que qualquer caçador em anos.
 >
 > Os próximos estão longe: no gelo eterno, nas savanas queimadas, no mar congelado e com Dame Fortuna, o espírito que aposta almas. Use os mapas que eu te der e o planador para atravessar o mundo.
 
-**Botões:** Abrir o livro de missões · Conte a história do Selo · Dicas de combate · Até mais, Mestre
+**Botões:** Abrir o livro de missões · Conte a história do Selo · Dicas de combate · Jogar com amigos · Até mais, Mestre
 
 ### Abismo e Fogo (quando o jogador tem a marca `terras_partidas_ato2`)
 > Sete fragmentos... e os que faltam caíram no Nether, [seu nome].
 >
 > Use ouro na armadura para os piglins te deixarem em paz e leve muitas poções de resistência ao fogo. As missões do livro mostram as coordenadas de cada lugar no chat, quando você estiver no Nether.
 
-**Botões:** Abrir o livro de missões · Conte a história do Selo · Dicas de combate · Até mais, Mestre
+**Botões:** Abrir o livro de missões · Conte a história do Selo · Dicas de combate · Jogar com amigos · Até mais, Mestre
 
 ### Além do Céu (quando o jogador tem a marca `terras_partidas_ato3`)
 > Onze fragmentos. E agora a verdade: os guardiões do Selo nunca morreram, [seu nome].
 >
 > Eles vivem no Everbright e no Everdawn, acima das nuvens, mas os fragmentos os transformaram em monstros. Tijolo turquesa abre o caminho para o Everbright. Tijolo lunar, para o Everdawn.
 
-**Botões:** Abrir o livro de missões · Conte a história do Selo · Dicas de combate · Até mais, Mestre
+**Botões:** Abrir o livro de missões · Conte a história do Selo · Dicas de combate · Jogar com amigos · Até mais, Mestre
 
 ### O Fim do Selo (quando o jogador tem a marca `terras_partidas_ato4`)
 > Quinze fragmentos, [seu nome]. O Selo só pode ser refeito onde foi quebrado: no End.
 >
 > Encontre a fortaleza escondida, derrote o Dragão e os guardiões do vazio. E não use a Estrela do Nether do Wither num sinalizador: você vai precisar dela para despertar o que guarda o último fragmento.
 
-**Botões:** Abrir o livro de missões · Conte a história do Selo · Dicas de combate · Até mais, Mestre
+**Botões:** Abrir o livro de missões · Conte a história do Selo · Dicas de combate · Jogar com amigos · Até mais, Mestre
 
 ### O ritual (quando o jogador tem a marca `terras_partidas_helvar`)
 > Você voltou, [seu nome]. Eu senti Helvar cair daqui.
@@ -1740,7 +1746,7 @@ Clique nele com o botão direito. Ele mostra a fala do ato mais avançado que o 
 >
 > Se ainda quiser lutar, dizem que uma flor do vazio, um leviatã e as feras antigas das Caçadas ainda vagam pelo mundo...
 
-**Botões:** Abrir o livro de missões · Conte a história do Selo · Dicas de combate · Até mais, Mestre
+**Botões:** Abrir o livro de missões · Conte a história do Selo · Dicas de combate · Jogar com amigos · Até mais, Mestre
 
 ### A história do Selo (aberta por um botão)
 > Há trezentos anos, um mal antigo ameaçou o mundo. Sete guardiões o prenderam dentro de um cristal: o Selo.
@@ -1821,6 +1827,19 @@ Clique nele com o botão direito. Ele mostra a fala do ato mais avançado que o 
 > Seu kit de classe já está no seu inventário. Depois, siga as missões. Eu vou estar por aqui sempre que você quiser conversar.
 
 **Botões:** Abrir o livro de missões
+
+### Jogar com amigos (aberta por um botão)
+> Caçar em dupla é mais seguro, [seu nome]. Numa aliança, o livro de missões é um só: um chefe derrotado conta para todos.
+>
+> Cada um continua com a própria classe, a própria árvore de habilidades e o próprio ovo de dragão.
+>
+> 1. Quem é o dono do mundo aperta "Criar aliança". O progresso dele vai junto.
+> 2. O amigo chega perto (até 10 blocos) e o dono aperta "Convidar quem está perto".
+> 3. O amigo clica no convite que aparece no chat.
+>
+> Atenção: quem entra na aliança passa a usar o progresso de quem criou.
+
+**Botões:** Criar aliança · Convidar quem está perto · Voltar
 
 ### Dicas de combate (aberta por um botão)
 > Aperte R para entrar no modo de combate. Sem ele você não esquiva e bate fraco.

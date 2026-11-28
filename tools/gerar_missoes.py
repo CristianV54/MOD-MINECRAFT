@@ -307,6 +307,53 @@ def escrever_kit(chave, nome, recompensas):
                 f"execute unless entity @s[tag=tp_kit_recebido] run function terras_partidas:kit/{chave}_dar\n")
 
 
+def escrever_classe(chave, nome):
+    """Gera a conquista invisível terras_partidas:classe/<classe> e a função que ela roda.
+
+    A função roda como o jogador que ganhou a conquista (o botão do Mestre Vellan dá a conquista
+    a quem clicou). Assim, numa aliança, cada jogador tem a própria classe, kit e árvore."""
+    import re as _re
+    limpo = _re.sub(r"&[0-9a-fk-or]", "", nome)
+    pasta_adv = os.path.join(PASTA_FUNCOES, "..", "advancements", "classe")
+    os.makedirs(pasta_adv, exist_ok=True)
+    with open(os.path.join(pasta_adv, f"{chave}.json"), "w", encoding="utf-8") as f:
+        json.dump({"criteria": {"escolheu": {"trigger": "minecraft:impossible"}},
+                   "rewards": {"function": f"terras_partidas:classe/{chave}"}}, f, indent=2)
+        f.write("\n")
+    os.makedirs(os.path.join(PASTA_FUNCOES, "classe"), exist_ok=True)
+    with open(os.path.join(PASTA_FUNCOES, "classe", f"{chave}.mcfunction"), "w", encoding="utf-8") as f:
+        f.write(f"# Classe {limpo}: roda como o jogador que apertou \"Escolher\" no Mestre Vellan.\n"
+                f"execute unless entity @s[tag={TAG_CLASSE}] run function terras_partidas:classe/{chave}_aplicar\n"
+                f"execute if entity @s[tag={TAG_CLASSE},tag=!tp_classe_{chave}] run tellraw @s "
+                '{"text":"Você já escolheu a sua classe. A escolha é para sempre.","color":"red"}\n'
+                f"execute if entity @s[tag={TAG_CLASSE},tag=!tp_classe_{chave}] run advancement revoke @s only terras_partidas:classe/{chave}\n")
+    with open(os.path.join(PASTA_FUNCOES, "classe", f"{chave}_aplicar.mcfunction"), "w", encoding="utf-8") as f:
+        f.write(f"# Gerado por tools/gerar_missoes.py.\n"
+                f"tag @s add {TAG_CLASSE}\n"
+                f"tag @s add tp_classe_{chave}\n"
+                f"puffish_skills category unlock @s terras_partidas:{chave}\n"
+                f"function terras_partidas:kit/{chave}\n"
+                f"ftbquests change_progress @s complete {qid('ato1/quest/chamado')}\n"
+                f"ftbquests change_progress @s complete {qid('ato1/quest/caminho')}\n"
+                f"playsound minecraft:ui.toast.challenge_complete master @s ~ ~ ~ 1 1\n")
+
+
+def escrever_ovo(chave, raca, bloco):
+    """Função terras_partidas:ovo/<raça>: entrega um ovo de dragão por jogador (com blocos, sela e carne)."""
+    os.makedirs(os.path.join(PASTA_FUNCOES, "ovo"), exist_ok=True)
+    ovo = _item_para_comando(ovo_dragao(raca))
+    with open(os.path.join(PASTA_FUNCOES, "ovo", f"{chave}.mcfunction"), "w", encoding="utf-8") as f:
+        f.write("# Gerado por tools/gerar_missoes.py. Cada jogador pega um ovo só (tag tp_ovo_recebido).\n"
+                "execute if entity @s[tag=tp_ovo_recebido] run tellraw @s "
+                '{"text":"Você já pegou o seu ovo de dragão. Cada caçador recebe um só.","color":"red"}\n'
+                f"execute unless entity @s[tag=tp_ovo_recebido] run give @s {ovo} 1\n"
+                f"execute unless entity @s[tag=tp_ovo_recebido] run give @s {bloco} 8\n"
+                "execute unless entity @s[tag=tp_ovo_recebido] run give @s minecraft:saddle 1\n"
+                "execute unless entity @s[tag=tp_ovo_recebido] run give @s minecraft:cooked_beef 32\n"
+                "execute unless entity @s[tag=tp_ovo_recebido] run playsound minecraft:entity.ender_dragon.growl neutral @s ~ ~ ~ 0.4 1.6\n"
+                "tag @s add tp_ovo_recebido\n")
+
+
 # ---------------------------------------------------------------- ATO 1
 
 def ato1():
@@ -394,13 +441,12 @@ def ato1():
     # ---- Escolha de classe
     c.quest("caminho", "Escolha seu Caminho", 2.5, 0, forma="hexagon", tamanho=1.25,
             icone="minecraft:compass", deps=["chamado"],
-            max_completable_dependents=1,
             subtitulo="Só dá para escolher uma vez",
             descricao=[
                 f"{M}: \"Todo caçador tem um estilo. Qual é o seu?\"",
                 "",
-                "Escolha &cuma&r das cinco missões de classe ao lado. Cada uma dá um kit inicial diferente.",
-                "&cAtenção:&r depois de completar uma classe, as outras ficam bloqueadas.",
+                "&eComo escolher:&r converse com o &6Mestre Vellan&r (clique direito nele). Ele mostra os prós e contras de cada classe, e o botão \"Escolher\" te dá a classe, o kit e a árvore de habilidades.",
+                "&cAtenção:&r cada jogador escolhe &cuma&r classe, e é para sempre. Jogando em aliança, cada um escolhe a sua.",
                 "",
                 "&cGuerreiro&r: espada longa e armadura. Equilibrado.",
                 "&9Tanque&r: escudo, armadura pesada e técnica de aparar.",
@@ -449,19 +495,17 @@ def ato1():
           c.r_item("minecraft:cooked_beef", 12)]),
     ]
     for chave, nome, dy, icone, texto, recs in classes:
-        # O kit vai direto para o inventário (função com trava contra kit duplicado). As recompensas
-        # da missão são automáticas, e o botão "Escolher" do Mestre Vellan chama a mesma função.
+        # A classe é de cada jogador: o botão "Escolher" do Mestre Vellan dá a conquista invisível
+        # terras_partidas:classe/<classe>, e a função dela (escrever_classe) entrega tags, árvore e kit
+        # só para quem clicou. A missão completa sozinha quando alguém do time vira essa classe.
         escrever_kit(chave, nome, recs)
-        recs = [c.r_comando(f"/execute as {{p}} at @s run function terras_partidas:kit/{chave}", titulo="Kit da classe (vai direto para o inventário)",
-                            icone=icone, auto=True),
-                c.r_comando(f"/puffish_skills category unlock {{p}} terras_partidas:{chave}",
-                            titulo="Libera a árvore de habilidades da classe", icone="minecraft:enchanted_book", auto=True),
-                c.r_comando(f"/tag {{p}} add {TAG_CLASSE}", titulo="Classe escolhida", icone="minecraft:name_tag", auto=True)]
+        escrever_classe(chave, nome)
         c.quest(chave, nome, 5, dy * 1.25, icone=icone, deps=["caminho"], forma="diamond",
                 descricao=[f"{M}: \"Então você é um {nome}&r.\"", "", texto, "",
                            "&eÁrvore de habilidades:&r esta classe libera uma árvore só dela. Aperte &eK&r para abrir.",
-                           "Você ganha pontos matando monstros e &f+1 ponto a cada chefe&r derrotado."],
-                tarefas=[c.t_check(f"Eu escolho ser {nome}")], recompensas=recs)
+                           "Você ganha pontos matando monstros e &f+1 ponto a cada chefe&r derrotado.",
+                           "", "&7Para escolher esta classe, converse com o Mestre Vellan.&r"],
+                tarefas=[c.t_conquista(f"terras_partidas:classe/{chave}", titulo=f"Escolher {nome}&r com o Mestre Vellan")])
     nomes_classes = [k for k, *_ in classes]
 
     # ---- Trilha de sobrevivência (em cima)
@@ -813,13 +857,13 @@ def ato2():
     # ---- Ovo de dragão (recompensa do fim do Ato 2, entregue pelo Gabriel)
     c.quest("ovo", "O Presente de Gabriel", 0, 12.5, icone="dragonmounts:dragon_egg",
             deps=["falar_gabriel"], forma="hexagon", tamanho=1.5,
-            max_completable_dependents=1,
             subtitulo="Escolha só um ovo",
             descricao=[f"{G}: \"Guardei estes ovos a vida inteira. Hoje um deles é seu.\"",
                        "",
                        "&o\"Um dragão não é uma arma. É um companheiro, e vai te seguir até o fogo se você cuidar dele. Escolha com calma: não existe segunda escolha.\"",
                        "",
-                       "Escolha &cum&r dos quatro ovos ao lado. Depois de escolher, os outros ficam bloqueados.",
+                       "Escolha &cum&r dos quatro ovos ao lado e pegue a recompensa. Cada jogador recebe &cum ovo só&r: depois do primeiro, os outros recusam.",
+                       "&7Jogando em aliança, cada um pega o seu.&r",
                        "",
                        "&6Fogo&r: resiste a fogo e lava. Bom para o Nether.",
                        "&bGelo&r: aguenta o frio e as terras nevadas.",
@@ -848,8 +892,9 @@ def ato2():
                            "",
                            "&eDepois de chocar:&r alimente o filhote com &fcarne&r. Quando ele crescer, coloque a &fsela&r e monte."],
                 tarefas=[c.t_check(f"Escolher o {nome}")],
-                recompensas=[c.r_item(ovo_dragao(raca)), c.r_item(bloco, 8), c.r_item("minecraft:saddle"),
-                             c.r_item("minecraft:cooked_beef", 32)])
+                recompensas=[c.r_comando(f"/execute as {{p}} at @s run function terras_partidas:ovo/{chave}",
+                                         titulo=f"{nome}&r, 8 blocos do habitat, sela e 32 bifes", icone=ovo_dragao(raca))])
+        escrever_ovo(chave, raca, bloco)
 
     c.quest("primeiro_voo", "Primeiro Voo", 0, 17.5, icone="minecraft:saddle",
             deps=[k for k, *_ in ovos], dependency_requirement="one_completed", optional=True,
@@ -1603,16 +1648,10 @@ def escolha_de_classe(botao, abrir):
                            "O Selo que prendia um mal antigo se partiu, e preciso de você para juntar os fragmentos.\\n\\n"
                            "Mas antes: que tipo de caçador você é? Escolha uma classe para ver os prós e os contras."}],
     }]
-    ids = {"chamado": qid("ato1/quest/chamado"), "caminho": qid("ato1/quest/caminho")}
     for chave, nome, pros, contras in CLASSES_VELLAN:
-        acoes = [{"Cmd": f"/ftbquests change_progress @initiator complete {ids['chamado']}", "PermLevel": 2, "Type": "COMMAND"},
-                 {"Cmd": f"/ftbquests change_progress @initiator complete {ids['caminho']}", "PermLevel": 2, "Type": "COMMAND"},
-                 {"Cmd": f"/ftbquests change_progress @initiator complete {qid(f'ato1/quest/{chave}')}", "PermLevel": 2, "Type": "COMMAND"},
-                 {"Cmd": f"/puffish_skills category unlock @initiator terras_partidas:{chave}", "PermLevel": 2, "Type": "COMMAND"},
-                 {"Cmd": f"/tag @initiator add {TAG_CLASSE}", "PermLevel": 2, "Type": "COMMAND"},
-                 # O kit chega pela recompensa automática da missão da classe (completada acima): o Easy NPC
-                 # bloqueia "function" em botões de NPC, então o botão não chama a função do kit direto.
-                 {"Cmd": "/playsound minecraft:ui.toast.challenge_complete master @initiator ~ ~ ~ 1 1", "PermLevel": 2, "Type": "COMMAND"},
+        # A conquista roda terras_partidas:classe/<classe> como o jogador que clicou (tags, árvore,
+        # kit e missões). O Easy NPC não deixa botão chamar "function" direto.
+        acoes = [{"Cmd": f"/advancement grant @initiator only terras_partidas:classe/{chave}", "PermLevel": 2, "Type": "COMMAND"},
                  abrir("escolhida")]
         falas.append({
             "Buttons": [botao(f"Escolher {nome}", f"escolher_{chave}", acoes),
@@ -1649,6 +1688,7 @@ def mestre_vellan():
                {"Cmd": "/ftbquests open_book", "ExecAsUser": B, "PermLevel": 0, "Type": "COMMAND"}]),
         botao("Conte a história do Selo", "historia_btn", [abrir("historia")]),
         botao("Dicas de combate", "dicas_btn", [abrir("dicas")]),
+        botao("Jogar com amigos", "alianca_btn", [abrir("alianca")]),
         botao("Até mais, Mestre", "tchau", [{"Type": "CLOSE_DIALOG"},
                                              {"Msg": {"T": Raw("4b"), "Texts": ["Boa caçada, @initiator."]}, "Type": "MESSAGE"}]),
     ]
@@ -1720,6 +1760,23 @@ def mestre_vellan():
              "Junte todos os fragmentos e o Selo pode ser refeito. Falhe, e o mal desperta.",
              com_botoes=False),
         *escolha_de_classe(botao, abrir),
+        {"Buttons": [
+            botao("Criar aliança", "criar_alianca", [
+                {"Cmd": "/execute as @initiator run ftbteams party create Ordem", "PermLevel": 2, "Type": "COMMAND"},
+                {"Cmd": '/tellraw @initiator ["",{"text":"[Mestre Vellan] ","color":"gold"},{"text":"Aliança criada. Chame seu amigo para perto e aperte \\"Convidar quem está perto\\".","color":"white"}]', "PermLevel": 2, "Type": "COMMAND"},
+                {"Type": "CLOSE_DIALOG"}]),
+            botao("Convidar quem está perto", "convidar_alianca", [
+                {"Cmd": "/execute as @initiator at @s run ftbteams party invite @a[distance=0.1..10]", "PermLevel": 2, "Type": "COMMAND"},
+                {"Cmd": '/tellraw @a[distance=0.1..10] ["",{"text":"[Mestre Vellan] ","color":"gold"},{"text":"Você recebeu um convite para a aliança. Clique no convite acima, no chat, para aceitar.","color":"white"}]', "PermLevel": 2, "Type": "COMMAND"},
+                {"Type": "CLOSE_DIALOG"}]),
+            botao("Voltar", "voltar_alianca", [{"Type": "OPEN_DEFAULT_DIALOG"}])],
+         "Label": "alianca", "Name": "Jogar com amigos", "Priority": -1,
+         "Texts": [{"Text": "Caçar em dupla é mais seguro, @initiator. Numa aliança, o livro de missões é um só: um chefe derrotado conta para todos.\\n\\n"
+                            "Cada um continua com a própria classe, a própria árvore de habilidades e o próprio ovo de dragão.\\n\\n"
+                            "1. Quem é o dono do mundo aperta \"Criar aliança\". O progresso dele vai junto.\\n"
+                            "2. O amigo chega perto (até 10 blocos) e o dono aperta \"Convidar quem está perto\".\\n"
+                            "3. O amigo clica no convite que aparece no chat.\\n\\n"
+                            "Atenção: quem entra na aliança passa a usar o progresso de quem criou."}]},
         fala("dicas", "Dicas de combate", -1,
              "Aperte R para entrar no modo de combate. Sem ele você não esquiva e bate fraco.\\n\\n"
              "Alt esquerdo esquiva, botão direito defende. Aperte K e gaste seus pontos nas árvores de Combate, Mineração e Vida.\\n\\n"

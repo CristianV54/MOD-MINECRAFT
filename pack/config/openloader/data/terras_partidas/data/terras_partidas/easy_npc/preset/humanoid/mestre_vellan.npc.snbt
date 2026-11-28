@@ -61,6 +61,16 @@
             {
               Actions:[
                 {
+                  Cmd:"alianca",
+                  Type:"OPEN_NAMED_DIALOG"
+                }
+              ],
+              Label:"alianca_btn",
+              Name:"Jogar com amigos"
+            },
+            {
+              Actions:[
+                {
                   Type:"CLOSE_DIALOG"
                 },
                 {
@@ -128,6 +138,16 @@
               ],
               Label:"dicas_btn",
               Name:"Dicas de combate"
+            },
+            {
+              Actions:[
+                {
+                  Cmd:"alianca",
+                  Type:"OPEN_NAMED_DIALOG"
+                }
+              ],
+              Label:"alianca_btn",
+              Name:"Jogar com amigos"
             },
             {
               Actions:[
@@ -203,6 +223,16 @@
             {
               Actions:[
                 {
+                  Cmd:"alianca",
+                  Type:"OPEN_NAMED_DIALOG"
+                }
+              ],
+              Label:"alianca_btn",
+              Name:"Jogar com amigos"
+            },
+            {
+              Actions:[
+                {
                   Type:"CLOSE_DIALOG"
                 },
                 {
@@ -274,6 +304,16 @@
             {
               Actions:[
                 {
+                  Cmd:"alianca",
+                  Type:"OPEN_NAMED_DIALOG"
+                }
+              ],
+              Label:"alianca_btn",
+              Name:"Jogar com amigos"
+            },
+            {
+              Actions:[
+                {
                   Type:"CLOSE_DIALOG"
                 },
                 {
@@ -341,6 +381,16 @@
               ],
               Label:"dicas_btn",
               Name:"Dicas de combate"
+            },
+            {
+              Actions:[
+                {
+                  Cmd:"alianca",
+                  Type:"OPEN_NAMED_DIALOG"
+                }
+              ],
+              Label:"alianca_btn",
+              Name:"Jogar com amigos"
             },
             {
               Actions:[
@@ -523,6 +573,16 @@
             {
               Actions:[
                 {
+                  Cmd:"alianca",
+                  Type:"OPEN_NAMED_DIALOG"
+                }
+              ],
+              Label:"alianca_btn",
+              Name:"Jogar com amigos"
+            },
+            {
+              Actions:[
+                {
                   Type:"CLOSE_DIALOG"
                 },
                 {
@@ -652,32 +712,7 @@
             {
               Actions:[
                 {
-                  Cmd:"/ftbquests change_progress @initiator complete 3BB64CCD28B4E329",
-                  PermLevel:2,
-                  Type:"COMMAND"
-                },
-                {
-                  Cmd:"/ftbquests change_progress @initiator complete 7705A346645D703A",
-                  PermLevel:2,
-                  Type:"COMMAND"
-                },
-                {
-                  Cmd:"/ftbquests change_progress @initiator complete 062E0BFC8535363C",
-                  PermLevel:2,
-                  Type:"COMMAND"
-                },
-                {
-                  Cmd:"/puffish_skills category unlock @initiator terras_partidas:guerreiro",
-                  PermLevel:2,
-                  Type:"COMMAND"
-                },
-                {
-                  Cmd:"/tag @initiator add terras_partidas_classe",
-                  PermLevel:2,
-                  Type:"COMMAND"
-                },
-                {
-                  Cmd:"/playsound minecraft:ui.toast.challenge_complete master @initiator ~ ~ ~ 1 1",
+                  Cmd:"/advancement grant @initiator only terras_partidas:classe/guerreiro",
                   PermLevel:2,
                   Type:"COMMAND"
                 },
@@ -714,32 +749,7 @@
             {
               Actions:[
                 {
-                  Cmd:"/ftbquests change_progress @initiator complete 3BB64CCD28B4E329",
-                  PermLevel:2,
-                  Type:"COMMAND"
-                },
-                {
-                  Cmd:"/ftbquests change_progress @initiator complete 7705A346645D703A",
-                  PermLevel:2,
-                  Type:"COMMAND"
-                },
-                {
-                  Cmd:"/ftbquests change_progress @initiator complete 3F450D4A9B68A9C4",
-                  PermLevel:2,
-                  Type:"COMMAND"
-                },
-                {
-                  Cmd:"/puffish_skills category unlock @initiator terras_partidas:tanque",
-                  PermLevel:2,
-                  Type:"COMMAND"
-                },
-                {
-                  Cmd:"/tag @initiator add terras_partidas_classe",
-                  PermLevel:2,
-                  Type:"COMMAND"
-                },
-                {
-                  Cmd:"/playsound minecraft:ui.toast.challenge_complete master @initiator ~ ~ ~ 1 1",
+                  Cmd:"/advancement grant @initiator only terras_partidas:classe/tanque",
                   PermLevel:2,
                   Type:"COMMAND"
                 },
@@ -776,32 +786,7 @@
             {
               Actions:[
                 {
-                  Cmd:"/ftbquests change_progress @initiator complete 3BB64CCD28B4E329",
-                  PermLevel:2,
-                  Type:"COMMAND"
-                },
-                {
-                  Cmd:"/ftbquests change_progress @initiator complete 7705A346645D703A",
-                  PermLevel:2,
-                  Type:"COMMAND"
-                },
-                {
-                  Cmd:"/ftbquests change_progress @initiator complete 09A7904C3E38C2EE",
-                  PermLevel:2,
-                  Type:"COMMAND"
-                },
-                {
-                  Cmd:"/puffish_skills category unlock @initiator terras_partidas:assassino",
-                  PermLevel:2,
-                  Type:"COMMAND"
-                },
-                {
-                  Cmd:"/tag @initiator add terras_partidas_classe",
-                  PermLevel:2,
-                  Type:"COMMAND"
-                },
-                {
-                  Cmd:"/playsound minecraft:ui.toast.challenge_complete master @initiator ~ ~ ~ 1 1",
+                  Cmd:"/advancement grant @initiator only terras_partidas:classe/assassino",
                   PermLevel:2,
                   Type:"COMMAND"
                 },
@@ -838,32 +823,7 @@
             {
               Actions:[
                 {
-                  Cmd:"/ftbquests change_progress @initiator complete 3BB64CCD28B4E329",
-                  PermLevel:2,
-                  Type:"COMMAND"
-                },
-                {
-                  Cmd:"/ftbquests change_progress @initiator complete 7705A346645D703A",
-                  PermLevel:2,
-                  Type:"COMMAND"
-                },
-                {
-                  Cmd:"/ftbquests change_progress @initiator complete 3E1B2E122F610121",
-                  PermLevel:2,
-                  Type:"COMMAND"
-                },
-                {
-                  Cmd:"/puffish_skills category unlock @initiator terras_partidas:mago",
-                  PermLevel:2,
-                  Type:"COMMAND"
-                },
-                {
-                  Cmd:"/tag @initiator add terras_partidas_classe",
-                  PermLevel:2,
-                  Type:"COMMAND"
-                },
-                {
-                  Cmd:"/playsound minecraft:ui.toast.challenge_complete master @initiator ~ ~ ~ 1 1",
+                  Cmd:"/advancement grant @initiator only terras_partidas:classe/mago",
                   PermLevel:2,
                   Type:"COMMAND"
                 },
@@ -900,32 +860,7 @@
             {
               Actions:[
                 {
-                  Cmd:"/ftbquests change_progress @initiator complete 3BB64CCD28B4E329",
-                  PermLevel:2,
-                  Type:"COMMAND"
-                },
-                {
-                  Cmd:"/ftbquests change_progress @initiator complete 7705A346645D703A",
-                  PermLevel:2,
-                  Type:"COMMAND"
-                },
-                {
-                  Cmd:"/ftbquests change_progress @initiator complete 40FA859627277492",
-                  PermLevel:2,
-                  Type:"COMMAND"
-                },
-                {
-                  Cmd:"/puffish_skills category unlock @initiator terras_partidas:cacador",
-                  PermLevel:2,
-                  Type:"COMMAND"
-                },
-                {
-                  Cmd:"/tag @initiator add terras_partidas_classe",
-                  PermLevel:2,
-                  Type:"COMMAND"
-                },
-                {
-                  Cmd:"/playsound minecraft:ui.toast.challenge_complete master @initiator ~ ~ ~ 1 1",
+                  Cmd:"/advancement grant @initiator only terras_partidas:classe/cacador",
                   PermLevel:2,
                   Type:"COMMAND"
                 },
@@ -981,6 +916,65 @@
           Texts:[
             {
               Text:"Ótima escolha, @initiator.\\n\\nSeu kit de classe já está no seu inventário. Depois, siga as missões. Eu vou estar por aqui sempre que você quiser conversar."
+            }
+          ]
+        },
+        {
+          Buttons:[
+            {
+              Actions:[
+                {
+                  Cmd:"/execute as @initiator run ftbteams party create Ordem",
+                  PermLevel:2,
+                  Type:"COMMAND"
+                },
+                {
+                  Cmd:"/tellraw @initiator [\"\",{\"text\":\"[Mestre Vellan] \",\"color\":\"gold\"},{\"text\":\"Aliança criada. Chame seu amigo para perto e aperte \\\"Convidar quem está perto\\\".\",\"color\":\"white\"}]",
+                  PermLevel:2,
+                  Type:"COMMAND"
+                },
+                {
+                  Type:"CLOSE_DIALOG"
+                }
+              ],
+              Label:"criar_alianca",
+              Name:"Criar aliança"
+            },
+            {
+              Actions:[
+                {
+                  Cmd:"/execute as @initiator at @s run ftbteams party invite @a[distance=0.1..10]",
+                  PermLevel:2,
+                  Type:"COMMAND"
+                },
+                {
+                  Cmd:"/tellraw @a[distance=0.1..10] [\"\",{\"text\":\"[Mestre Vellan] \",\"color\":\"gold\"},{\"text\":\"Você recebeu um convite para a aliança. Clique no convite acima, no chat, para aceitar.\",\"color\":\"white\"}]",
+                  PermLevel:2,
+                  Type:"COMMAND"
+                },
+                {
+                  Type:"CLOSE_DIALOG"
+                }
+              ],
+              Label:"convidar_alianca",
+              Name:"Convidar quem está perto"
+            },
+            {
+              Actions:[
+                {
+                  Type:"OPEN_DEFAULT_DIALOG"
+                }
+              ],
+              Label:"voltar_alianca",
+              Name:"Voltar"
+            }
+          ],
+          Label:"alianca",
+          Name:"Jogar com amigos",
+          Priority:-1,
+          Texts:[
+            {
+              Text:"Caçar em dupla é mais seguro, @initiator. Numa aliança, o livro de missões é um só: um chefe derrotado conta para todos.\\n\\nCada um continua com a própria classe, a própria árvore de habilidades e o próprio ovo de dragão.\\n\\n1. Quem é o dono do mundo aperta \"Criar aliança\". O progresso dele vai junto.\\n2. O amigo chega perto (até 10 blocos) e o dono aperta \"Convidar quem está perto\".\\n3. O amigo clica no convite que aparece no chat.\\n\\nAtenção: quem entra na aliança passa a usar o progresso de quem criou."
             }
           ]
         },

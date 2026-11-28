@@ -1,0 +1,10 @@
+{
+  "criteria": {
+    "escolheu": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "function": "terras_partidas:classe/mago"
+  }
+}
