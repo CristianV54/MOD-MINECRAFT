@@ -716,7 +716,7 @@
 			y: 2.0d
 			subtitle: "Terceiro fragmento"
 			icon: "minecraft:filled_map"
-			description: ["&6Mestre Vellan&r: \"Os aldeões falam de um &fcavaleiro de metal&r que guarda uma câmara no subsolo. Nunca saiu de lá, nunca dormiu... e agora carrega um fragmento do Selo.\"", "", "&o\"Um minerador desenhou este mapa antes de fugir. O X marca a entrada.\"", "", "&7Segure o mapa na mão para ver o caminho. O mapa pode demorar alguns segundos para aparecer.&r"]
+			description: ["&6Mestre Vellan&r: \"Os aldeões falam de um &fcavaleiro de metal&r que guarda uma câmara no subsolo. Nunca saiu de lá, nunca dormiu... e agora carrega um fragmento do Selo.\"", "", "&o\"Um minerador desenhou este mapa antes de fugir. O X marca a entrada.\"", "", "&7Segure o mapa na mão para ver o caminho. O mapa pode demorar alguns segundos para aparecer.&r", "", "&eBússola:&r a recompensa traz uma &fbússola que aponta direto para o lugar&r. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar."]
 			dependencies: ["454A15647F6BC9D0", "7FCBF496418E37A1"]
 			tasks: [
 				{
@@ -729,10 +729,10 @@
 				{
 					id: "280798CCF4230CA8"
 					type: "command"
-					command: "/loot give {p} loot terras_partidas:mapas/camara_forjada"
+					command: "/execute as {p} at @s run function terras_partidas:bussola/camara_forjada"
 					elevate_perms: true
 					silent: true
-					title: "Mapa: Câmara Forjada"
+					title: "Mapa: Câmara Forjada e bússola"
 					icon: "minecraft:filled_map"
 				}
 				{

@@ -153,7 +153,7 @@
 			y: 4.5d
 			subtitle: "Frente do Gelo"
 			icon: "minecraft:snowball"
-			description: ["&6Mestre Vellan&r: \"Nas terras nevadas, um caçador viu uma criatura gigante dormindo ao lado de um cristal de gelo. Ele não voltou para contar o resto.\"", "", "&o\"Este mapa marca onde ele foi visto pela última vez.\"", "", "&7Leve armadura, comida e tochas. É uma viagem longa.&r"]
+			description: ["&6Mestre Vellan&r: \"Nas terras nevadas, um caçador viu uma criatura gigante dormindo ao lado de um cristal de gelo. Ele não voltou para contar o resto.\"", "", "&o\"Este mapa marca onde ele foi visto pela última vez.\"", "", "&7Leve armadura, comida e tochas. É uma viagem longa.&r", "", "&eBússola:&r a recompensa traz uma &fbússola que aponta direto para o lugar&r. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar."]
 			dependencies: ["036CF1B560F9FBB7"]
 			tasks: [
 				{
@@ -166,10 +166,10 @@
 				{
 					id: "7F0A458E869DF604"
 					type: "command"
-					command: "/loot give {p} loot terras_partidas:mapas/covil_frostmaw"
+					command: "/execute as {p} at @s run function terras_partidas:bussola/covil_frostmaw"
 					elevate_perms: true
 					silent: true
-					title: "Mapa: Covil do Frostmaw"
+					title: "Mapa: Covil do Frostmaw e bússola"
 					icon: "minecraft:filled_map"
 				}
 				{
@@ -285,7 +285,7 @@
 			y: 6.0d
 			subtitle: "Frente da Savana"
 			icon: "minecraft:acacia_sapling"
-			description: ["&6Mestre Vellan&r: \"Nas savanas vive a tribo dos &6Umvuthana&r, guerreiros mascarados. Eles servem a &6Umvuthi, o Pássaro do Sol&r, e agora o fragmento brilha no peito dele.\"", "", "&o\"Cuidado: eles atacam em bando e usam lanças e magia de cura.\""]
+			description: ["&6Mestre Vellan&r: \"Nas savanas vive a tribo dos &6Umvuthana&r, guerreiros mascarados. Eles servem a &6Umvuthi, o Pássaro do Sol&r, e agora o fragmento brilha no peito dele.\"", "", "&o\"Cuidado: eles atacam em bando e usam lanças e magia de cura.\"", "", "&eBússola:&r a recompensa traz uma &fbússola que aponta direto para o lugar&r. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar."]
 			dependencies: ["036CF1B560F9FBB7"]
 			tasks: [
 				{
@@ -298,10 +298,10 @@
 				{
 					id: "34BB0F8F991B222C"
 					type: "command"
-					command: "/loot give {p} loot terras_partidas:mapas/bosque_umvuthana"
+					command: "/execute as {p} at @s run function terras_partidas:bussola/bosque_umvuthana"
 					elevate_perms: true
 					silent: true
-					title: "Mapa: Bosque dos Umvuthana"
+					title: "Mapa: Bosque dos Umvuthana e bússola"
 					icon: "minecraft:filled_map"
 				}
 				{
@@ -435,7 +435,7 @@
 			y: 7.5d
 			subtitle: "Frente do Mar"
 			icon: "minecraft:blue_ice"
-			description: ["&6Mestre Vellan&r: \"Existe um mar onde o gelo forma corredores sem fim: o &3Labirinto de Gelo&r. Navios piratas congelados estão presos lá há séculos.\"", "", "&o\"A capitã de um desses navios voltou como fantasma. O fragmento a mantém presa a este mundo.\"", "", "&7Leve um barco. A água é gelada e cheia de criaturas das profundezas.&r"]
+			description: ["&6Mestre Vellan&r: \"Existe um mar onde o gelo forma corredores sem fim: o &3Labirinto de Gelo&r. Navios piratas congelados estão presos lá há séculos.\"", "", "&o\"A capitã de um desses navios voltou como fantasma. O fragmento a mantém presa a este mundo.\"", "", "&7Leve um barco. A água é gelada e cheia de criaturas das profundezas.&r", "", "&eBússola:&r a recompensa traz uma &fbússola que aponta direto para o lugar&r. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar."]
 			dependencies: ["036CF1B560F9FBB7"]
 			tasks: [
 				{
@@ -448,10 +448,10 @@
 				{
 					id: "77559BE67691EA11"
 					type: "command"
-					command: "/loot give {p} loot terras_partidas:mapas/labirinto_de_gelo"
+					command: "/execute as {p} at @s run function terras_partidas:bussola/labirinto_de_gelo"
 					elevate_perms: true
 					silent: true
-					title: "Mapa: Labirinto de Gelo"
+					title: "Mapa: Labirinto de Gelo e bússola"
 					icon: "minecraft:filled_map"
 				}
 				{

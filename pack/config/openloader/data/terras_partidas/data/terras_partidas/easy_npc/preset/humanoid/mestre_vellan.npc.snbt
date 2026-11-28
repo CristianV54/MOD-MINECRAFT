@@ -254,7 +254,7 @@
           Priority:4,
           Texts:[
             {
-              Text:"Sete fragmentos... e os que faltam caíram no Nether, @initiator.\\n\\nUse ouro na armadura para os piglins te deixarem em paz e leve muitas poções de resistência ao fogo. As missões do livro mostram as coordenadas de cada lugar no chat, quando você estiver no Nether."
+              Text:"Sete fragmentos... e os que faltam caíram no Nether, @initiator.\\n\\nUse ouro na armadura para os piglins te deixarem em paz e leve muitas poções de resistência ao fogo. As missões do livro te dão uma bússola que aponta para cada lugar. Pegue a recompensa já dentro do Nether."
             }
           ],
           Conditions:[

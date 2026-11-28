@@ -38,6 +38,10 @@
                   "italic": true
                 }
               ]
+            },
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{tp_mapa:\"bosque_umvuthana\"}"
             }
           ]
         }

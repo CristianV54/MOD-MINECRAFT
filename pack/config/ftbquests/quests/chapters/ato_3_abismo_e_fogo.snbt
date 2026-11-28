@@ -18,7 +18,7 @@
 			icon: "minecraft:obsidian"
 			shape: "gear"
 			size: 2.0d
-			description: ["&6Mestre Vellan&r: \"Os últimos fragmentos atravessaram uma fenda e caíram no &cNether&r.\"", "", "&o\"Lá embaixo, três criaturas forjadas no fogo guardam três pedaços do Selo. O quarto se misturou à energia dos esqueletos wither e só aparecerá quando o Wither despertar.\"", "", "Construa um portal: uma moldura de obsidiana de 4 blocos de largura por 5 de altura, contando a moldura (o buraco do meio fica 2x3). Acenda com isqueiro e entre no Nether.", "", "&7Dica: use alguma peça de ouro na armadura. Os piglins não atacam quem usa ouro.&r", "", "&7Pegue a recompensa já dentro do Nether: ela mostra no chat as coordenadas da fortaleza mais próxima.&r"]
+			description: ["&6Mestre Vellan&r: \"Os últimos fragmentos atravessaram uma fenda e caíram no &cNether&r.\"", "", "&o\"Lá embaixo, três criaturas forjadas no fogo guardam três pedaços do Selo. O quarto se misturou à energia dos esqueletos wither e só aparecerá quando o Wither despertar.\"", "", "Construa um portal: uma moldura de obsidiana de 4 blocos de largura por 5 de altura, contando a moldura (o buraco do meio fica 2x3). Acenda com isqueiro e entre no Nether.", "", "&7Dica: use alguma peça de ouro na armadura. Os piglins não atacam quem usa ouro.&r", "", "&7Pegue a recompensa já dentro do Nether: ela mostra no chat as coordenadas da fortaleza mais próxima.&r", "", "&eBússola:&r a recompensa traz uma &fbússola que aponta direto para o lugar&r. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar."]
 			dependencies: ["5A0236B98D30AC09"]
 			tasks: [
 				{
@@ -54,10 +54,10 @@
 				{
 					id: "01548E1C2ECC38F5"
 					type: "command"
-					command: "/execute in minecraft:the_nether run locate structure betterfortresses:fortress"
+					command: "/execute as {p} at @s run function terras_partidas:bussola/betterfortresses_fortress"
 					elevate_perms: true
-					silent: false
-					title: "Coordenadas de uma fortaleza"
+					silent: true
+					title: "Bússola e coordenadas: fortaleza"
 					icon: "minecraft:compass"
 				}
 			]
@@ -167,7 +167,7 @@
 			y: 3.0d
 			subtitle: "Primeira frente"
 			icon: "minecraft:soul_lantern"
-			description: ["&6Mestre Vellan&r: \"Existe uma forja antiga, movida a almas, onde um colosso de netherita dorme dentro da lava. O fragmento caiu na fornalha dele.\"", "", "&7Pegue a recompensa &festando no Nether&7: as coordenadas aparecem no chat. Aperte &eF3&7 para ver onde você está.&r"]
+			description: ["&6Mestre Vellan&r: \"Existe uma forja antiga, movida a almas, onde um colosso de netherita dorme dentro da lava. O fragmento caiu na fornalha dele.\"", "", "&7Pegue a recompensa &festando no Nether&7: as coordenadas aparecem no chat. Aperte &eF3&7 para ver onde você está.&r", "", "&eBússola:&r a recompensa traz uma &fbússola que aponta direto para o lugar&r. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar."]
 			dependencies: ["51E0EEFACEDA7A78"]
 			tasks: [
 				{
@@ -180,10 +180,10 @@
 				{
 					id: "34943E3896E4C1C1"
 					type: "command"
-					command: "/execute in minecraft:the_nether run locate structure cataclysm:soul_black_smith"
+					command: "/execute as {p} at @s run function terras_partidas:bussola/cataclysm_soul_black_smith"
 					elevate_perms: true
-					silent: false
-					title: "Coordenadas da Forja das Almas"
+					silent: true
+					title: "Bússola e coordenadas: Forja das Almas"
 					icon: "minecraft:compass"
 				}
 			]
@@ -305,7 +305,7 @@
 			y: 4.5d
 			subtitle: "Segunda frente"
 			icon: "minecraft:magma_block"
-			description: ["&6Mestre Vellan&r: \"Um campeão de fogo chamado &6Ignis&r guarda uma arena nos desertos do Nether. Ele só aparece quando alguém coloca &fCinzas Flamejantes&r no &fAltar de Fogo&r, no centro da arena.\"", "", "&7Pegue a recompensa &festando no Nether&7: as coordenadas aparecem no chat. Aperte &eF3&7 para ver onde você está.&r"]
+			description: ["&6Mestre Vellan&r: \"Um campeão de fogo chamado &6Ignis&r guarda uma arena nos desertos do Nether. Ele só aparece quando alguém coloca &fCinzas Flamejantes&r no &fAltar de Fogo&r, no centro da arena.\"", "", "&7Pegue a recompensa &festando no Nether&7: as coordenadas aparecem no chat. Aperte &eF3&7 para ver onde você está.&r", "", "&eBússola:&r a recompensa traz uma &fbússola que aponta direto para o lugar&r. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar."]
 			dependencies: ["51E0EEFACEDA7A78"]
 			tasks: [
 				{
@@ -318,10 +318,10 @@
 				{
 					id: "1DB36EEFFDC88A29"
 					type: "command"
-					command: "/execute in minecraft:the_nether run locate structure cataclysm:burning_arena"
+					command: "/execute as {p} at @s run function terras_partidas:bussola/cataclysm_burning_arena"
 					elevate_perms: true
-					silent: false
-					title: "Coordenadas da Arena Ardente"
+					silent: true
+					title: "Bússola e coordenadas: Arena Ardente"
 					icon: "minecraft:compass"
 				}
 			]
@@ -508,7 +508,7 @@
 			y: 6.0d
 			subtitle: "Terceira frente"
 			icon: "minecraft:iron_bars"
-			description: ["&6Mestre Vellan&r: \"Os piglins falam de uma &fmão gigante de metal&r que flutua numa arena e esmaga quem entra. Ela agarrou um fragmento quando ele caiu.\"", "", "&7Pegue a recompensa &festando no Nether&7: as coordenadas aparecem no chat. Aperte &eF3&7 para ver onde você está.&r"]
+			description: ["&6Mestre Vellan&r: \"Os piglins falam de uma &fmão gigante de metal&r que flutua numa arena e esmaga quem entra. Ela agarrou um fragmento quando ele caiu.\"", "", "&7Pegue a recompensa &festando no Nether&7: as coordenadas aparecem no chat. Aperte &eF3&7 para ver onde você está.&r", "", "&eBússola:&r a recompensa traz uma &fbússola que aponta direto para o lugar&r. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar."]
 			dependencies: ["51E0EEFACEDA7A78"]
 			tasks: [
 				{
@@ -521,10 +521,10 @@
 				{
 					id: "17EB475479624AB0"
 					type: "command"
-					command: "/execute in minecraft:the_nether run locate structure bosses_of_mass_destruction:gauntlet_arena"
+					command: "/execute as {p} at @s run function terras_partidas:bussola/bosses_of_mass_destruction_gauntlet_arena"
 					elevate_perms: true
-					silent: false
-					title: "Coordenadas da Arena da Manopla"
+					silent: true
+					title: "Bússola e coordenadas: Arena da Manopla"
 					icon: "minecraft:compass"
 				}
 			]

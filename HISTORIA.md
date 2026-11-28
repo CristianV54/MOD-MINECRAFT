@@ -313,9 +313,11 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > "Um minerador desenhou este mapa antes de fugir. O X marca a entrada."
 >
 > Segure o mapa na mão para ver o caminho. O mapa pode demorar alguns segundos para aparecer.
+>
+> Bússola: a recompensa traz uma bússola que aponta direto para o lugar. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar.
 
 **Tarefa:** Obter o mapa
-**Recompensas:** Mapa: Câmara Forjada; Poção de Visão Noturna x2
+**Recompensas:** Mapa: Câmara Forjada e bússola; Poção de Visão Noturna x2
 
 ### 22. A Câmara Forjada
 **Depois de:** Rumores na Vila
@@ -408,9 +410,11 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > "Este mapa marca onde ele foi visto pela última vez."
 >
 > Leve armadura, comida e tochas. É uma viagem longa.
+>
+> Bússola: a recompensa traz uma bússola que aponta direto para o lugar. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar.
 
 **Tarefa:** Obter o mapa do gelo
-**Recompensas:** Mapa: Covil do Frostmaw; Salmão Assado x12
+**Recompensas:** Mapa: Covil do Frostmaw e bússola; Salmão Assado x12
 
 ### 6. O Covil Congelado
 **Depois de:** O Gelo Eterno
@@ -439,9 +443,11 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Mestre Vellan: "Nas savanas vive a tribo dos Umvuthana, guerreiros mascarados. Eles servem a Umvuthi, o Pássaro do Sol, e agora o fragmento brilha no peito dele."
 >
 > "Cuidado: eles atacam em bando e usam lanças e magia de cura."
+>
+> Bússola: a recompensa traz uma bússola que aponta direto para o lugar. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar.
 
 **Tarefa:** Obter o mapa da savana
-**Recompensas:** Mapa: Bosque dos Umvuthana; Poção de Resistência ao Fogo x2
+**Recompensas:** Mapa: Bosque dos Umvuthana e bússola; Poção de Resistência ao Fogo x2
 
 ### 9. O Bosque dos Umvuthana
 **Depois de:** As Savanas Queimadas
@@ -471,9 +477,11 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > "A capitã de um desses navios voltou como fantasma. O fragmento a mantém presa a este mundo."
 >
 > Leve um barco. A água é gelada e cheia de criaturas das profundezas.
+>
+> Bússola: a recompensa traz uma bússola que aponta direto para o lugar. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar.
 
 **Tarefa:** Obter o mapa do mar
-**Recompensas:** Mapa: Labirinto de Gelo; Bote de Carvalho; Poção de Respiração Aquática x2
+**Recompensas:** Mapa: Labirinto de Gelo e bússola; Bote de Carvalho; Poção de Respiração Aquática x2
 
 ### 12. O Labirinto de Gelo
 **Depois de:** O Mar Congelado
@@ -718,9 +726,11 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Dica: use alguma peça de ouro na armadura. Os piglins não atacam quem usa ouro.
 >
 > Pegue a recompensa já dentro do Nether: ela mostra no chat as coordenadas da fortaleza mais próxima.
+>
+> Bússola: a recompensa traz uma bússola que aponta direto para o lugar. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar.
 
 **Tarefa:** Entrar no Nether
-**Recompensas:** Poção de Resistência ao Fogo (longa) x3; Capacete de Ouro; 5 níveis de XP; Coordenadas de uma fortaleza
+**Recompensas:** Poção de Resistência ao Fogo (longa) x3; Capacete de Ouro; 5 níveis de XP; Bússola e coordenadas: fortaleza
 
 ### 2. A Fortaleza Negra
 **Depois de:** Abismo e Fogo
@@ -756,9 +766,11 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Mestre Vellan: "Existe uma forja antiga, movida a almas, onde um colosso de netherita dorme dentro da lava. O fragmento caiu na fornalha dele."
 >
 > Pegue a recompensa estando no Nether: as coordenadas aparecem no chat. Aperte F3 para ver onde você está.
+>
+> Bússola: a recompensa traz uma bússola que aponta direto para o lugar. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar.
 
 **Tarefa:** Pedir a localização da Forja
-**Recompensas:** Coordenadas da Forja das Almas
+**Recompensas:** Bússola e coordenadas: Forja das Almas
 
 ### 6. Chegando na Forja
 **Depois de:** A Forja das Almas
@@ -786,9 +798,11 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Mestre Vellan: "Um campeão de fogo chamado Ignis guarda uma arena nos desertos do Nether. Ele só aparece quando alguém coloca Cinzas Flamejantes no Altar de Fogo, no centro da arena."
 >
 > Pegue a recompensa estando no Nether: as coordenadas aparecem no chat. Aperte F3 para ver onde você está.
+>
+> Bússola: a recompensa traz uma bússola que aponta direto para o lugar. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar.
 
 **Tarefa:** Pedir a localização da Arena
-**Recompensas:** Coordenadas da Arena Ardente
+**Recompensas:** Bússola e coordenadas: Arena Ardente
 
 ### 9. Chegando na Arena
 **Depois de:** A Arena Ardente
@@ -834,9 +848,11 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Mestre Vellan: "Os piglins falam de uma mão gigante de metal que flutua numa arena e esmaga quem entra. Ela agarrou um fragmento quando ele caiu."
 >
 > Pegue a recompensa estando no Nether: as coordenadas aparecem no chat. Aperte F3 para ver onde você está.
+>
+> Bússola: a recompensa traz uma bússola que aponta direto para o lugar. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar.
 
 **Tarefa:** Pedir a localização da Arena da Manopla
-**Recompensas:** Coordenadas da Arena da Manopla
+**Recompensas:** Bússola e coordenadas: Arena da Manopla
 
 ### 14. A Arena da Manopla
 **Depois de:** A Mão de Ferro
@@ -912,9 +928,11 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > "O Everbright, de luz e gelo eterno, e o Everdawn, onde o sol nunca termina de nascer. Mas os fragmentos que caíram por lá os transformaram em monstros. Quatro deles estão lá em cima. Os outros dois, eu ainda não sei."
 >
 > "Existe um Guardião do Portal que vive em uma casa no nosso mundo e sabe abrir o caminho. Leve este Isqueiro Zeal e os tijolos que separei."
+>
+> Bússola: a recompensa traz uma bússola que aponta direto para o lugar. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar.
 
 **Tarefa:** Partir para além do céu
-**Recompensas:** Mapa: Casa do Guardião do Portal; Isqueiro Zeal; Tijolos de pedra turquesa x16; Tijolos de pedra lunar x16; 5 níveis de XP
+**Recompensas:** Mapa: Casa do Guardião do Portal e bússola; Isqueiro Zeal; Tijolos de pedra turquesa x16; Tijolos de pedra lunar x16; 5 níveis de XP
 
 ### 2. A Casa do Guardião
 **Depois de:** Além do Céu
@@ -960,9 +978,11 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Mestre Vellan: "O primeiro guardião, o Summoner (o Invocador), se trancou numa masmorra de luz cegante, a Masmorra Ofuscante do Everbright. Ele chama criaturas para lutar por ele."
 >
 > Pegue a recompensa estando no Everbright: as coordenadas aparecem no chat.
+>
+> Bússola: a recompensa traz uma bússola que aponta direto para o lugar. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar.
 
 **Tarefa:** Pedir a localização da masmorra
-**Recompensas:** Coordenadas: Masmorra do Invocador; Poção de Cura x3
+**Recompensas:** Bússola e coordenadas: Masmorra do Invocador; Poção de Cura x3
 
 ### 6. Entrar na masmorra
 **Depois de:** Masmorra do Invocador
@@ -1000,9 +1020,11 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Mestre Vellan: "O segundo guardião do Everbright virou uma árvore viva gigante, o Starlit Crusher (o Esmagador Estelar). Ele vive numa masmorra coberta de mato, nos pinheiros nevados."
 >
 > Pegue a recompensa estando no Everbright: as coordenadas aparecem no chat.
+>
+> Bússola: a recompensa traz uma bússola que aponta direto para o lugar. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar.
 
 **Tarefa:** Pedir a localização da masmorra
-**Recompensas:** Coordenadas: Masmorra da Natureza; Poção de Cura x3
+**Recompensas:** Bússola e coordenadas: Masmorra da Natureza; Poção de Cura x3
 
 ### 10. Entrar na masmorra
 **Depois de:** Masmorra da Natureza
@@ -1038,9 +1060,11 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Mestre Vellan: "No Everdawn, o guardião Alchemist (o Alquimista) passou séculos fazendo poções com o poder do fragmento, na Masmorra Ofuscante do Everdawn. Ele não é mais humano."
 >
 > Pegue a recompensa estando no Everdawn: as coordenadas aparecem no chat.
+>
+> Bússola: a recompensa traz uma bússola que aponta direto para o lugar. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar.
 
 **Tarefa:** Pedir a localização da masmorra
-**Recompensas:** Coordenadas: Masmorra do Alquimista; Poção de Cura x3
+**Recompensas:** Bússola e coordenadas: Masmorra do Alquimista; Poção de Cura x3
 
 ### 14. Entrar na masmorra
 **Depois de:** Masmorra do Alquimista
@@ -1078,9 +1102,11 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Mestre Vellan: "O quarto e último guardião do Everdawn virou uma aranha gigante, a Arachnarch (a Aracnarca). Ela fez um ninho numa masmorra venenosa na floresta de bordos."
 >
 > Pegue a recompensa estando no Everdawn: as coordenadas aparecem no chat.
+>
+> Bússola: a recompensa traz uma bússola que aponta direto para o lugar. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar.
 
 **Tarefa:** Pedir a localização da masmorra
-**Recompensas:** Coordenadas: Masmorra do Veneno; Poção de Cura x3
+**Recompensas:** Bússola e coordenadas: Masmorra do Veneno; Poção de Cura x3
 
 ### 18. Entrar na masmorra
 **Depois de:** Masmorra do Veneno
@@ -1143,9 +1169,11 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > "A Ordem achou uma fortaleza escondida no subsolo e mandou as coordenadas. Se quiser procurar outra, jogue um Olho do Ender para o alto e siga para onde ele voar."
 >
 > Pegue a recompensa no mundo normal: as coordenadas aparecem no chat.
+>
+> Bússola: a recompensa traz uma bússola que aponta direto para o lugar. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar.
 
 **Tarefa:** Começar a última jornada
-**Recompensas:** Coordenadas da fortaleza do End; Olho de Ender x4; 5 níveis de XP
+**Recompensas:** Bússola e coordenadas: fortaleza do End; Olho de Ender x4; 5 níveis de XP
 
 ### 2. A Fortaleza Escondida
 **Depois de:** O Fim do Selo
@@ -1195,9 +1223,11 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Esta frente e a do Monolito Negro podem ser feitas em qualquer ordem.
 >
 > Pegue a recompensa estando no End: as coordenadas aparecem no chat.
+>
+> Bússola: a recompensa traz uma bússola que aponta direto para o lugar. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar.
 
 **Tarefa:** Pedir a localização da Cidadela
-**Recompensas:** Coordenadas da Cidadela Arruinada; Pérola de Ender x8
+**Recompensas:** Bússola e coordenadas: Cidadela Arruinada; Pérola de Ender x8
 
 ### 7. Dentro da Cidadela
 **Depois de:** A Cidadela Arruinada
@@ -1228,9 +1258,11 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Esta frente e a da Cidadela Arruinada podem ser feitas em qualquer ordem.
 >
 > Pegue a recompensa estando no End: as coordenadas aparecem no chat.
+>
+> Bússola: a recompensa traz uma bússola que aponta direto para o lugar. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar.
 
 **Tarefa:** Pedir a localização da Arena de Obsidiana
-**Recompensas:** Coordenadas da Arena de Obsidiana; Olho de Ender x4
+**Recompensas:** Bússola e coordenadas: Arena de Obsidiana; Olho de Ender x4
 
 ### 10. A Arena de Obsidiana
 **Depois de:** O Monolito Negro
@@ -1265,9 +1297,11 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Se você já usou a estrela (num sinalizador, por exemplo), invoque outro Wither para conseguir uma nova. Os crânios vêm das fortalezas do Nether.
 >
 > Pegue a recompensa no mundo normal: as coordenadas aparecem no chat.
+>
+> Bússola: a recompensa traz uma bússola que aponta direto para o lugar. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar.
 
 **Tarefa:** Obter uma Estrela do Nether
-**Recompensas:** Coordenadas da Fábrica Antiga; Poção de Cura (forte) x4; Poção de Força (forte) x2; Maçã Dourada Encantada x2
+**Recompensas:** Bússola e coordenadas: Fábrica Antiga; Poção de Cura (forte) x4; Poção de Força (forte) x2; Maçã Dourada Encantada x2
 
 ### 13. A Fábrica Antiga
 **Depois de:** A Verdade sobre o Selo
@@ -1306,9 +1340,11 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > "Com o núcleo arrancado, a porta enfraquece a cada dia. Se ele sair sozinho, nada mais vai pará-lo. Você precisa entrar lá primeiro."
 >
 > Pegue a recompensa estando no Nether: as coordenadas aparecem no chat.
+>
+> Bússola: a recompensa traz uma bússola que aponta direto para o lugar. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar.
 
 **Tarefa:** Estou pronto
-**Recompensas:** Coordenadas da Arena do Submundo; Poção de Resistência ao Fogo (longa) x3; Poção de Cura (forte) x4; Maçã Dourada Encantada x2
+**Recompensas:** Bússola e coordenadas: Arena do Submundo; Poção de Resistência ao Fogo (longa) x3; Poção de Cura (forte) x4; Maçã Dourada Encantada x2
 
 ### 16. A Arena do Submundo
 **Depois de:** A Porta do Submundo
@@ -1382,9 +1418,11 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Nas cavernas verdes e úmidas cresce uma flor gigante e carnívora, a Flor do Vazio. A Ordem já localizou uma delas.
 >
 > Pegue a recompensa no mundo normal: as coordenadas aparecem no chat.
+>
+> Bússola: a recompensa traz uma bússola que aponta direto para o lugar. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar.
 
 **Tarefa:** Pedir a localização
-**Recompensas:** Coordenadas da Flor do Vazio
+**Recompensas:** Bússola e coordenadas: Flor do Vazio
 
 ### 22. Lendário: Flor do Vazio  (chefe, opcional)
 **Depois de:** A Flor do Vazio
@@ -1404,9 +1442,11 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Ele é invencível fora da água. Leve poções de respiração aquática.
 >
 > Pegue a recompensa no mundo normal: as coordenadas aparecem no chat.
+>
+> Bússola: a recompensa traz uma bússola que aponta direto para o lugar. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar.
 
 **Tarefa:** Pedir a localização
-**Recompensas:** Coordenadas da Cidade Afundada; Sacrifício Abissal; Poção de Respiração Aquática (longa) x4
+**Recompensas:** Bússola e coordenadas: Cidade Afundada; Sacrifício Abissal; Poção de Respiração Aquática (longa) x4
 
 ### 24. Lendário: O Leviatã  (chefe, opcional)
 **Depois de:** A Cidade Afundada
@@ -1446,9 +1486,11 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Mais fácil: a partir do Ato 2
 >
 > Pegue a recompensa para ver no chat as coordenadas de onde Sirok mora.
+>
+> Bússola: a recompensa traz uma bússola que aponta direto para o lugar. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar.
 
 **Tarefa:** Pedir a localização
-**Recompensas:** Coordenadas: Sirok; Balde de Leite
+**Recompensas:** Bússola e coordenadas: Sirok; Balde de Leite
 
 ### 3. Sirok, a Minhoca de Areia  (chefe, opcional)
 **Depois de:** Caçada: Sirok
@@ -1473,9 +1515,11 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Fácil: a partir do Ato 2
 >
 > Pegue a recompensa para ver no chat as coordenadas de onde Tongbi mora.
+>
+> Bússola: a recompensa traz uma bússola que aponta direto para o lugar. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar.
 
 **Tarefa:** Pedir a localização
-**Recompensas:** Coordenadas: Tongbi; Poção de Queda Lenta (longa) x2
+**Recompensas:** Bússola e coordenadas: Tongbi; Poção de Queda Lenta (longa) x2
 
 ### 5. Tongbi, o Escultor  (chefe, opcional)
 **Depois de:** Caçada: Tongbi
@@ -1500,9 +1544,11 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Médio: a partir do Ato 3
 >
 > Pegue a recompensa para ver no chat as coordenadas do local onde o Lich da Noite vive.
+>
+> Bússola: a recompensa traz uma bússola que aponta direto para o lugar. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar.
 
 **Tarefa:** Pedir a localização
-**Recompensas:** Coordenadas: O Lich da Noite; Poção de Resistência ao Fogo (longa) x2
+**Recompensas:** Bússola e coordenadas: O Lich da Noite; Poção de Resistência ao Fogo (longa) x2
 
 ### 7. O Lich da Noite  (chefe, opcional)
 **Depois de:** Caçada: O Lich da Noite
@@ -1527,9 +1573,11 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Médio: a partir do Ato 3
 >
 > Pegue a recompensa para ver no chat as coordenadas de onde Skor mora.
+>
+> Bússola: a recompensa traz uma bússola que aponta direto para o lugar. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar.
 
 **Tarefa:** Pedir a localização
-**Recompensas:** Coordenadas: Skor; Poção de Cura (forte) x2
+**Recompensas:** Bússola e coordenadas: Skor; Poção de Cura (forte) x2
 
 ### 9. Skor, o Yeti  (chefe, opcional)
 **Depois de:** Caçada: Skor
@@ -1581,9 +1629,11 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Difícil: a partir do Ato 4
 >
 > Pegue a recompensa para ver no chat as coordenadas de onde Ashlord mora.
+>
+> Bússola: a recompensa traz uma bússola que aponta direto para o lugar. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar.
 
 **Tarefa:** Pedir a localização
-**Recompensas:** Coordenadas: Ashlord; Poção de Resistência ao Fogo (longa) x4
+**Recompensas:** Bússola e coordenadas: Ashlord; Poção de Resistência ao Fogo (longa) x4
 
 ### 13. Ashlord, o Dragão Infernal  (chefe, opcional)
 **Depois de:** Caçada: Ashlord
@@ -1608,9 +1658,11 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Muito difícil: a partir do Ato 5
 >
 > Pegue a recompensa para ver no chat as coordenadas do local onde o Remanescente Antigo está.
+>
+> Bússola: a recompensa traz uma bússola que aponta direto para o lugar. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar.
 
 **Tarefa:** Pedir a localização
-**Recompensas:** Coordenadas: O Remanescente Antigo; Pincel
+**Recompensas:** Bússola e coordenadas: O Remanescente Antigo; Pincel
 
 ### 15. O Remanescente Antigo  (chefe, opcional)
 **Depois de:** Caçada: O Remanescente Antigo
@@ -1635,9 +1687,11 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Muito difícil: depois da história
 >
 > Pegue a recompensa para ver no chat as coordenadas de onde Maledictus mora.
+>
+> Bússola: a recompensa traz uma bússola que aponta direto para o lugar. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar.
 
 **Tarefa:** Pedir a localização
-**Recompensas:** Coordenadas: Maledictus; Alavanca; Tocha de Redstone x2
+**Recompensas:** Bússola e coordenadas: Maledictus; Alavanca; Tocha de Redstone x2
 
 ### 17. Maledictus  (chefe, opcional)
 **Depois de:** Caçada: Maledictus
@@ -1662,9 +1716,11 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Muito difícil: depois da história
 >
 > Pegue a recompensa para ver no chat as coordenadas de onde Nerakyss mora.
+>
+> Bússola: a recompensa traz uma bússola que aponta direto para o lugar. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar.
 
 **Tarefa:** Pedir a localização
-**Recompensas:** Coordenadas: Nerakyss; Poção de Respiração Aquática (longa) x4
+**Recompensas:** Bússola e coordenadas: Nerakyss; Poção de Respiração Aquática (longa) x4
 
 ### 19. Nerakyss, o Kraken  (chefe, opcional)
 **Depois de:** Caçada: Nerakyss

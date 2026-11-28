@@ -18,7 +18,7 @@
 			icon: "blue_skies:zeal_lighter"
 			shape: "gear"
 			size: 2.0d
-			description: ["&6Mestre Vellan&r: \"Encontrei nos arquivos mais antigos da Ordem: seis dos sete guardiões do Selo não morreram. Eles se refugiaram em dois mundos acima das nuvens e sobreviveram por trezentos anos.\"", "", "&o\"O &bEverbright&o, de luz e gelo eterno, e o &6Everdawn&o, onde o sol nunca termina de nascer. Mas os fragmentos que caíram por lá os transformaram em monstros. Quatro deles estão lá em cima. Os outros dois, eu ainda não sei.\"", "", "&o\"Existe um &fGuardião do Portal&o que vive em uma casa no nosso mundo e sabe abrir o caminho. Leve este &fIsqueiro Zeal&o e os tijolos que separei.\""]
+			description: ["&6Mestre Vellan&r: \"Encontrei nos arquivos mais antigos da Ordem: seis dos sete guardiões do Selo não morreram. Eles se refugiaram em dois mundos acima das nuvens e sobreviveram por trezentos anos.\"", "", "&o\"O &bEverbright&o, de luz e gelo eterno, e o &6Everdawn&o, onde o sol nunca termina de nascer. Mas os fragmentos que caíram por lá os transformaram em monstros. Quatro deles estão lá em cima. Os outros dois, eu ainda não sei.\"", "", "&o\"Existe um &fGuardião do Portal&o que vive em uma casa no nosso mundo e sabe abrir o caminho. Leve este &fIsqueiro Zeal&o e os tijolos que separei.\"", "", "&eBússola:&r a recompensa traz uma &fbússola que aponta direto para o lugar&r. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar."]
 			dependencies: ["6191703B0919D2E4"]
 			tasks: [
 				{
@@ -31,10 +31,10 @@
 				{
 					id: "50BD1D40611C1B9C"
 					type: "command"
-					command: "/loot give {p} loot terras_partidas:mapas/casa_do_guardiao"
+					command: "/execute as {p} at @s run function terras_partidas:bussola/casa_do_guardiao"
 					elevate_perms: true
 					silent: true
-					title: "Mapa: Casa do Guardião do Portal"
+					title: "Mapa: Casa do Guardião do Portal e bússola"
 					icon: "minecraft:filled_map"
 				}
 				{
@@ -171,7 +171,7 @@
 			x: 6.0d
 			y: 0.0d
 			icon: "minecraft:compass"
-			description: ["&6Mestre Vellan&r: \"O primeiro guardião, o &fSummoner&r (o Invocador), se trancou numa masmorra de luz cegante, a Masmorra Ofuscante do Everbright. Ele chama criaturas para lutar por ele.\"", "", "&7Pegue a recompensa &festando no Everbright&7: as coordenadas aparecem no chat.&r"]
+			description: ["&6Mestre Vellan&r: \"O primeiro guardião, o &fSummoner&r (o Invocador), se trancou numa masmorra de luz cegante, a Masmorra Ofuscante do Everbright. Ele chama criaturas para lutar por ele.\"", "", "&7Pegue a recompensa &festando no Everbright&7: as coordenadas aparecem no chat.&r", "", "&eBússola:&r a recompensa traz uma &fbússola que aponta direto para o lugar&r. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar."]
 			dependencies: ["1F3C25F6B028FEF2"]
 			tasks: [
 				{
@@ -184,10 +184,10 @@
 				{
 					id: "56ECAEA14544DE51"
 					type: "command"
-					command: "/execute in blue_skies:everbright run locate structure blue_skies:everbright_blinding_dungeon"
+					command: "/execute as {p} at @s run function terras_partidas:bussola/blue_skies_everbright_blinding_dungeon"
 					elevate_perms: true
-					silent: false
-					title: "Coordenadas: Masmorra do Invocador"
+					silent: true
+					title: "Bússola e coordenadas: Masmorra do Invocador"
 					icon: "minecraft:compass"
 				}
 				{
@@ -333,7 +333,7 @@
 			x: 14.0d
 			y: 0.0d
 			icon: "minecraft:compass"
-			description: ["&6Mestre Vellan&r: \"O segundo guardião do Everbright virou uma árvore viva gigante, o &fStarlit Crusher&r (o Esmagador Estelar). Ele vive numa masmorra coberta de mato, nos pinheiros nevados.\"", "", "&7Pegue a recompensa &festando no Everbright&7: as coordenadas aparecem no chat.&r"]
+			description: ["&6Mestre Vellan&r: \"O segundo guardião do Everbright virou uma árvore viva gigante, o &fStarlit Crusher&r (o Esmagador Estelar). Ele vive numa masmorra coberta de mato, nos pinheiros nevados.\"", "", "&7Pegue a recompensa &festando no Everbright&7: as coordenadas aparecem no chat.&r", "", "&eBússola:&r a recompensa traz uma &fbússola que aponta direto para o lugar&r. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar."]
 			dependencies: ["3C47FC03294F8851"]
 			tasks: [
 				{
@@ -346,10 +346,10 @@
 				{
 					id: "3A6707FCBD685523"
 					type: "command"
-					command: "/execute in blue_skies:everbright run locate structure blue_skies:nature_dungeon"
+					command: "/execute as {p} at @s run function terras_partidas:bussola/blue_skies_nature_dungeon"
 					elevate_perms: true
-					silent: false
-					title: "Coordenadas: Masmorra da Natureza"
+					silent: true
+					title: "Bússola e coordenadas: Masmorra da Natureza"
 					icon: "minecraft:compass"
 				}
 				{
@@ -495,7 +495,7 @@
 			x: 6.0d
 			y: 1.5d
 			icon: "minecraft:compass"
-			description: ["&6Mestre Vellan&r: \"No Everdawn, o guardião &fAlchemist&r (o Alquimista) passou séculos fazendo poções com o poder do fragmento, na Masmorra Ofuscante do Everdawn. Ele não é mais humano.\"", "", "&7Pegue a recompensa &festando no Everdawn&7: as coordenadas aparecem no chat.&r"]
+			description: ["&6Mestre Vellan&r: \"No Everdawn, o guardião &fAlchemist&r (o Alquimista) passou séculos fazendo poções com o poder do fragmento, na Masmorra Ofuscante do Everdawn. Ele não é mais humano.\"", "", "&7Pegue a recompensa &festando no Everdawn&7: as coordenadas aparecem no chat.&r", "", "&eBússola:&r a recompensa traz uma &fbússola que aponta direto para o lugar&r. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar."]
 			dependencies: ["14A6D2F7F41AF96F"]
 			tasks: [
 				{
@@ -508,10 +508,10 @@
 				{
 					id: "0349354B02240D9A"
 					type: "command"
-					command: "/execute in blue_skies:everdawn run locate structure blue_skies:everdawn_blinding_dungeon"
+					command: "/execute as {p} at @s run function terras_partidas:bussola/blue_skies_everdawn_blinding_dungeon"
 					elevate_perms: true
-					silent: false
-					title: "Coordenadas: Masmorra do Alquimista"
+					silent: true
+					title: "Bússola e coordenadas: Masmorra do Alquimista"
 					icon: "minecraft:compass"
 				}
 				{
@@ -657,7 +657,7 @@
 			x: 14.0d
 			y: 1.5d
 			icon: "minecraft:compass"
-			description: ["&6Mestre Vellan&r: \"O quarto e último guardião do Everdawn virou uma aranha gigante, a &fArachnarch&r (a Aracnarca). Ela fez um ninho numa masmorra venenosa na floresta de bordos.\"", "", "&7Pegue a recompensa &festando no Everdawn&7: as coordenadas aparecem no chat.&r"]
+			description: ["&6Mestre Vellan&r: \"O quarto e último guardião do Everdawn virou uma aranha gigante, a &fArachnarch&r (a Aracnarca). Ela fez um ninho numa masmorra venenosa na floresta de bordos.\"", "", "&7Pegue a recompensa &festando no Everdawn&7: as coordenadas aparecem no chat.&r", "", "&eBússola:&r a recompensa traz uma &fbússola que aponta direto para o lugar&r. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar."]
 			dependencies: ["31689D5BC8FB62E8"]
 			tasks: [
 				{
@@ -670,10 +670,10 @@
 				{
 					id: "497AC8D976220A78"
 					type: "command"
-					command: "/execute in blue_skies:everdawn run locate structure blue_skies:poison_dungeon"
+					command: "/execute as {p} at @s run function terras_partidas:bussola/blue_skies_poison_dungeon"
 					elevate_perms: true
-					silent: false
-					title: "Coordenadas: Masmorra do Veneno"
+					silent: true
+					title: "Bússola e coordenadas: Masmorra do Veneno"
 					icon: "minecraft:compass"
 				}
 				{

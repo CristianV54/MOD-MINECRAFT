@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:map",
+          "functions": [
+            {
+              "function": "minecraft:exploration_map",
+              "destination": "terras_partidas:alvo/block_factorys_bosses_kraken_ship",
+              "decoration": "red_x",
+              "zoom": 1,
+              "search_radius": 100,
+              "skip_existing_chunks": false
+            },
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{tp_alvo:\"block_factorys_bosses_kraken_ship\"}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

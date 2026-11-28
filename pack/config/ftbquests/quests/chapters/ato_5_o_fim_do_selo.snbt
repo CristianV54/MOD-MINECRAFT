@@ -18,7 +18,7 @@
 			icon: "minecraft:ender_eye"
 			shape: "gear"
 			size: 2.0d
-			description: ["&6Mestre Vellan&r: \"Quinze fragmentos. Falta pouco.\"", "", "&o\"O Selo foi quebrado no &5End&o. O Dragão guarda o portal do outro lado, e os dois últimos guardiões corrompidos esperam por você no vazio.\"", "", "&o\"A Ordem achou uma fortaleza escondida no subsolo e mandou as coordenadas. Se quiser procurar outra, jogue um Olho do Ender para o alto e siga para onde ele voar.\"", "", "&7Pegue a recompensa &fno mundo normal&7: as coordenadas aparecem no chat.&r"]
+			description: ["&6Mestre Vellan&r: \"Quinze fragmentos. Falta pouco.\"", "", "&o\"O Selo foi quebrado no &5End&o. O Dragão guarda o portal do outro lado, e os dois últimos guardiões corrompidos esperam por você no vazio.\"", "", "&o\"A Ordem achou uma fortaleza escondida no subsolo e mandou as coordenadas. Se quiser procurar outra, jogue um Olho do Ender para o alto e siga para onde ele voar.\"", "", "&7Pegue a recompensa &fno mundo normal&7: as coordenadas aparecem no chat.&r", "", "&eBússola:&r a recompensa traz uma &fbússola que aponta direto para o lugar&r. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar."]
 			dependencies: ["75ACF07311A3832B"]
 			tasks: [
 				{
@@ -31,10 +31,10 @@
 				{
 					id: "67ED024CD7035B7A"
 					type: "command"
-					command: "/execute in minecraft:overworld run locate structure betterstrongholds:stronghold"
+					command: "/execute as {p} at @s run function terras_partidas:bussola/betterstrongholds_stronghold"
 					elevate_perms: true
-					silent: false
-					title: "Coordenadas da fortaleza do End"
+					silent: true
+					title: "Bússola e coordenadas: fortaleza do End"
 					icon: "minecraft:compass"
 				}
 				{
@@ -227,7 +227,7 @@
 			y: 1.5d
 			subtitle: "Primeiro guardião do vazio"
 			icon: "minecraft:purpur_block"
-			description: ["&6Mestre Vellan&r: \"Nas ilhas distantes do End existe uma cidadela em ruínas. O &fGuardião Ender&r vigia um altar no coração dela.\"", "", "&7Para chegar às ilhas de fora, use o portal pequeno que aparece depois que o Dragão morre (jogue uma pérola do Ender nele).&r", "&7Esta frente e a do Monolito Negro podem ser feitas em qualquer ordem.&r", "", "&7Pegue a recompensa &festando no End&7: as coordenadas aparecem no chat.&r"]
+			description: ["&6Mestre Vellan&r: \"Nas ilhas distantes do End existe uma cidadela em ruínas. O &fGuardião Ender&r vigia um altar no coração dela.\"", "", "&7Para chegar às ilhas de fora, use o portal pequeno que aparece depois que o Dragão morre (jogue uma pérola do Ender nele).&r", "&7Esta frente e a do Monolito Negro podem ser feitas em qualquer ordem.&r", "", "&7Pegue a recompensa &festando no End&7: as coordenadas aparecem no chat.&r", "", "&eBússola:&r a recompensa traz uma &fbússola que aponta direto para o lugar&r. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar."]
 			dependencies: ["5171C3E6F46EE884"]
 			tasks: [
 				{
@@ -240,10 +240,10 @@
 				{
 					id: "4D1DA3D983F7E666"
 					type: "command"
-					command: "/execute in minecraft:the_end run locate structure cataclysm:ruined_citadel"
+					command: "/execute as {p} at @s run function terras_partidas:bussola/cataclysm_ruined_citadel"
 					elevate_perms: true
-					silent: false
-					title: "Coordenadas da Cidadela Arruinada"
+					silent: true
+					title: "Bússola e coordenadas: Cidadela Arruinada"
 					icon: "minecraft:compass"
 				}
 				{
@@ -371,7 +371,7 @@
 			y: 3.0d
 			subtitle: "Segundo guardião do vazio"
 			icon: "minecraft:obsidian"
-			description: ["&6Mestre Vellan&r: \"Existe um monolito vivo de obsidiana, o &fObsidilith&r. Ele dorme numa arena de obsidiana. Para acordá-lo, coloque um &fOlho do Ender&r no altar da arena.\"", "", "&7Esta frente e a da Cidadela Arruinada podem ser feitas em qualquer ordem.&r", "", "&7Pegue a recompensa &festando no End&7: as coordenadas aparecem no chat.&r"]
+			description: ["&6Mestre Vellan&r: \"Existe um monolito vivo de obsidiana, o &fObsidilith&r. Ele dorme numa arena de obsidiana. Para acordá-lo, coloque um &fOlho do Ender&r no altar da arena.\"", "", "&7Esta frente e a da Cidadela Arruinada podem ser feitas em qualquer ordem.&r", "", "&7Pegue a recompensa &festando no End&7: as coordenadas aparecem no chat.&r", "", "&eBússola:&r a recompensa traz uma &fbússola que aponta direto para o lugar&r. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar."]
 			dependencies: ["5171C3E6F46EE884"]
 			tasks: [
 				{
@@ -384,10 +384,10 @@
 				{
 					id: "2EEDE5229449F1BB"
 					type: "command"
-					command: "/execute in minecraft:the_end run locate structure bosses_of_mass_destruction:obsidilith_arena"
+					command: "/execute as {p} at @s run function terras_partidas:bussola/bosses_of_mass_destruction_obsidilith_arena"
 					elevate_perms: true
-					silent: false
-					title: "Coordenadas da Arena de Obsidiana"
+					silent: true
+					title: "Bússola e coordenadas: Arena de Obsidiana"
 					icon: "minecraft:compass"
 				}
 				{
@@ -505,7 +505,7 @@
 			icon: "minecraft:nether_star"
 			shape: "hexagon"
 			size: 1.5d
-			description: ["&6Mestre Vellan&r: \"Dezoito fragmentos... e o Selo ainda não fecha. Falta o núcleo, o coração que mantém todos os pedaços unidos.\"", "", "&o\"Agora eu entendo. O mal antigo nunca foi um monstro. Era uma máquina de guerra, o &cArauto&o, construída para destruir o mundo. Os guardiões não conseguiram destruí-la, então a desligaram. Depois descobriram que o núcleo dela conseguia conter um poder ainda pior, e o transformaram no coração do Selo: o décimo nono fragmento.\"", "", "&o\"Ela está numa fábrica antiga, enterrada fundo nas cavernas. Para despertá-la e arrancar o fragmento, é preciso o poder de uma &fEstrela do Nether&o. A mesma que você tirou do Wither.\"", "", "Tenha uma &fEstrela do Nether&r no inventário.", "&7Se você já usou a estrela (num sinalizador, por exemplo), invoque outro Wither para conseguir uma nova. Os crânios vêm das fortalezas do Nether.&r", "", "&7Pegue a recompensa &fno mundo normal&7: as coordenadas aparecem no chat.&r"]
+			description: ["&6Mestre Vellan&r: \"Dezoito fragmentos... e o Selo ainda não fecha. Falta o núcleo, o coração que mantém todos os pedaços unidos.\"", "", "&o\"Agora eu entendo. O mal antigo nunca foi um monstro. Era uma máquina de guerra, o &cArauto&o, construída para destruir o mundo. Os guardiões não conseguiram destruí-la, então a desligaram. Depois descobriram que o núcleo dela conseguia conter um poder ainda pior, e o transformaram no coração do Selo: o décimo nono fragmento.\"", "", "&o\"Ela está numa fábrica antiga, enterrada fundo nas cavernas. Para despertá-la e arrancar o fragmento, é preciso o poder de uma &fEstrela do Nether&o. A mesma que você tirou do Wither.\"", "", "Tenha uma &fEstrela do Nether&r no inventário.", "&7Se você já usou a estrela (num sinalizador, por exemplo), invoque outro Wither para conseguir uma nova. Os crânios vêm das fortalezas do Nether.&r", "", "&7Pegue a recompensa &fno mundo normal&7: as coordenadas aparecem no chat.&r", "", "&eBússola:&r a recompensa traz uma &fbússola que aponta direto para o lugar&r. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar."]
 			dependencies: ["271B4CCE60F7E22F", "52AC667E6ADB8873"]
 			tasks: [
 				{
@@ -520,10 +520,10 @@
 				{
 					id: "43F21FE98B40E89D"
 					type: "command"
-					command: "/execute in minecraft:overworld run locate structure cataclysm:ancient_factory"
+					command: "/execute as {p} at @s run function terras_partidas:bussola/cataclysm_ancient_factory"
 					elevate_perms: true
-					silent: false
-					title: "Coordenadas da Fábrica Antiga"
+					silent: true
+					title: "Bússola e coordenadas: Fábrica Antiga"
 					icon: "minecraft:compass"
 				}
 				{
@@ -665,7 +665,7 @@
 			icon: "minecraft:soul_lantern"
 			shape: "hexagon"
 			size: 1.5d
-			description: ["&6Mestre Vellan&r: \"Eu estava errado. O Arauto nunca foi o mal antigo. Ele era o &fcarcereiro&o.\"", "", "&o\"Lembra do nome gravado na fortaleza? Muito antes do Selo existir, um cavaleiro vendeu a alma ao submundo em troca de poder: &3Helvar&o. Os sete guardiões não conseguiram matá-lo. Prenderam-no numa arena no fundo do Nether.\"", "", "&o\"O núcleo do Arauto era a única coisa capaz de conter a energia de Helvar. Por isso ele virou o coração do Selo: enquanto o núcleo estava no lugar, a porta continuava trancada. Quando você arrancou o fragmento, a prisão começou a ruir.\"", "", "&o\"Com o núcleo arrancado, a porta enfraquece a cada dia. Se ele sair sozinho, nada mais vai pará-lo. Você precisa entrar lá primeiro.\"", "", "&7Pegue a recompensa &festando no Nether&7: as coordenadas aparecem no chat.&r"]
+			description: ["&6Mestre Vellan&r: \"Eu estava errado. O Arauto nunca foi o mal antigo. Ele era o &fcarcereiro&o.\"", "", "&o\"Lembra do nome gravado na fortaleza? Muito antes do Selo existir, um cavaleiro vendeu a alma ao submundo em troca de poder: &3Helvar&o. Os sete guardiões não conseguiram matá-lo. Prenderam-no numa arena no fundo do Nether.\"", "", "&o\"O núcleo do Arauto era a única coisa capaz de conter a energia de Helvar. Por isso ele virou o coração do Selo: enquanto o núcleo estava no lugar, a porta continuava trancada. Quando você arrancou o fragmento, a prisão começou a ruir.\"", "", "&o\"Com o núcleo arrancado, a porta enfraquece a cada dia. Se ele sair sozinho, nada mais vai pará-lo. Você precisa entrar lá primeiro.\"", "", "&7Pegue a recompensa &festando no Nether&7: as coordenadas aparecem no chat.&r", "", "&eBússola:&r a recompensa traz uma &fbússola que aponta direto para o lugar&r. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar."]
 			dependencies: ["07409C87B9FB6E33"]
 			tasks: [
 				{
@@ -678,10 +678,10 @@
 				{
 					id: "6611A29BE1C0235E"
 					type: "command"
-					command: "/execute in minecraft:the_nether run locate structure block_factorys_bosses:underworld_arena"
+					command: "/execute as {p} at @s run function terras_partidas:bussola/block_factorys_bosses_underworld_arena"
 					elevate_perms: true
-					silent: false
-					title: "Coordenadas da Arena do Submundo"
+					silent: true
+					title: "Bússola e coordenadas: Arena do Submundo"
 					icon: "minecraft:compass"
 				}
 				{
@@ -955,7 +955,7 @@
 			x: 4.0d
 			y: 12.0d
 			icon: "minecraft:spore_blossom"
-			description: ["Nas cavernas verdes e úmidas cresce uma flor gigante e carnívora, a &cFlor do Vazio&r. A Ordem já localizou uma delas.", "", "&7Pegue a recompensa &fno mundo normal&7: as coordenadas aparecem no chat.&r"]
+			description: ["Nas cavernas verdes e úmidas cresce uma flor gigante e carnívora, a &cFlor do Vazio&r. A Ordem já localizou uma delas.", "", "&7Pegue a recompensa &fno mundo normal&7: as coordenadas aparecem no chat.&r", "", "&eBússola:&r a recompensa traz uma &fbússola que aponta direto para o lugar&r. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar."]
 			dependencies: ["649B209061CE456E"]
 			optional: true
 			tasks: [
@@ -969,10 +969,10 @@
 				{
 					id: "1160CAED15C3AC19"
 					type: "command"
-					command: "/execute in minecraft:overworld run locate structure bosses_of_mass_destruction:void_blossom"
+					command: "/execute as {p} at @s run function terras_partidas:bussola/bosses_of_mass_destruction_void_blossom"
 					elevate_perms: true
-					silent: false
-					title: "Coordenadas da Flor do Vazio"
+					silent: true
+					title: "Bússola e coordenadas: Flor do Vazio"
 					icon: "minecraft:compass"
 				}
 			]
@@ -1026,7 +1026,7 @@
 			x: 4.0d
 			y: 13.5d
 			icon: "minecraft:prismarine_bricks"
-			description: ["No fundo do oceano existe uma cidade afundada. No altar dela, um &cLeviatã&r espera ser chamado.", "", "Use o &fSacrifício Abissal&r no &fAltar do Abismo&r da cidade para chamá-lo. &cO sacrifício é gasto ao chamar o Leviatã.&r", "&7Ele é invencível fora da água. Leve poções de respiração aquática.&r", "", "&7Pegue a recompensa &fno mundo normal&7: as coordenadas aparecem no chat.&r"]
+			description: ["No fundo do oceano existe uma cidade afundada. No altar dela, um &cLeviatã&r espera ser chamado.", "", "Use o &fSacrifício Abissal&r no &fAltar do Abismo&r da cidade para chamá-lo. &cO sacrifício é gasto ao chamar o Leviatã.&r", "&7Ele é invencível fora da água. Leve poções de respiração aquática.&r", "", "&7Pegue a recompensa &fno mundo normal&7: as coordenadas aparecem no chat.&r", "", "&eBússola:&r a recompensa traz uma &fbússola que aponta direto para o lugar&r. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar."]
 			dependencies: ["649B209061CE456E"]
 			optional: true
 			tasks: [
@@ -1040,10 +1040,10 @@
 				{
 					id: "11BA30BD690DCC66"
 					type: "command"
-					command: "/execute in minecraft:overworld run locate structure cataclysm:sunken_city"
+					command: "/execute as {p} at @s run function terras_partidas:bussola/cataclysm_sunken_city"
 					elevate_perms: true
-					silent: false
-					title: "Coordenadas da Cidade Afundada"
+					silent: true
+					title: "Bússola e coordenadas: Cidade Afundada"
 					icon: "minecraft:compass"
 				}
 				{

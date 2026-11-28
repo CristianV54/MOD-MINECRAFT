@@ -201,6 +201,15 @@ O pacote de recursos `pack/config/openloader/resources/terras_partidas_ptbr/` tr
 - **Placas das estruturas:** o texto de uma placa fica gravado dentro do arquivo da estrutura, então não passa pela tradução normal. O script `tools/traduzir_placas.py` copia as estruturas que têm placa em inglês para o datapack, com o texto em português. São 74 placas em 10 estruturas, a maioria nomes de quadros do Dungeons Arise. Placas com números de quebra-cabeça e nomes próprios ficam como estão.
 - **Inventory Profiles Next:** os 192 textos que faltavam no português do mod (trocas com aldeões, configurações) estão em `tools/traducao_ajustes.json`.
 
+## Bússolas para os destinos
+
+Toda missão que manda o jogador para um lugar dá uma **bússola magnetizada** que aponta direto para ele, além das coordenadas no chat. Quem não sabe ler mapa só precisa seguir a agulha.
+- **Como funciona:** a função `terras_partidas:bussola/<destino>` gera um mapa de exploração (o mesmo cálculo do `/locate`), lê as coordenadas do X dentro dele e cria uma bússola de magnetita apontando para lá. É a mesma bússola que aponta para um bloco de magnetita, só que sem o bloco.
+- **Missões de mapa** (Câmara Forjada, Covil do Frostmaw, Bosque dos Umvuthana, Labirinto de Gelo e Casa do Guardião): o jogador fica com o mapa e ganha a bússola.
+- **Missões de coordenadas** (Nether, céu, End, Lendários e Caçadas): a bússola substitui o antigo `/locate`.
+- **Dimensão:** a bússola só aponta no mundo do destino. Por isso a recompensa das missões do Nether, por exemplo, precisa ser pega dentro do Nether.
+- **Arquivos:** as funções ficam em `functions/bussola/`, os mapas temporários em `loot_tables/alvos/` e as tags de estrutura em `tags/worldgen/structure/alvo/`, todos gerados pelo `tools/gerar_missoes.py`.
+
 ## Livro de feitiços não cai na morte
 
 O espaço do livro de feitiços (do Curios, criado pelo Iron's Spells) tem a regra `ALWAYS_KEEP` em `pack/config/openloader/data/terras_partidas/data/irons_spellbooks/curios/slots/spellbook.json`. Quem morre volta com o livro equipado e os feitiços dele. O resto dos itens vai para o corpo (mod Corpse), como sempre. Um livro guardado no inventário comum, fora desse espaço, cai normalmente.

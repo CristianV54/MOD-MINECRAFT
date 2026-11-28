@@ -209,16 +209,18 @@ class Capitulo:
         return r
 
     def r_mapa(self, nome, titulo):
-        """Mapa do tesouro apontando para a estrutura (loot table do datapack)."""
-        return self.r_comando(f"/loot give {{p}} loot terras_partidas:mapas/{nome}",
-                              titulo=titulo, icone="minecraft:filled_map")
+        """Mapa do tesouro (loot table do datapack) + bússola apontando para o X do mapa."""
+        escrever_bussola(nome, lugar_do_titulo(titulo), "minecraft:overworld", mapa=nome)
+        return self.r_comando(f"/execute as {{p}} at @s run function terras_partidas:bussola/{nome}",
+                              titulo=f"{titulo} e bússola", icone="minecraft:filled_map")
 
     def r_localizar(self, estrutura, titulo, dimensao="minecraft:the_nether"):
-        """Roda /locate e mostra as coordenadas no chat do jogador."""
-        return {"id": self._id("r"), "type": "command",
-                "command": f"/execute in {dimensao} run locate structure {estrutura}",
-                "elevate_perms": True, "silent": False,
-                "title": titulo, "icon": "minecraft:compass"}
+        """Bússola apontando para a estrutura mais próxima + coordenadas no chat."""
+        chave = estrutura.lstrip("#").replace(":", "_").replace("/", "_")
+        lugar = lugar_do_titulo(titulo)
+        escrever_bussola(chave, lugar, dimensao, estrutura=estrutura)
+        return self.r_comando(f"/execute as {{p}} at @s run function terras_partidas:bussola/{chave}",
+                              titulo=f"Bússola e coordenadas: {lugar}", icone="minecraft:compass")
 
     def t_dimensao(self, dimensao, titulo=None):
         t = {"id": self._id("t"), "type": "dimension", "dimension": dimensao}
@@ -259,8 +261,92 @@ class Capitulo:
         q["tasks"] = list(tarefas)
         if recompensas:
             q["rewards"] = list(recompensas)
+        if any("function terras_partidas:bussola/" in r.get("command", "") for r in recompensas):
+            q["description"] = list(q["description"]) + [
+                "", "&eBússola:&r a recompensa traz uma &fbússola que aponta direto para o lugar&r. "
+                    "Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar."]
         self.quests.append(q)
         return q
+
+
+# ---------------------------------------------------------------- BÚSSOLAS PARA OS DESTINOS
+
+MUNDOS = {"minecraft:overworld": "mundo normal", "minecraft:the_nether": "Nether", "minecraft:the_end": "End",
+          "blue_skies:everbright": "Everbright", "blue_skies:everdawn": "Everdawn"}
+
+
+def lugar_do_titulo(titulo):
+    """'Coordenadas da Forja das Almas' -> 'Forja das Almas'; 'Mapa: Câmara Forjada' -> 'Câmara Forjada'."""
+    for prefixo in ("Coordenadas da ", "Coordenadas do ", "Coordenadas de uma ", "Coordenadas de ",
+                    "Coordenadas: ", "Mapa: "):
+        if titulo.startswith(prefixo):
+            return titulo[len(prefixo):]
+    return titulo
+
+
+def escrever_bussola(chave, lugar, dimensao, estrutura=None, mapa=None):
+    """Gera terras_partidas:bussola/<chave>: entrega uma bússola apontando para o destino.
+
+    O jogo calcula o destino gerando um mapa de exploração (o mesmo cálculo do /locate). A função
+    lê as coordenadas do X desse mapa e cria uma bússola magnetizada (como a de magnetita) que
+    aponta para lá. Para as missões de mapa, o mapa fica com o jogador; nas outras, ele é apagado."""
+    dados = os.path.join(PASTA_FUNCOES, "..")
+    if mapa:
+        marca = f'tp_mapa:"{mapa}"'
+        tabela = os.path.join(dados, "loot_tables", "mapas", f"{mapa}.json")
+        loot = json.load(open(tabela, encoding="utf-8"))
+        funcoes = loot["pools"][0]["entries"][0]["functions"]
+        if not any(f["function"] == "minecraft:set_nbt" for f in funcoes):
+            funcoes.append({"function": "minecraft:set_nbt", "tag": "{" + marca + "}"})
+            with open(tabela, "w", encoding="utf-8") as f:
+                json.dump(loot, f, ensure_ascii=False, indent=2)
+        pegar = f"loot give @s loot terras_partidas:mapas/{mapa}"
+    else:
+        marca = f'tp_alvo:"{chave}"'
+        pasta_tag = os.path.join(dados, "tags", "worldgen", "structure", "alvo")
+        os.makedirs(pasta_tag, exist_ok=True)
+        valor = estrutura if not estrutura.startswith("#") else estrutura
+        with open(os.path.join(pasta_tag, f"{chave}.json"), "w", encoding="utf-8") as f:
+            json.dump({"replace": False, "values": [valor]}, f, indent=2)
+        pasta_loot = os.path.join(dados, "loot_tables", "alvos")
+        os.makedirs(pasta_loot, exist_ok=True)
+        with open(os.path.join(pasta_loot, f"{chave}.json"), "w", encoding="utf-8") as f:
+            json.dump({"type": "minecraft:chest", "pools": [{"rolls": 1, "entries": [{
+                "type": "minecraft:item", "name": "minecraft:map", "functions": [
+                    {"function": "minecraft:exploration_map", "destination": f"terras_partidas:alvo/{chave}",
+                     "decoration": "red_x", "zoom": 1, "search_radius": 100, "skip_existing_chunks": False},
+                    {"function": "minecraft:set_nbt", "tag": "{" + marca + "}"}]}]}]}, f, indent=2)
+        pegar = f"execute in {dimensao} run loot give @s loot terras_partidas:alvos/{chave}"
+    mundo = MUNDOS.get(dimensao, dimensao)
+    nome = json.dumps({"text": f"Bússola: {lugar}", "color": "gold", "italic": False}, ensure_ascii=False)
+    lore = [json.dumps({"text": f"Aponta para: {lugar}.", "color": "gray"}, ensure_ascii=False),
+            json.dumps({"text": f"Funciona no {mundo}.", "color": "gray"}, ensure_ascii=False)]
+    item = ('{id:"minecraft:compass",Count:1b,tag:{LodestoneTracked:0b,LodestoneDimension:"' + dimensao + '",'
+            "LodestonePos:{X:0,Y:64,Z:0},display:{Name:'" + nome + "',Lore:['" + lore[0] + "','" + lore[1] + "']}}}")
+    alvo = f"Inventory[{{tag:{{{marca}}}}}].tag.Decorations[0]"
+    ok = "execute if score @s tp_alvo_ok matches 1"
+    nova = "@e[type=minecraft:item,tag=tp_bussola_nova,limit=1,sort=nearest]"
+    linhas = [f"# Bússola para {lugar} ({mundo}). Gerado por tools/gerar_missoes.py.",
+              "scoreboard players set @s tp_alvo_ok 0",
+              pegar,
+              f"execute store success score @s tp_alvo_ok if data entity @s {alvo}",
+              f"{ok} store result score @s tp_alvo_x run data get entity @s {alvo}.x",
+              f"{ok} store result score @s tp_alvo_z run data get entity @s {alvo}.z"]
+    if not mapa:
+        linhas += [f"clear @s minecraft:filled_map{{{marca}}}", f"clear @s minecraft:map{{{marca}}}"]
+    linhas += [f'{ok} run summon minecraft:item ~ ~0.5 ~ {{Tags:["tp_bussola_nova"],PickupDelay:0s,Item:{item}}}',
+               f"{ok} store result entity {nova} Item.tag.LodestonePos.X int 1 run scoreboard players get @s tp_alvo_x",
+               f"{ok} store result entity {nova} Item.tag.LodestonePos.Z int 1 run scoreboard players get @s tp_alvo_z",
+               "tag @e[type=minecraft:item,tag=tp_bussola_nova] remove tp_bussola_nova",
+               f'{ok} run tellraw @s ["",{{"text":"[Mestre Vellan] ","color":"gold"}},{{"text":"{lugar}: X ","color":"white"}},'
+               '{"score":{"name":"@s","objective":"tp_alvo_x"},"color":"yellow"},{"text":", Z ","color":"white"},'
+               '{"score":{"name":"@s","objective":"tp_alvo_z"},"color":"yellow"},'
+               f'{{"text":". A bússola aponta para lá ({mundo}).","color":"white"}}]',
+               f'execute unless score @s tp_alvo_ok matches 1 run tellraw @s ["",{{"text":"[Mestre Vellan] ","color":"gold"}},'
+               f'{{"text":"Não achei {lugar} perto daqui. Pegue a recompensa estando no {mundo} e com espaço no inventário.","color":"red"}}]']
+    os.makedirs(os.path.join(PASTA_FUNCOES, "bussola"), exist_ok=True)
+    with open(os.path.join(PASTA_FUNCOES, "bussola", f"{chave}.mcfunction"), "w", encoding="utf-8") as f:
+        f.write("\n".join(linhas) + "\n")
 
 
 # ---------------------------------------------------------------- KITS DE CLASSE
@@ -1727,7 +1813,7 @@ def mestre_vellan():
         fala("ato3", "Abismo e Fogo", 4,
              "Sete fragmentos... e os que faltam caíram no Nether, @initiator.\\n\\n"
              "Use ouro na armadura para os piglins te deixarem em paz e leve muitas poções de resistência ao fogo. "
-             "As missões do livro mostram as coordenadas de cada lugar no chat, quando você estiver no Nether.",
+             "As missões do livro te dão uma bússola que aponta para cada lugar. Pegue a recompensa já dentro do Nether.",
              tag=tag_ato(2)),
         fala("ato4", "Além do Céu", 5,
              "Onze fragmentos. E agora a verdade: os guardiões do Selo nunca morreram, @initiator.\\n\\n"
