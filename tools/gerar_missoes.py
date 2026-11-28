@@ -715,7 +715,12 @@ def ato1():
     c.quest("wroughtnaut", "Chefe: Cavaleiro Forjado", 20, -4.5, icone="mowziesmobs:wrought_axe",
             deps=["camara"], forma="octagon", tamanho=1.5,
             descricao=["Derrote o &cCavaleiro de Ferro Forjado&r (Ferrous Wroughtnaut).",
-                       "", "&7Dica: a armadura dele é quase indestrutível pela frente. Espere ele errar um golpe, fique atrás dele e ataque as costas.&r"],
+                       "", "&eA fraqueza dele:&r quase sempre ele é &cinvencível&r, até por trás. Quando o golpe não entra, você ouve um \"tim\" metálico.",
+                       "• Ele só toma dano logo depois do &fgolpe de cima para baixo&r: o machado fica preso no chão por alguns segundos.",
+                       "• Nesse momento, corra para as &fcostas&r dele e bata com tudo. Pela frente não entra nem nessa hora.",
+                       "• Fique a uma distância média, esquive o golpe para o lado (&eAlt&r) e vá para as costas.",
+                       "• Quando ele &fgirar&r com o machado, saia de perto.",
+                       "&7Mago: guarde a mana para a hora em que o machado está preso.&r"],
             tarefas=[c.t_matar("mowziesmobs:ferrous_wroughtnaut", 1, "Derrotar o Cavaleiro Forjado")],
             recompensas=[c.r_item(fragmento(1, 3, 3)), c.r_skill("epicfight:swordmaster"), c.r_xp(7),
                          c.r_item("minecraft:diamond", 2)])

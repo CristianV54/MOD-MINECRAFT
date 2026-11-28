@@ -334,7 +334,12 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 
 > Derrote o Cavaleiro de Ferro Forjado (Ferrous Wroughtnaut).
 >
-> Dica: a armadura dele é quase indestrutível pela frente. Espere ele errar um golpe, fique atrás dele e ataque as costas.
+> A fraqueza dele: quase sempre ele é invencível, até por trás. Quando o golpe não entra, você ouve um "tim" metálico.
+> • Ele só toma dano logo depois do golpe de cima para baixo: o machado fica preso no chão por alguns segundos.
+> • Nesse momento, corra para as costas dele e bata com tudo. Pela frente não entra nem nessa hora.
+> • Fique a uma distância média, esquive o golpe para o lado (Alt) e vá para as costas.
+> • Quando ele girar com o machado, saia de perto.
+> Mago: guarde a mana para a hora em que o machado está preso.
 
 **Tarefa:** Derrotar o Cavaleiro Forjado
 **Recompensas:** Fragmento do Selo; Livro de habilidade: Espadachim; 7 níveis de XP; Diamante x2
@@ -1768,7 +1773,7 @@ Clique nele com o botão direito. Ele mostra a fala do ato mais avançado que o 
 ### Abismo e Fogo (quando o jogador tem a marca `terras_partidas_ato2`)
 > Sete fragmentos... e os que faltam caíram no Nether, [seu nome].
 >
-> Use ouro na armadura para os piglins te deixarem em paz e leve muitas poções de resistência ao fogo. As missões do livro mostram as coordenadas de cada lugar no chat, quando você estiver no Nether.
+> Use ouro na armadura para os piglins te deixarem em paz e leve muitas poções de resistência ao fogo. As missões do livro te dão uma bússola que aponta para cada lugar. Pegue a recompensa já dentro do Nether.
 
 **Botões:** Abrir o livro de missões · Conte a história do Selo · Dicas de combate · Jogar com amigos · Até mais, Mestre
 
