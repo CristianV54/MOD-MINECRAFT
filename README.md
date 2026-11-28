@@ -259,6 +259,7 @@ O Mestre Vellan é um NPC do Easy NPC que **aparece 3 blocos na frente do jogado
 ## Tela inicial e teclas
 
 - **Tela inicial:** o pacote de recursos `pack/config/openloader/resources/sealcraft_visual/` troca o logo do Aquamirae (embaixo do "MINECRAFT") pelo logo **SEALCRAFT** e as frases amarelas por 36 frases em português. O logo e o ícone quadrado (`arte/`) são gerados por `tools/gerar_arte.py`.
+- **Tutorial do Minecraft desligado:** `tutorialStep:none` no `pack/config/defaultoptions/options.txt`, para não aparecerem as dicas "Destrua a árvore" e parecidas no canto da tela.
 - **Teclas padrão:** o mod Default Options aplica `pack/config/defaultoptions/keybindings.txt` só na primeira vez que o jogo abre, sem mexer no que o jogador mudar depois.
   - **R:** modo de combate (Epic Fight).
   - **K:** árvores de habilidades.

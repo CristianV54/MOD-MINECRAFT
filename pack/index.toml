@@ -18,7 +18,7 @@ hash = "47ff38c3c73ac8d1c276346af2e976adc62490d0828b00f3ef9fe9107c11cbe0"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
-hash = "e277e5f65699c6063bc9aeabf0d8b7da8a9f496ec5f377ef0ec219dbb0629e8d"
+hash = "c8f46dd816c112b6f3f6085c234d60fa5a634fd759c556a327a6f537a4a83fe4"
 
 [[files]]
 file = "config/easy_npc/security.cfg"
