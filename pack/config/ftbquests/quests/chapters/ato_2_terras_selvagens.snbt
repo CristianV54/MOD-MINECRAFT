@@ -533,6 +533,18 @@
 					}
 					count: 3
 				}
+				{
+					id: "223AAA2B1A937CE3"
+					type: "item"
+					item: {
+						id: "minecraft:splash_potion"
+						Count: 1b
+						tag: {
+							Potion: "minecraft:long_weakness"
+						}
+					}
+					count: 3
+				}
 			]
 		}
 		{
@@ -543,7 +555,7 @@
 			icon: "aquamirae:shell_horn"
 			shape: "octagon"
 			size: 1.5d
-			description: ["Toque o Chifre de Concha e derrote a &cCapitã Cornelia&r, que voltou como fantasma.", "", "&7Se perder, o chifre é gasto. A missão &e\"Outro Chifre\"&7 dá outro.&r", "", "&7Dica: lute em terra firme ou em cima do gelo, nunca dentro da água.&r"]
+			description: ["Toque o Chifre de Concha e derrote a &cCapitã Cornelia&r, que voltou como fantasma.", "", "&7Se perder, o chifre é gasto. A missão &e\"Outro Chifre\"&7 dá outro.&r", "", "&eA fraqueza dela:&r quando a vida dela chega em &f20 ou menos&r, ela &cse cura sozinha&r e a vida trava. Ela só para de se curar com o efeito &fFraqueza&r.", "• Leve a vida dela até perto de 20, jogue uma &fPoção de Fraqueza arremessável&r nela e ataque com tudo enquanto o efeito durar.", "• As poções vêm na recompensa do Chifre de Concha. Para fazer mais: garrafa de água + olho de aranha fermentado, e pólvora para arremessar.", "", "&eComo ela luta:&r troca de arma o tempo todo e tem um &fpuxão&r que te arrasta até ela. Não fique parado a meia distância. Depois da estocada, esquive para o lado (&eAlt&r) e bata.", "Com pouca vida, ela entra em &cfúria&r: flutua e chama raios.", "", "&7Dica: lute em terra firme ou em cima do gelo, nunca dentro da água.&r"]
 			dependencies: ["1F91F50E88C08E4C"]
 			tasks: [
 				{
@@ -617,7 +629,7 @@
 			icon: "aquamirae:shell_horn"
 			shape: "circle"
 			size: 0.75d
-			description: ["Perdeu a luta? Troque &f6 lingotes de ouro&r por outro Chifre de Concha."]
+			description: ["Perdeu a luta? Troque &f6 lingotes de ouro&r por outro Chifre de Concha.", "&7Vem junto mais uma Poção de Fraqueza arremessável.&r"]
 			dependencies: ["1F91F50E88C08E4C"]
 			optional: true
 			can_repeat: true
@@ -636,6 +648,17 @@
 					id: "44C33A5E28BE70C1"
 					type: "item"
 					item: "aquamirae:shell_horn"
+				}
+				{
+					id: "11270A69B2326AF7"
+					type: "item"
+					item: {
+						id: "minecraft:splash_potion"
+						Count: 1b
+						tag: {
+							Potion: "minecraft:long_weakness"
+						}
+					}
 				}
 			]
 		}

@@ -93,7 +93,8 @@ def nome_item(it):
             efeito, extra = efeito[5:], " (longa)"
         elif efeito.startswith("strong_"):
             efeito, extra = efeito[7:], " (forte)"
-        return NOMES.get(f"item.minecraft.potion.effect.{efeito}", f"Poção ({efeito})") + extra
+        tipo = {"minecraft:splash_potion": "splash_potion", "minecraft:lingering_potion": "lingering_potion"}.get(it.get("id"), "potion")
+        return NOMES.get(f"item.minecraft.{tipo}.effect.{efeito}", f"Poção ({efeito})") + extra
     if "skill" in tag:
         ns, _, nome = tag["skill"].partition(":")
         return f"Livro de habilidade: {NOMES.get(f'skill.{ns}.{nome}', nome)}"

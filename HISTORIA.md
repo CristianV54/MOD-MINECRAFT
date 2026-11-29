@@ -508,7 +508,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Ela também aparece às vezes em baús dos navios congelados.
 
 **Tarefa:** Obter o Chifre de Concha
-**Recompensas:** Chifre de Concha; Poção de Cura x3
+**Recompensas:** Chifre de Concha; Poção de Cura x3; Poção Arremessável de Fraqueza (longa) x3
 
 ### 14. Chefe: Capitã Cornelia  (chefe)
 **Depois de:** O Chifre de Concha
@@ -516,6 +516,13 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Toque o Chifre de Concha e derrote a Capitã Cornelia, que voltou como fantasma.
 >
 > Se perder, o chifre é gasto. A missão "Outro Chifre" dá outro.
+>
+> A fraqueza dela: quando a vida dela chega em 20 ou menos, ela se cura sozinha e a vida trava. Ela só para de se curar com o efeito Fraqueza.
+> • Leve a vida dela até perto de 20, jogue uma Poção de Fraqueza arremessável nela e ataque com tudo enquanto o efeito durar.
+> • As poções vêm na recompensa do Chifre de Concha. Para fazer mais: garrafa de água + olho de aranha fermentado, e pólvora para arremessar.
+>
+> Como ela luta: troca de arma o tempo todo e tem um puxão que te arrasta até ela. Não fique parado a meia distância. Depois da estocada, esquive para o lado (Alt) e bata.
+> Com pouca vida, ela entra em fúria: flutua e chama raios.
 >
 > Dica: lute em terra firme ou em cima do gelo, nunca dentro da água.
 
@@ -526,9 +533,10 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 **Depois de:** O Chifre de Concha
 
 > Perdeu a luta? Troque 6 lingotes de ouro por outro Chifre de Concha.
+> Vem junto mais uma Poção de Fraqueza arremessável.
 
 **Tarefa:** Entregar 6 lingotes de ouro (os itens são consumidos)
-**Recompensas:** Chifre de Concha
+**Recompensas:** Chifre de Concha; Poção Arremessável de Fraqueza (longa)
 
 ### 16. A Mãe do Labirinto  (opcional)
 **Depois de:** O Mar Congelado

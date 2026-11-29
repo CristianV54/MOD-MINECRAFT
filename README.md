@@ -205,6 +205,8 @@ O pacote de recursos `pack/config/openloader/resources/terras_partidas_ptbr/` tr
 
 O chifre só chama a capitã dentro do "Labirinto de Gelo" e com água aberta perto (o oceano de lá é congelado). O Labirinto de Gelo é a tag de bioma `#aquamirae:ice_maze`, que inclui `minecraft:deep_frozen_ocean`. Como o Terralith substitui a geração do mundo normal, o bioma próprio `aquamirae:ice_maze` não aparece: na prática, o Labirinto é o **Oceano Congelado Profundo** (`/locate biome minecraft:deep_frozen_ocean`). Quando falha, aparece "Nada aconteceu" e o chifre não é gasto. O pacote leva `pack/config/obscuria/aquamirae-common.toml` com o raio de busca de água em **32 blocos** (o padrão do mod é 12), para não precisar estar colado num buraco no gelo.
 
+**A fraqueza da Capitã Cornelia:** pelo código do Aquamirae, quando a vida dela chega em 20 ou menos ela se cura sozinha (0,1 por tick) e só para com o efeito Fraqueza. A fúria (levitação e raios) vem abaixo de 25% da vida. A missão do Chifre de Concha dá 3 Poções de Fraqueza arremessáveis (a "Outro Chifre" dá mais 1), porque o suporte de poções precisa de pó de blaze, que só vem do Nether.
+
 ## Bússolas para os destinos
 
 - **Chefe não depende de "chegar no lugar":** a missão de cada chefe depende da missão que dá a direção (mapa, bússola ou coordenadas), não da missão de entrar na estrutura. Antes, quem matava o chefe sem a missão de chegada ter contado perdia o abate (a missão do chefe ainda estava trancada). As missões de chegada e as de achar a chave das masmorras viraram opcionais.

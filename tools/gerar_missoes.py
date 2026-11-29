@@ -863,11 +863,17 @@ def ato2():
                        "&7No F3, a linha Biome mostra &fminecraft:deep_frozen_ocean&7 (Oceano Congelado Profundo). Neste modpack, ele é o Labirinto de Gelo.&r",
                        "", "&7Ela também aparece às vezes em baús dos navios congelados.&r"],
             tarefas=[c.t_check("Obter o Chifre de Concha")],
-            recompensas=[c.r_item("aquamirae:shell_horn"), c.r_item(pocao("minecraft:healing"), 3)])
+            recompensas=[c.r_item("aquamirae:shell_horn"), c.r_item(pocao("minecraft:healing"), 3),
+                         c.r_item(item("minecraft:splash_potion", tag={"Potion": "minecraft:long_weakness"}), 3)])
 
     c.quest("cornelia", "Chefe: Capitã Cornelia", -13, 2.5, icone="aquamirae:shell_horn",
             deps=["corneta"], forma="octagon", tamanho=1.5,
             descricao=["Toque o Chifre de Concha e derrote a &cCapitã Cornelia&r, que voltou como fantasma.", "", "&7Se perder, o chifre é gasto. A missão &e\"Outro Chifre\"&7 dá outro.&r",
+                       "", "&eA fraqueza dela:&r quando a vida dela chega em &f20 ou menos&r, ela &cse cura sozinha&r e a vida trava. Ela só para de se curar com o efeito &fFraqueza&r.",
+                       "• Leve a vida dela até perto de 20, jogue uma &fPoção de Fraqueza arremessável&r nela e ataque com tudo enquanto o efeito durar.",
+                       "• As poções vêm na recompensa do Chifre de Concha. Para fazer mais: garrafa de água + olho de aranha fermentado, e pólvora para arremessar.",
+                       "", "&eComo ela luta:&r troca de arma o tempo todo e tem um &fpuxão&r que te arrasta até ela. Não fique parado a meia distância. Depois da estocada, esquive para o lado (&eAlt&r) e bata.",
+                       "Com pouca vida, ela entra em &cfúria&r: flutua e chama raios.",
                        "", "&7Dica: lute em terra firme ou em cima do gelo, nunca dentro da água.&r"],
             tarefas=[c.t_matar("aquamirae:captain_cornelia", 1, "Derrotar a Capitã Cornelia")],
             recompensas=[c.r_item(fragmento(2, 3, 4)), c.r_skill("epicfight:meteor_slam"), c.r_xp(10),
@@ -875,9 +881,11 @@ def ato2():
 
     c.quest("corneta_extra", "Outro Chifre", -13, 4.5, icone="aquamirae:shell_horn",
             deps=["corneta"], forma="circle", tamanho=0.75, optional=True, can_repeat=True,
-            descricao=["Perdeu a luta? Troque &f6 lingotes de ouro&r por outro Chifre de Concha."],
+            descricao=["Perdeu a luta? Troque &f6 lingotes de ouro&r por outro Chifre de Concha.",
+                       "&7Vem junto mais uma Poção de Fraqueza arremessável.&r"],
             tarefas=[c.t_item("minecraft:gold_ingot", 6, consumir=True, titulo="Entregar 6 lingotes de ouro")],
-            recompensas=[c.r_item("aquamirae:shell_horn")])
+            recompensas=[c.r_item("aquamirae:shell_horn"),
+                         c.r_item(item("minecraft:splash_potion", tag={"Potion": "minecraft:long_weakness"}), 1)])
 
     c.quest("mae_labirinto", "A Mãe do Labirinto", -10, 0.5, icone="minecraft:spider_eye",
             deps=["mar"], forma="circle", optional=True,
