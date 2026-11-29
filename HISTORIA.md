@@ -359,6 +359,16 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 **Tarefa:** Entregar o relatório
 **Recompensas:** Planador; Diamante x3; Maçã Dourada x2; 10 níveis de XP
 
+### 25. Bússolas de Novo  (opcional, repetível)
+**Depois de:** O Chamado
+
+> Perdeu uma bússola, estava com o inventário cheio ou a busca falhou?
+> Pegue a recompensa e o Mestre manda de novo as bússolas deste ato que funcionam no mundo em que você está. Pode repetir quantas vezes quiser.
+> Abra espaço no inventário antes.
+
+**Tarefa:** Quero as bússolas de novo
+**Recompensas:** Bússolas deste ato
+
 ## Ato 2: Terras Selvagens
 *Quatro frentes, quatro fragmentos*
 
@@ -552,7 +562,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 
 > Mestre Vellan: "Esta é a mais traiçoeira. Dame Fortuna é um espírito que aposta com almas e sorte. Ela ganhou um fragmento num jogo de cartas."
 >
-> "Só aceito te dar a ficha de aposta quando você estiver protegido. Volte com armadura de diamante."
+> "Só aceito te dar a ficha de aposta quando você estiver protegido. Volte com um peitoral de diamante."
 >
 > Equipamento recomendado: diamante.
 
@@ -721,6 +731,16 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 
 **Tarefa:** Voei no meu dragão!
 **Recompensas:** Maçã Dourada x3; Bife x32; 10 níveis de XP; O Gabriel fica sabendo do seu voo
+
+### 30. Bússolas de Novo  (opcional, repetível)
+**Depois de:** Terras Selvagens
+
+> Perdeu uma bússola, estava com o inventário cheio ou a busca falhou?
+> Pegue a recompensa e o Mestre manda de novo as bússolas deste ato que funcionam no mundo em que você está. Pode repetir quantas vezes quiser.
+> Abra espaço no inventário antes.
+
+**Tarefa:** Quero as bússolas de novo
+**Recompensas:** Bússolas deste ato
 
 ## Ato 3: Abismo e Fogo
 *Os fragmentos do Nether*
@@ -928,6 +948,16 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 **Tarefa:** Entregar o relatório
 **Recompensas:** Lingote de Netherita; Diamante x8; Maçã Dourada Encantada; 25 níveis de XP
 
+### 19. Bússolas de Novo  (opcional, repetível)
+**Depois de:** Abismo e Fogo
+
+> Perdeu uma bússola, estava com o inventário cheio ou a busca falhou?
+> Pegue a recompensa e o Mestre manda de novo as bússolas deste ato que funcionam no mundo em que você está. Pode repetir quantas vezes quiser.
+> Abra espaço no inventário antes.
+
+**Tarefa:** Quero as bússolas de novo
+**Recompensas:** Bússolas deste ato
+
 ## Ato 4: Além do Céu
 *Os guardiões caídos*
 
@@ -942,12 +972,14 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 >
 > "Existe um Guardião do Portal que vive em uma casa no nosso mundo e sabe abrir o caminho. Leve este Isqueiro Zeal e os tijolos que separei."
 >
+> Pegue a recompensa no mundo normal. Como montar os portais está na missão "A Casa do Guardião". Visitar a casa é opcional: com o isqueiro e os tijolos você já pode abrir os portais.
+>
 > Bússola: a recompensa traz uma bússola que aponta direto para o lugar. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar.
 
 **Tarefa:** Partir para além do céu
 **Recompensas:** Mapa: Casa do Guardião do Portal e bússola; Isqueiro Zeal; Tijolos de pedra turquesa x16; Tijolos de pedra lunar x16; 5 níveis de XP
 
-### 2. A Casa do Guardião
+### 2. A Casa do Guardião  (opcional)
 **Depois de:** Além do Céu
 
 > Siga o mapa até a casa do Guardião do Portal. Ela fica no mundo normal, geralmente perto de uma vila, em planícies, savanas, montanhas ou terras nevadas.
@@ -964,7 +996,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 ### 3. Everbright
 *O mundo da luz e do gelo*
 
-**Depois de:** A Casa do Guardião
+**Depois de:** Além do Céu
 
 > Atravesse o portal do Everbright.
 >
@@ -976,7 +1008,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 ### 4. Everdawn
 *O mundo do amanhecer eterno*
 
-**Depois de:** A Casa do Guardião
+**Depois de:** Além do Céu
 
 > Atravesse o portal do Everdawn.
 >
@@ -1166,6 +1198,16 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 
 **Tarefa:** Entregar o relatório
 **Recompensas:** Olho de Ender x12; Diamante x10; Maçã Dourada Encantada x2; 30 níveis de XP
+
+### 22. Bússolas de Novo  (opcional, repetível)
+**Depois de:** Além do Céu
+
+> Perdeu uma bússola, estava com o inventário cheio ou a busca falhou?
+> Pegue a recompensa e o Mestre manda de novo as bússolas deste ato que funcionam no mundo em que você está. Pode repetir quantas vezes quiser.
+> Abra espaço no inventário antes.
+
+**Tarefa:** Quero as bússolas de novo
+**Recompensas:** Bússolas deste ato
 
 ## Ato 5: O Fim do Selo
 *A última batalha*
@@ -1469,6 +1511,24 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 **Tarefa:** Derrotar o Leviatã
 **Recompensas:** Bloco de Diamante x4; 25 níveis de XP
 
+### 25. Outro Sacrifício Abissal  (opcional, repetível)
+**Depois de:** A Cidade Afundada
+
+> Perdeu a luta contra o Leviatã? Troque 4 diamantes e 8 cristais de prismarinho por outro Sacrifício Abissal.
+
+**Tarefa:** Entregar 4 diamantes (os itens são consumidos); Entregar 8 cristais de prismarinho (os itens são consumidos)
+**Recompensas:** Sacrifício Abissal
+
+### 26. Bússolas de Novo  (opcional, repetível)
+**Depois de:** O Fim do Selo
+
+> Perdeu uma bússola, estava com o inventário cheio ou a busca falhou?
+> Pegue a recompensa e o Mestre manda de novo as bússolas deste ato que funcionam no mundo em que você está. Pode repetir quantas vezes quiser.
+> Abra espaço no inventário antes.
+
+**Tarefa:** Quero as bússolas de novo
+**Recompensas:** Bússolas deste ato
+
 ## Caçadas
 *Feras antigas, opcionais*
 
@@ -1487,7 +1547,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 **Recompensas:** Luneta
 
 ### 2. Caçada: Sirok  (opcional)
-*Mais fácil: a partir do Ato 2*
+*Mais fácil: depois do Ato 2*
 
 **Depois de:** Caçadas
 
@@ -1496,7 +1556,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Uma minhoca gigante que nada debaixo da areia e cospe veneno. Quando a areia começar a tremer, saia de perto: colunas de areia sobem do chão.
 >
 > Mora no Deserto.
-> Mais fácil: a partir do Ato 2
+> Mais fácil: depois do Ato 2
 >
 > Pegue a recompensa para ver no chat as coordenadas de onde Sirok mora.
 >
@@ -1516,7 +1576,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 **Recompensas:** 10 níveis de XP; Diamante x2; Fragmentos de Netherita
 
 ### 4. Caçada: Tongbi  (opcional)
-*Fácil: a partir do Ato 2*
+*Fácil: depois do Ato 2*
 
 **Depois de:** Caçadas
 
@@ -1525,7 +1585,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Um mestre que molda a pedra. Ele te desafia a subir uma coluna de pedra até ele enquanto arremessa rochas. Se cair, você recomeça a subida.
 >
 > Mora num monastério no alto das montanhas.
-> Fácil: a partir do Ato 2
+> Fácil: depois do Ato 2
 >
 > Pegue a recompensa para ver no chat as coordenadas de onde Tongbi mora.
 >
@@ -1545,7 +1605,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 **Recompensas:** 10 níveis de XP; Diamante x2; Fragmentos de Netherita
 
 ### 6. Caçada: O Lich da Noite  (opcional)
-*Médio: a partir do Ato 3*
+*Médio: depois do Ato 3*
 
 **Depois de:** Relatório: Abismo e Fogo (Ato 3)
 
@@ -1554,7 +1614,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Um feiticeiro morto-vivo que dispara bolas de fogo azuis e cometas, e se teletransporta pela sala. Não o perca de vista.
 >
 > Mora no alto da Torre do Lich.
-> Médio: a partir do Ato 3
+> Médio: depois do Ato 3
 >
 > Pegue a recompensa para ver no chat as coordenadas do local onde o Lich da Noite vive.
 >
@@ -1574,7 +1634,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 **Recompensas:** 15 níveis de XP; Diamante x3; Fragmentos de Netherita
 
 ### 8. Caçada: Skor  (opcional)
-*Médio: a partir do Ato 3*
+*Médio: depois do Ato 3*
 
 **Depois de:** Relatório: Abismo e Fogo (Ato 3)
 
@@ -1583,7 +1643,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Um yeti enorme num esconderijo de gelo. Solta nevascas e prende você em cubos de gelo.
 >
 > Mora nas Planícies Nevadas.
-> Médio: a partir do Ato 3
+> Médio: depois do Ato 3
 >
 > Pegue a recompensa para ver no chat as coordenadas de onde Skor mora.
 >
@@ -1603,7 +1663,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 **Recompensas:** 15 níveis de XP; Diamante x3; Fragmentos de Netherita
 
 ### 10. Caçada: Rosalyne  (opcional)
-*Difícil: a partir do Ato 4*
+*Difícil: depois do Ato 4*
 
 **Depois de:** Relatório: Além do Céu (Ato 4)
 
@@ -1612,7 +1672,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Uma cavaleira de flores e espinhos, rápida e elegante. Use a chave (clique direito) num lugar aberto e ela aparece. A chave é gasta ao chamá-la.
 >
 > Aparece onde você usar a Chave do Crepúsculo.
-> Difícil: a partir do Ato 4
+> Difícil: depois do Ato 4
 >
 > Pegue a recompensa para receber a chave.
 
@@ -1630,7 +1690,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 **Recompensas:** 18 níveis de XP; Diamante x3; Fragmentos de Netherita x2
 
 ### 12. Caçada: Ashlord  (opcional)
-*Difícil: a partir do Ato 4*
+*Difícil: depois do Ato 4*
 
 **Depois de:** Relatório: Além do Céu (Ato 4)
 
@@ -1639,7 +1699,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Um dragão de fogo no alto de uma torre, protegido por guardas esqueletos em chamas. Quando a vida dele baixa, ele muda para uma segunda forma ainda maior: afaste-se, beba uma poção e volte.
 >
 > Mora em planícies, selvas ou pântanos.
-> Difícil: a partir do Ato 4
+> Difícil: depois do Ato 4
 >
 > Pegue a recompensa para ver no chat as coordenadas de onde Ashlord mora.
 >
@@ -1659,7 +1719,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 **Recompensas:** 18 níveis de XP; Diamante x4; Fragmentos de Netherita x2
 
 ### 14. Caçada: O Remanescente Antigo  (opcional)
-*Muito difícil: a partir do Ato 5*
+*Muito difícil: depois da história*
 
 **Depois de:** O Selo Restaurado (Ato 5)
 
@@ -1668,7 +1728,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Uma fera-faraó gigante enterrada na areia. Use o pincel na areia suspeita dentro da pirâmide para achar o Colar do Deserto e acordá-la. A pirâmide costuma ficar longe: vá de dragão.
 >
 > Mora numa pirâmide amaldiçoada no deserto.
-> Muito difícil: a partir do Ato 5
+> Muito difícil: depois da história
 >
 > Pegue a recompensa para ver no chat as coordenadas do local onde o Remanescente Antigo está.
 >
@@ -1759,6 +1819,24 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 **Tarefa:** Receber o título
 **Recompensas:** Lâmina do Mestre Caçador; +3 pontos em Combate; +3 pontos em Mineração; +3 pontos em Vida; Título [Mestre Caçador]; 50 níveis de XP
 
+### 21. Outra Chave do Crepúsculo  (opcional, repetível)
+**Depois de:** Caçada: Rosalyne
+
+> Perdeu a luta contra Rosalyne? Troque 4 diamantes por outra Chave do Crepúsculo.
+
+**Tarefa:** Entregar 4 diamantes (os itens são consumidos)
+**Recompensas:** Chave do Crepúsculo
+
+### 22. Bússolas de Novo  (opcional, repetível)
+**Depois de:** Caçadas
+
+> Perdeu uma bússola, estava com o inventário cheio ou a busca falhou?
+> Pegue a recompensa e o Mestre manda de novo as bússolas deste ato que funcionam no mundo em que você está. Pode repetir quantas vezes quiser.
+> Abra espaço no inventário antes.
+
+**Tarefa:** Quero as bússolas de novo
+**Recompensas:** Bússolas deste ato
+
 ## Falas do Mestre Vellan
 Clique nele com o botão direito. Ele mostra a fala do ato mais avançado que o jogador já terminou.
 
@@ -1804,7 +1882,7 @@ Clique nele com o botão direito. Ele mostra a fala do ato mais avançado que o 
 >
 > Você reuniu os dezenove fragmentos. Eles brilham através do vínculo que a Ordem mantém com o Selo. O núcleo do Arauto é o coração: ele vai no centro, e os outros dezoito em volta dele.
 >
-> Aproxime-se do cristal e aperte “Restaurar o Selo”. Eu termino o ritual que começamos há trezentos anos.
+> Fique ao meu lado e aperte “Restaurar o Selo”. Eu termino o ritual que começamos há trezentos anos.
 
 **Botões:** Restaurar o Selo · Abrir o livro de missões · Até mais, Mestre
 
@@ -1909,17 +1987,17 @@ Clique nele com o botão direito. Ele mostra a fala do ato mais avançado que o 
 **Botões:** Abrir o livro de missões
 
 ### Jogar com amigos (aberta por um botão)
-> Caçar em dupla é mais seguro, [seu nome]. Numa aliança, o livro de missões é um só: um chefe derrotado conta para todos.
+> Caçar em dupla é mais seguro, [seu nome]. Numa aliança, o livro de missões é um só: um chefe derrotado conta para todos. Cada um continua com a própria classe, a própria árvore de habilidades e o próprio ovo de dragão.
 >
-> Cada um continua com a própria classe, a própria árvore de habilidades e o próprio ovo de dragão.
+> 1. O dono do mundo abre o inventário e clica no botão de time, no canto de cima. Lá ele cria o time (party).
+> 2. Na mesma tela, ele convida o amigo, que precisa estar no mundo.
+> 3. O amigo aceita o convite que aparece no chat.
 >
-> 1. Quem é o dono do mundo aperta "Criar aliança". O progresso dele vai junto.
-> 2. O amigo chega perto (até 10 blocos) e o dono aperta "Convidar quem está perto".
-> 3. O amigo clica no convite que aparece no chat.
+> Pelo chat também dá: /ftbteams party create e depois /ftbteams party invite NomeDoAmigo.
 >
 > Atenção: quem entra na aliança passa a usar o progresso de quem criou.
 
-**Botões:** Criar aliança · Convidar quem está perto · Voltar
+**Botões:** Voltar
 
 ### Dicas de combate (aberta por um botão)
 > Aperte R para entrar no modo de combate. Sem ele você não esquiva e bate fraco.
@@ -1963,7 +2041,7 @@ Aparece no fim do Ato 2. A fala muda depois de "Estou pronto" e depois do primei
 ### Estou pronto (aberta por um botão)
 > Foi o que eu esperava ouvir.
 >
-> Abra o livro de missões, no capítulo do Ato 2, e escolha um dos quatro ovos: fogo, gelo, água ou floresta. Escolha com cuidado. Depois que um ovo for escolhido, os outros serão selados para sempre.
+> Abra o livro de missões, no capítulo do Ato 2, e escolha um dos quatro ovos: fogo, gelo, água ou floresta. Escolha com cuidado: cada caçador recebe um ovo só, e não existe segunda escolha.
 >
 > Quando ele chocar, cuide dele como cuidaria de um irmão.
 

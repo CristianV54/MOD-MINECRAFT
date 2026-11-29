@@ -30,4 +30,4 @@ O app vai baixar os mods sozinho na primeira vez, então demora alguns minutos.
 
 ## Jogar com um amigo
 
-Converse com o Mestre Vellan e use o botão **"Jogar com amigos"**. Quem é o dono do mundo cria a aliança e convida o amigo, que aceita pelo chat. Na aliança, chefe derrotado conta para os dois, e cada um escolhe a própria classe e o próprio ovo de dragão.
+O dono do mundo abre o inventário, clica no **botão de time** (canto de cima), cria o time e convida o amigo, que aceita pelo chat. Pelo chat também dá: `/ftbteams party create` e depois `/ftbteams party invite NomeDoAmigo`. A conversa **"Jogar com amigos"** do Mestre Vellan explica isso. Na aliança, chefe derrotado conta para os dois, e cada um escolhe a própria classe e o próprio ovo de dragão.

@@ -13,7 +13,7 @@
 			id: "3BB64CCD28B4E329"
 			title: "O Chamado"
 			x: 0.0d
-			y: 1.5d
+			y: 2.0d
 			subtitle: "Uma carta com o selo da Ordem"
 			icon: "minecraft:writable_book"
 			shape: "gear"
@@ -536,6 +536,7 @@
 					icon: "minecraft:enchanted_book"
 				}
 			]
+			progression_mode: "flexible"
 		}
 		{
 			id: "2DDB6DFF55F4CC55"
@@ -678,6 +679,7 @@
 					icon: "minecraft:enchanted_book"
 				}
 			]
+			progression_mode: "flexible"
 		}
 		{
 			id: "208DE0E0CA9FC9FD"
@@ -859,6 +861,7 @@
 					icon: "minecraft:enchanted_book"
 				}
 			]
+			progression_mode: "flexible"
 		}
 		{
 			id: "5733992D42C9FA1E"
@@ -909,6 +912,37 @@
 					silent: true
 					title: "O Mestre Vellan registra seu progresso"
 					icon: "minecraft:writable_book"
+				}
+			]
+		}
+		{
+			id: "414DCA3441A956C3"
+			title: "Bússolas de Novo"
+			x: 2.0d
+			y: 4.5d
+			icon: "minecraft:compass"
+			shape: "circle"
+			size: 0.75d
+			description: ["Perdeu uma bússola, estava com o inventário cheio ou a busca falhou?", "Pegue a recompensa e o Mestre manda de novo as bússolas deste ato que funcionam no mundo em que você está. Pode repetir quantas vezes quiser.", "&7Abra espaço no inventário antes.&r"]
+			dependencies: ["3BB64CCD28B4E329"]
+			optional: true
+			can_repeat: true
+			tasks: [
+				{
+					id: "6582C30DEC7CC436"
+					type: "checkmark"
+					title: "Quero as bússolas de novo"
+				}
+			]
+			rewards: [
+				{
+					id: "79DD02957BB06089"
+					type: "command"
+					command: "/execute as {p} at @s run function terras_partidas:bussola_capitulo/ato1"
+					elevate_perms: true
+					silent: true
+					title: "Bússolas deste ato"
+					icon: "minecraft:compass"
 				}
 			]
 		}

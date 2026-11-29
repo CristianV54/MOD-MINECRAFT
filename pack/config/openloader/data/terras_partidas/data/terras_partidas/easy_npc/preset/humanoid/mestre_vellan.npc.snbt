@@ -508,7 +508,7 @@
           Priority:7,
           Texts:[
             {
-              Text:"Você voltou, @initiator. Eu senti Helvar cair daqui.\\n\\nVocê reuniu os dezenove fragmentos. Eles brilham através do vínculo que a Ordem mantém com o Selo. O núcleo do Arauto é o coração: ele vai no centro, e os outros dezoito em volta dele.\\n\\nAproxime-se do cristal e aperte “Restaurar o Selo”. Eu termino o ritual que começamos há trezentos anos."
+              Text:"Você voltou, @initiator. Eu senti Helvar cair daqui.\\n\\nVocê reuniu os dezenove fragmentos. Eles brilham através do vínculo que a Ordem mantém com o Selo. O núcleo do Arauto é o coração: ele vai no centro, e os outros dezoito em volta dele.\\n\\nFique ao meu lado e aperte “Restaurar o Selo”. Eu termino o ritual que começamos há trezentos anos."
             }
           ]
         },
@@ -924,44 +924,6 @@
             {
               Actions:[
                 {
-                  Cmd:"/execute as @initiator run ftbteams party create Ordem",
-                  PermLevel:2,
-                  Type:"COMMAND"
-                },
-                {
-                  Cmd:"/tellraw @initiator [\"\",{\"text\":\"[Mestre Vellan] \",\"color\":\"gold\"},{\"text\":\"Aliança criada. Chame seu amigo para perto e aperte \\\"Convidar quem está perto\\\".\",\"color\":\"white\"}]",
-                  PermLevel:2,
-                  Type:"COMMAND"
-                },
-                {
-                  Type:"CLOSE_DIALOG"
-                }
-              ],
-              Label:"criar_alianca",
-              Name:"Criar aliança"
-            },
-            {
-              Actions:[
-                {
-                  Cmd:"/execute as @initiator at @s run ftbteams party invite @a[distance=0.1..10]",
-                  PermLevel:2,
-                  Type:"COMMAND"
-                },
-                {
-                  Cmd:"/tellraw @a[distance=0.1..10] [\"\",{\"text\":\"[Mestre Vellan] \",\"color\":\"gold\"},{\"text\":\"Você recebeu um convite para a aliança. Clique no convite acima, no chat, para aceitar.\",\"color\":\"white\"}]",
-                  PermLevel:2,
-                  Type:"COMMAND"
-                },
-                {
-                  Type:"CLOSE_DIALOG"
-                }
-              ],
-              Label:"convidar_alianca",
-              Name:"Convidar quem está perto"
-            },
-            {
-              Actions:[
-                {
                   Type:"OPEN_DEFAULT_DIALOG"
                 }
               ],
@@ -974,7 +936,7 @@
           Priority:-1,
           Texts:[
             {
-              Text:"Caçar em dupla é mais seguro, @initiator. Numa aliança, o livro de missões é um só: um chefe derrotado conta para todos.\\n\\nCada um continua com a própria classe, a própria árvore de habilidades e o próprio ovo de dragão.\\n\\n1. Quem é o dono do mundo aperta \"Criar aliança\". O progresso dele vai junto.\\n2. O amigo chega perto (até 10 blocos) e o dono aperta \"Convidar quem está perto\".\\n3. O amigo clica no convite que aparece no chat.\\n\\nAtenção: quem entra na aliança passa a usar o progresso de quem criou."
+              Text:"Caçar em dupla é mais seguro, @initiator. Numa aliança, o livro de missões é um só: um chefe derrotado conta para todos. Cada um continua com a própria classe, a própria árvore de habilidades e o próprio ovo de dragão.\\n\\n1. O dono do mundo abre o inventário e clica no botão de time, no canto de cima. Lá ele cria o time (party).\\n2. Na mesma tela, ele convida o amigo, que precisa estar no mundo.\\n3. O amigo aceita o convite que aparece no chat.\\n\\nPelo chat também dá: /ftbteams party create e depois /ftbteams party invite NomeDoAmigo.\\n\\nAtenção: quem entra na aliança passa a usar o progresso de quem criou."
             }
           ]
         },

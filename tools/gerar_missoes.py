@@ -150,6 +150,32 @@ class Capitulo:
         self.quests = []
         self.n = 0
 
+    @property
+    def bussolas(self):
+        if not hasattr(self, "_bussolas"):
+            self._bussolas = {}
+        return self._bussolas
+
+    def bussolas_de_novo(self, dep, x=0, y=0):
+        """Missão repetível que entrega de novo as bússolas deste capítulo (as do mundo onde o jogador está).
+
+        As recompensas de bússola não se repetem; se o inventário estava cheio ou a busca falhou, esta é a saída."""
+        linhas = ["# Gerado por tools/gerar_missoes.py: bússolas deste capítulo para o mundo em que o jogador está.",
+                  'tellraw @s ["",{"text":"[Mestre Vellan] ","color":"gold"},{"text":"Bússolas deste ato para o mundo em que você está. Se nada aparecer, vá para o mundo do destino (mundo normal, Nether, End ou céu) e tente de novo.","color":"white"}]']
+        for chave, dim in self.bussolas.items():
+            linhas.append(f"execute if dimension {dim} run function terras_partidas:bussola/{chave}")
+        os.makedirs(os.path.join(PASTA_FUNCOES, "bussola_capitulo"), exist_ok=True)
+        with open(os.path.join(PASTA_FUNCOES, "bussola_capitulo", f"{self.chave}.mcfunction"), "w", encoding="utf-8") as f:
+            f.write("\n".join(linhas) + "\n")
+        return self.quest("bussolas", "Bússolas de Novo", x, y, icone="minecraft:compass", deps=[dep],
+                          forma="circle", tamanho=0.75, optional=True, can_repeat=True,
+                          descricao=["Perdeu uma bússola, estava com o inventário cheio ou a busca falhou?",
+                                     "Pegue a recompensa e o Mestre manda de novo as bússolas deste ato que funcionam no mundo em que você está. Pode repetir quantas vezes quiser.",
+                                     "&7Abra espaço no inventário antes.&r"],
+                          tarefas=[self.t_check("Quero as bússolas de novo")],
+                          recompensas=[self.r_comando(f"/execute as {{p}} at @s run function terras_partidas:bussola_capitulo/{self.chave}",
+                                                      titulo="Bússolas deste ato", icone="minecraft:compass")])
+
     def _id(self, sufixo):
         self.n += 1
         return qid(f"{self.chave}/{sufixo}/{self.n}")
@@ -211,6 +237,7 @@ class Capitulo:
     def r_mapa(self, nome, titulo):
         """Mapa do tesouro (loot table do datapack) + bússola apontando para o X do mapa."""
         escrever_bussola(nome, lugar_do_titulo(titulo), "minecraft:overworld", mapa=nome)
+        self.bussolas.setdefault(nome, "minecraft:overworld")
         return self.r_comando(f"/execute as {{p}} at @s run function terras_partidas:bussola/{nome}",
                               titulo=f"{titulo} e bússola", icone="minecraft:filled_map")
 
@@ -219,6 +246,7 @@ class Capitulo:
         chave = estrutura.lstrip("#").replace(":", "_").replace("/", "_")
         lugar = lugar_do_titulo(titulo)
         escrever_bussola(chave, lugar, dimensao, estrutura=estrutura)
+        self.bussolas.setdefault(chave, dimensao)
         return self.r_comando(f"/execute as {{p}} at @s run function terras_partidas:bussola/{chave}",
                               titulo=f"Bússola e coordenadas: {lugar}", icone="minecraft:compass")
 
@@ -300,7 +328,7 @@ def escrever_bussola(chave, lugar, dimensao, estrutura=None, mapa=None):
             funcoes.append({"function": "minecraft:set_nbt", "tag": "{" + marca + "}"})
             with open(tabela, "w", encoding="utf-8") as f:
                 json.dump(loot, f, ensure_ascii=False, indent=2)
-        pegar = f"loot give @s loot terras_partidas:mapas/{mapa}"
+        pegar = f"execute in {dimensao} run loot give @s loot terras_partidas:mapas/{mapa}"
     else:
         marca = f'tp_alvo:"{chave}"'
         pasta_tag = os.path.join(dados, "tags", "worldgen", "structure", "alvo")
@@ -334,6 +362,8 @@ def escrever_bussola(chave, lugar, dimensao, estrutura=None, mapa=None):
               f"{ok} store result score @s tp_alvo_z run data get entity @s {alvo}.z"]
     if not mapa:
         linhas += [f"clear @s minecraft:filled_map{{{marca}}}", f"clear @s minecraft:map{{{marca}}}"]
+    else:
+        linhas += [f"clear @s minecraft:map{{{marca}}}"]  # mapa vazio (a busca falhou)
     linhas += [f'{ok} run summon minecraft:item ~ ~0.5 ~ {{Tags:["tp_bussola_nova"],PickupDelay:0s,Item:{item}}}',
                f"{ok} store result entity {nova} Item.tag.LodestonePos.X int 1 run scoreboard players get @s tp_alvo_x",
                f"{ok} store result entity {nova} Item.tag.LodestonePos.Z int 1 run scoreboard players get @s tp_alvo_z",
@@ -343,7 +373,7 @@ def escrever_bussola(chave, lugar, dimensao, estrutura=None, mapa=None):
                '{"score":{"name":"@s","objective":"tp_alvo_z"},"color":"yellow"},'
                f'{{"text":". A bússola aponta para lá ({mundo}).","color":"white"}}]',
                f'execute unless score @s tp_alvo_ok matches 1 run tellraw @s ["",{{"text":"[Mestre Vellan] ","color":"gold"}},'
-               f'{{"text":"Não achei {lugar} perto daqui. Pegue a recompensa estando no {mundo} e com espaço no inventário.","color":"red"}}]']
+               f'{{"text":"Não achei {lugar} perto daqui. Abra espaço no inventário e use a missão \\"Bússolas de Novo\\" deste ato estando no {mundo}.","color":"red"}}]']
     os.makedirs(os.path.join(PASTA_FUNCOES, "bussola"), exist_ok=True)
     with open(os.path.join(PASTA_FUNCOES, "bussola", f"{chave}.mcfunction"), "w", encoding="utf-8") as f:
         f.write("\n".join(linhas) + "\n")
@@ -739,6 +769,8 @@ def ato1():
             recompensas=[c.r_item("paraglider:paraglider"), c.r_item("minecraft:diamond", 3),
                          c.r_item("minecraft:golden_apple", 2), c.r_xp(10)])
 
+    c.bussolas_de_novo("chamado")
+
     return {
         "id": qid("capitulo/ato1"),
         "group": "",
@@ -896,7 +928,7 @@ def ato2():
     c.quest("fortuna", "A Aposta do Diabo", -4, 5.5, icone="meetyourfight:devils_ante", deps=["asas"],
             subtitulo="Frente da Fortuna",
             descricao=[f"{M}: \"Esta é a mais traiçoeira. &5Dame Fortuna&r é um espírito que aposta com almas e sorte. Ela ganhou um fragmento num jogo de cartas.\"",
-                       "", "&o\"Só aceito te dar a ficha de aposta quando você estiver protegido. Volte com armadura de diamante.\"",
+                       "", "&o\"Só aceito te dar a ficha de aposta quando você estiver protegido. Volte com um peitoral de diamante.\"",
                        "", "&7Equipamento recomendado: diamante.&r"],
             tarefas=[c.t_item("minecraft:diamond_chestplate", titulo="Obter um peitoral de diamante")],
             recompensas=[c.r_item("meetyourfight:devils_ante"), c.r_item(pocao("minecraft:regeneration"), 2)])
@@ -944,7 +976,7 @@ def ato2():
                        "",
                        "Ao completar, o &bGabriel&r aparece do seu lado."],
             tarefas=[c.t_check("Chamar o Gabriel")],
-            recompensas=[c.r_comando("/execute as {p} at @s run function terras_partidas:gabriel/aparecer",
+            recompensas=[c.r_comando("/execute as {p} at @s run function terras_partidas:rechamar_gabriel",
                                      titulo="O Gabriel aparece", icone="minecraft:shield", auto=True)])
 
     c.quest("falar_gabriel", "Fale com o Gabriel", 0, 12, icone="minecraft:writable_book",
@@ -1018,6 +1050,8 @@ def ato2():
             recompensas=[c.r_item("minecraft:golden_apple", 3), c.r_item("minecraft:cooked_beef", 32), c.r_xp(10),
                          c.r_comando(f"/tag {{p}} add {TAG_VOOU}", titulo="O Gabriel fica sabendo do seu voo",
                                      icone="minecraft:feather")])
+
+    c.bussolas_de_novo("asas")
 
     return {
         "id": qid("capitulo/ato2"),
@@ -1192,6 +1226,8 @@ def ato3():
             recompensas=[c.r_item("minecraft:netherite_ingot"), c.r_item("minecraft:diamond", 8),
                          c.r_item("minecraft:enchanted_golden_apple"), c.r_xp(25)])
 
+    c.bussolas_de_novo("portal")
+
     return {
         "id": qid("capitulo/ato3"),
         "group": "",
@@ -1254,13 +1290,15 @@ def ato4():
                 "&o\"O &bEverbright&o, de luz e gelo eterno, e o &6Everdawn&o, onde o sol nunca termina de nascer. Mas os fragmentos que caíram por lá os transformaram em monstros. Quatro deles estão lá em cima. Os outros dois, eu ainda não sei.\"",
                 "",
                 "&o\"Existe um &fGuardião do Portal&o que vive em uma casa no nosso mundo e sabe abrir o caminho. Leve este &fIsqueiro Zeal&o e os tijolos que separei.\"",
+                "",
+                "&7Pegue a recompensa no mundo normal. Como montar os portais está na missão \"A Casa do Guardião\". Visitar a casa é opcional: com o isqueiro e os tijolos você já pode abrir os portais.&r",
             ],
             tarefas=[c.t_check("Partir para além do céu")],
             recompensas=[c.r_mapa("casa_do_guardiao", "Mapa: Casa do Guardião do Portal"),
                          c.r_item("blue_skies:zeal_lighter"), c.r_item("blue_skies:turquoise_stonebrick", 16),
                          c.r_item("blue_skies:lunar_stonebrick", 16), c.r_xp(5)])
 
-    c.quest("casa", "A Casa do Guardião", 3, 0, icone="minecraft:oak_door", deps=["ceu"],
+    c.quest("casa", "A Casa do Guardião", 3, 0, icone="minecraft:oak_door", deps=["ceu"], optional=True,
             descricao=["Siga o mapa até a &fcasa do Guardião do Portal&r. Ela fica no mundo normal, geralmente perto de uma vila, em planícies, savanas, montanhas ou terras nevadas.",
                        "",
                        "&eComo abrir os portais:&r monte uma moldura do mesmo formato do portal do Nether (4 de largura por 5 de altura) e acenda com o &fIsqueiro Zeal&r (clique direito dentro da moldura).",
@@ -1271,14 +1309,14 @@ def ato4():
             tarefas=[c.t_estrutura("#terras_partidas:casa_do_guardiao", "Encontrar a casa do Guardião")],
             recompensas=[c.r_xp(5), c.r_item("minecraft:cooked_beef", 16)])
 
-    c.quest("everbright", "Everbright", 6, -3, icone="minecraft:packed_ice", deps=["casa"],
+    c.quest("everbright", "Everbright", 6, -3, icone="minecraft:packed_ice", deps=["ceu"],
             subtitulo="O mundo da luz e do gelo",
             descricao=["Atravesse o portal do &bEverbright&r.",
                        "", "&7Os minérios e madeiras daqui são diferentes. As ferramentas feitas com eles funcionam melhor neste mundo.&r"],
             tarefas=[c.t_dimensao(EB, "Entrar no Everbright")],
             recompensas=[c.r_xp(5), c.r_item(pocao("minecraft:long_night_vision"), 2)])
 
-    c.quest("everdawn", "Everdawn", 6, 3, icone="minecraft:orange_terracotta", deps=["casa"],
+    c.quest("everdawn", "Everdawn", 6, 3, icone="minecraft:orange_terracotta", deps=["ceu"],
             subtitulo="O mundo do amanhecer eterno",
             descricao=["Atravesse o portal do &6Everdawn&r.",
                        "", "&7Os minérios e madeiras daqui são diferentes. As ferramentas feitas com eles funcionam melhor neste mundo.&r"],
@@ -1326,6 +1364,8 @@ def ato4():
             tarefas=[c.t_check("Entregar o relatório")],
             recompensas=[c.r_item("minecraft:ender_eye", 12), c.r_item("minecraft:diamond", 10),
                          c.r_item("minecraft:enchanted_golden_apple", 2), c.r_xp(30)])
+
+    c.bussolas_de_novo("ceu")
 
     return {
         "id": qid("capitulo/ato4"),
@@ -1580,6 +1620,15 @@ def ato5():
             tarefas=[c.t_matar("cataclysm:the_leviathan", 1, "Derrotar o Leviatã")],
             recompensas=[c.r_item("minecraft:diamond_block", 4), c.r_xp(25)])
 
+    c.quest("leviathan_extra", "Outro Sacrifício Abissal", 35, 11, icone="cataclysm:abyssal_sacrifice", deps=["leviathan_mapa"],
+            forma="circle", tamanho=0.75, optional=True, can_repeat=True,
+            descricao=["Perdeu a luta contra o Leviatã? Troque &f4 diamantes&r e &f8 cristais de prismarinho&r por outro Sacrifício Abissal."],
+            tarefas=[c.t_item("minecraft:diamond", 4, consumir=True, titulo="Entregar 4 diamantes"),
+                     c.t_item("minecraft:prismarine_crystals", 8, consumir=True, titulo="Entregar 8 cristais de prismarinho")],
+            recompensas=[c.r_item("cataclysm:abyssal_sacrifice")])
+
+    c.bussolas_de_novo("fim")
+
     return {
         "id": qid("capitulo/ato5"),
         "group": "",
@@ -1614,25 +1663,25 @@ def cacadas():
     feras = [
         ("sandworm", "Sirok, a Minhoca de Areia", "minecraft:sand", "block_factorys_bosses:sandworm_nest", "block_factorys_bosses:sandworm",
          "no &fDeserto&r", "Uma minhoca gigante que nada debaixo da areia e cospe veneno. Quando a areia começar a tremer, saia de perto: colunas de areia sobem do chão.",
-         "a &fManopla de Sirok&r, que atira veneno", [c.r_item("minecraft:milk_bucket")], "Mais fácil: a partir do Ato 2"),
+         "a &fManopla de Sirok&r, que atira veneno", [c.r_item("minecraft:milk_bucket")], "Mais fácil: depois do Ato 2"),
         ("escultor", "Tongbi, o Escultor", "minecraft:chiseled_stone_bricks", "mowziesmobs:monastery", "mowziesmobs:sculptor",
          "num &fmonastério no alto das montanhas&r", "Um mestre que molda a pedra. Ele te desafia a subir uma coluna de pedra até ele enquanto arremessa rochas. Se cair, você recomeça a subida.",
-         "o &fCajado do Escultor&r e as roupas do &fGeomante&r", [c.r_item(pocao("minecraft:long_slow_falling"), 2)], "Fácil: a partir do Ato 2"),
+         "o &fCajado do Escultor&r e as roupas do &fGeomante&r", [c.r_item(pocao("minecraft:long_slow_falling"), 2)], "Fácil: depois do Ato 2"),
         ("lich", "O Lich da Noite", "minecraft:soul_lantern", "bosses_of_mass_destruction:lich_tower", "bosses_of_mass_destruction:lich",
          "no alto da &fTorre do Lich&r", "Um feiticeiro morto-vivo que dispara bolas de fogo azuis e cometas, e se teletransporta pela sala. Não o perca de vista.",
-         "a &fÂnima Antiga&r e diamantes", [c.r_item(pocao("minecraft:long_fire_resistance"), 2)], "Médio: a partir do Ato 3"),
+         "a &fÂnima Antiga&r e diamantes", [c.r_item(pocao("minecraft:long_fire_resistance"), 2)], "Médio: depois do Ato 3"),
         ("yeti", "Skor, o Yeti", "minecraft:packed_ice", "block_factorys_bosses:yeti_hideout", "block_factorys_bosses:yeti",
          "nas &fPlanícies Nevadas&r", "Um yeti enorme num esconderijo de gelo. Solta nevascas e prende você em cubos de gelo.",
-         "a &fManopla de Skor&r, que congela o alvo e solta espinhos de gelo", [c.r_item(pocao("minecraft:strong_healing"), 2)], "Médio: a partir do Ato 3"),
+         "a &fManopla de Skor&r, que congela o alvo e solta espinhos de gelo", [c.r_item(pocao("minecraft:strong_healing"), 2)], "Médio: depois do Ato 3"),
         ("rosalyne", "Rosalyne, Lâmina do Crepúsculo", "meetyourfight:dusk_key", None, "meetyourfight:rosalyne",
          "onde você usar a &fChave do Crepúsculo&r", "Uma cavaleira de flores e espinhos, rápida e elegante. Use a chave (clique direito) num lugar aberto e ela aparece. A chave é gasta ao chamá-la.",
-         "a &fFlor Violeta&r", [c.r_item("meetyourfight:dusk_key")], "Difícil: a partir do Ato 4"),
+         "a &fFlor Violeta&r", [c.r_item("meetyourfight:dusk_key")], "Difícil: depois do Ato 4"),
         ("dragao", "Ashlord, o Dragão Infernal", "minecraft:magma_block", "block_factorys_bosses:dragon_tower", "block_factorys_bosses:infernal_dragon",
          "em &fplanícies, selvas ou pântanos&r", "Um dragão de fogo no alto de uma torre, protegido por guardas esqueletos em chamas. Quando a vida dele baixa, ele muda para uma segunda forma ainda maior: afaste-se, beba uma poção e volte.",
-         "&fossos de dragão&r para fabricar uma armadura de ossos de dragão", [c.r_item(pocao("minecraft:long_fire_resistance"), 4)], "Difícil: a partir do Ato 4"),
+         "&fossos de dragão&r para fabricar uma armadura de ossos de dragão", [c.r_item(pocao("minecraft:long_fire_resistance"), 4)], "Difícil: depois do Ato 4"),
         ("remnant", "O Remanescente Antigo", "minecraft:suspicious_sand", "cataclysm:cursed_pyramid", "cataclysm:ancient_remnant",
          "numa &fpirâmide amaldiçoada no deserto&r", "Uma fera-faraó gigante enterrada na areia. Use o &fpincel&r na &fareia suspeita&r dentro da pirâmide para achar o &fColar do Deserto&r e acordá-la. &cA pirâmide costuma ficar longe: vá de dragão.&r",
-         "a &fTempestade de Areia na Garrafa&r e metal antigo", [c.r_item("minecraft:brush")], "Muito difícil: a partir do Ato 5"),
+         "a &fTempestade de Areia na Garrafa&r e metal antigo", [c.r_item("minecraft:brush")], "Muito difícil: depois da história"),
         ("maledictus", "Maledictus", "minecraft:soul_lantern", "cataclysm:frosted_prison", "cataclysm:maledictus",
          "numa &fprisão congelada&r", "Um cavaleiro amaldiçoado selado no gelo. Dê energia de redstone à &fLápide Amaldiçoada&r (uma alavanca ou tocha de redstone ao lado) e clique nela com o botão direito.",
          "o &fLingote de Cursium&r", [c.r_item("minecraft:lever"), c.r_item("minecraft:redstone_torch", 2)], "Muito difícil: depois da história"),
@@ -1697,6 +1746,15 @@ def cacadas():
                          c.r_comando("/puffish_skills points add {p} terras_partidas:vida 3", titulo="+3 pontos em Vida", icone="minecraft:golden_apple"),
                          c.r_comando("/function terras_partidas:mestre_cacador", titulo="Título [Mestre Caçador]", icone="minecraft:name_tag"),
                          c.r_xp(50)])
+    c.quest("rosalyne_extra", "Outra Chave do Crepúsculo", 0, 0, icone="meetyourfight:dusk_key", deps=["rosalyne_mapa"],
+            forma="circle", tamanho=0.6, optional=True, can_repeat=True,
+            descricao=["Perdeu a luta contra Rosalyne? Troque &f4 diamantes&r por outra Chave do Crepúsculo."],
+            tarefas=[c.t_item("minecraft:diamond", 4, consumir=True, titulo="Entregar 4 diamantes")],
+            recompensas=[c.r_item("meetyourfight:dusk_key")])
+    extra = next(q for q in c.quests if q["id"] == qid("cacadas/quest/rosalyne_extra"))
+    extra["x"], extra["y"] = 6.5, 2.9
+    nova = c.bussolas_de_novo("inicio")
+    nova["x"], nova["y"] = 0.0, 3.5
     mestre = next(q for q in c.quests if q["id"] == qid("cacadas/quest/mestre"))
     mestre["x"], mestre["y"] = 14.75, 2.0
     return {
@@ -1851,7 +1909,7 @@ def mestre_vellan():
          "Label": "ritual", "Name": "O ritual", "Priority": 7,
          "Texts": [{"Text": "Você voltou, @initiator. Eu senti Helvar cair daqui.\\n\\n"
                             "Você reuniu os dezenove fragmentos. Eles brilham através do vínculo que a Ordem mantém com o Selo. O núcleo do Arauto é o coração: ele vai no centro, e os outros dezoito em volta dele.\\n\\n"
-                            "Aproxime-se do cristal e aperte “Restaurar o Selo”. Eu termino o ritual que começamos há trezentos anos."}]},
+                            "Fique ao meu lado e aperte “Restaurar o Selo”. Eu termino o ritual que começamos há trezentos anos."}]},
         fala("restaurado", "O Selo Restaurado", -1,
              "O cristal brilhou mais forte do que qualquer coisa que eu já vi. Helvar foi puxado de volta para o submundo, e desta vez a porta ficou trancada para sempre.\\n\\n"
              "Os seis guardiões que os fragmentos corromperam finalmente estão livres. Trezentos anos atrás, sete guardiões criaram o Selo. Hoje, um único caçador o refez.\\n\\n"
@@ -1870,22 +1928,16 @@ def mestre_vellan():
              "Junte todos os fragmentos e o Selo pode ser refeito. Falhe, e o mal desperta.",
              com_botoes=False),
         *escolha_de_classe(botao, abrir),
-        {"Buttons": [
-            botao("Criar aliança", "criar_alianca", [
-                {"Cmd": "/execute as @initiator run ftbteams party create Ordem", "PermLevel": 2, "Type": "COMMAND"},
-                {"Cmd": '/tellraw @initiator ["",{"text":"[Mestre Vellan] ","color":"gold"},{"text":"Aliança criada. Chame seu amigo para perto e aperte \\"Convidar quem está perto\\".","color":"white"}]', "PermLevel": 2, "Type": "COMMAND"},
-                {"Type": "CLOSE_DIALOG"}]),
-            botao("Convidar quem está perto", "convidar_alianca", [
-                {"Cmd": "/execute as @initiator at @s run ftbteams party invite @a[distance=0.1..10]", "PermLevel": 2, "Type": "COMMAND"},
-                {"Cmd": '/tellraw @a[distance=0.1..10] ["",{"text":"[Mestre Vellan] ","color":"gold"},{"text":"Você recebeu um convite para a aliança. Clique no convite acima, no chat, para aceitar.","color":"white"}]', "PermLevel": 2, "Type": "COMMAND"},
-                {"Type": "CLOSE_DIALOG"}]),
-            botao("Voltar", "voltar_alianca", [{"Type": "OPEN_DEFAULT_DIALOG"}])],
+        # O FTB Teams só aceita os comandos de time digitados pelo próprio jogador (o NPC não consegue criar
+        # nem convidar por ele). Por isso a conversa só explica o caminho pela tela de time do FTB Teams.
+        {"Buttons": [botao("Voltar", "voltar_alianca", [{"Type": "OPEN_DEFAULT_DIALOG"}])],
          "Label": "alianca", "Name": "Jogar com amigos", "Priority": -1,
-         "Texts": [{"Text": "Caçar em dupla é mais seguro, @initiator. Numa aliança, o livro de missões é um só: um chefe derrotado conta para todos.\\n\\n"
+         "Texts": [{"Text": "Caçar em dupla é mais seguro, @initiator. Numa aliança, o livro de missões é um só: um chefe derrotado conta para todos. "
                             "Cada um continua com a própria classe, a própria árvore de habilidades e o próprio ovo de dragão.\\n\\n"
-                            "1. Quem é o dono do mundo aperta \"Criar aliança\". O progresso dele vai junto.\\n"
-                            "2. O amigo chega perto (até 10 blocos) e o dono aperta \"Convidar quem está perto\".\\n"
-                            "3. O amigo clica no convite que aparece no chat.\\n\\n"
+                            "1. O dono do mundo abre o inventário e clica no botão de time, no canto de cima. Lá ele cria o time (party).\\n"
+                            "2. Na mesma tela, ele convida o amigo, que precisa estar no mundo.\\n"
+                            "3. O amigo aceita o convite que aparece no chat.\\n\\n"
+                            "Pelo chat também dá: /ftbteams party create e depois /ftbteams party invite NomeDoAmigo.\\n\\n"
                             "Atenção: quem entra na aliança passa a usar o progresso de quem criou."}]},
         fala("dicas", "Dicas de combate", -1,
              "Aperte R para entrar no modo de combate. Sem ele você não esquiva e bate fraco.\\n\\n"
@@ -1980,7 +2032,7 @@ def gabriel():
         fala("pronto", "Estou pronto", -1,
              "Foi o que eu esperava ouvir.\\n\\n"
              "Abra o livro de missões, no capítulo do Ato 2, e escolha um dos quatro ovos: fogo, gelo, água ou floresta. "
-             "Escolha com cuidado. Depois que um ovo for escolhido, os outros serão selados para sempre.\\n\\n"
+             "Escolha com cuidado: cada caçador recebe um ovo só, e não existe segunda escolha.\\n\\n"
              "Quando ele chocar, cuide dele como cuidaria de um irmão.",
              [livro, dragoes, tchau]),
         fala("dragoes", "Como cuidar de um dragão", -1,
@@ -2135,6 +2187,8 @@ def main():
     for cap, capitulo in capitulos.items():
         for q in capitulo["quests"]:
             if q.get("shape") == "octagon" and any(t["type"] == "kill" for t in q["tasks"]):
+                # Conta o abate mesmo antes das missões anteriores (chefe morto cedo, sem a missão ativa).
+                q["progression_mode"] = "flexible"
                 q["rewards"].append({"id": qid(f"{q['id']}/recompensa/ponto_habilidade"), "type": "command",
                                      "command": "/function terras_partidas:ponto_de_habilidade",
                                      "elevate_perms": True, "silent": True,

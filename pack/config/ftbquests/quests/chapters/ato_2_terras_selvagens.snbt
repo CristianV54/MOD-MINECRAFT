@@ -13,7 +13,7 @@
 			id: "036CF1B560F9FBB7"
 			title: "Terras Selvagens"
 			x: 0.0d
-			y: 4.5d
+			y: 5.0d
 			subtitle: "Quatro fragmentos espalhados pelo mundo"
 			icon: "paraglider:paraglider"
 			shape: "gear"
@@ -278,6 +278,7 @@
 					icon: "minecraft:enchanted_book"
 				}
 			]
+			progression_mode: "flexible"
 		}
 		{
 			id: "21C5178876648D62"
@@ -429,6 +430,7 @@
 					icon: "minecraft:enchanted_book"
 				}
 			]
+			progression_mode: "flexible"
 		}
 		{
 			id: "3CA456EAC7EE4D16"
@@ -620,6 +622,7 @@
 					icon: "minecraft:enchanted_book"
 				}
 			]
+			progression_mode: "flexible"
 		}
 		{
 			id: "0668117422983D4B"
@@ -702,7 +705,7 @@
 			y: 9.0d
 			subtitle: "Frente da Fortuna"
 			icon: "meetyourfight:devils_ante"
-			description: ["&6Mestre Vellan&r: \"Esta é a mais traiçoeira. &5Dame Fortuna&r é um espírito que aposta com almas e sorte. Ela ganhou um fragmento num jogo de cartas.\"", "", "&o\"Só aceito te dar a ficha de aposta quando você estiver protegido. Volte com armadura de diamante.\"", "", "&7Equipamento recomendado: diamante.&r"]
+			description: ["&6Mestre Vellan&r: \"Esta é a mais traiçoeira. &5Dame Fortuna&r é um espírito que aposta com almas e sorte. Ela ganhou um fragmento num jogo de cartas.\"", "", "&o\"Só aceito te dar a ficha de aposta quando você estiver protegido. Volte com um peitoral de diamante.\"", "", "&7Equipamento recomendado: diamante.&r"]
 			dependencies: ["036CF1B560F9FBB7"]
 			tasks: [
 				{
@@ -806,6 +809,7 @@
 					icon: "minecraft:enchanted_book"
 				}
 			]
+			progression_mode: "flexible"
 		}
 		{
 			id: "7B882A7794CB2C23"
@@ -923,7 +927,7 @@
 				{
 					id: "49AE23EF11E417A6"
 					type: "command"
-					command: "/execute as {p} at @s run function terras_partidas:gabriel/aparecer"
+					command: "/execute as {p} at @s run function terras_partidas:rechamar_gabriel"
 					elevate_perms: true
 					silent: true
 					auto: "enabled"
@@ -1222,6 +1226,37 @@
 					silent: true
 					title: "O Gabriel fica sabendo do seu voo"
 					icon: "minecraft:feather"
+				}
+			]
+		}
+		{
+			id: "7749D381451BDE64"
+			title: "Bússolas de Novo"
+			x: 2.0d
+			y: 10.5d
+			icon: "minecraft:compass"
+			shape: "circle"
+			size: 0.75d
+			description: ["Perdeu uma bússola, estava com o inventário cheio ou a busca falhou?", "Pegue a recompensa e o Mestre manda de novo as bússolas deste ato que funcionam no mundo em que você está. Pode repetir quantas vezes quiser.", "&7Abra espaço no inventário antes.&r"]
+			dependencies: ["036CF1B560F9FBB7"]
+			optional: true
+			can_repeat: true
+			tasks: [
+				{
+					id: "72F275F211C466A6"
+					type: "checkmark"
+					title: "Quero as bússolas de novo"
+				}
+			]
+			rewards: [
+				{
+					id: "78630E5B5253F7D6"
+					type: "command"
+					command: "/execute as {p} at @s run function terras_partidas:bussola_capitulo/ato2"
+					elevate_perms: true
+					silent: true
+					title: "Bússolas deste ato"
+					icon: "minecraft:compass"
 				}
 			]
 		}

@@ -41,9 +41,9 @@
 			title: "Caçada: Sirok"
 			x: 2.5d
 			y: 0.0d
-			subtitle: "Mais fácil: a partir do Ato 2"
+			subtitle: "Mais fácil: depois do Ato 2"
 			icon: "minecraft:sand"
-			description: ["&eSirok, a Minhoca de Areia&r", "", "Uma minhoca gigante que nada debaixo da areia e cospe veneno. Quando a areia começar a tremer, saia de perto: colunas de areia sobem do chão.", "", "Mora no &fDeserto&r.", "&6Mais fácil: a partir do Ato 2&r", "", "&7Pegue a recompensa para ver no chat as coordenadas de onde Sirok mora.&r", "", "&eBússola:&r a recompensa traz uma &fbússola que aponta direto para o lugar&r. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar."]
+			description: ["&eSirok, a Minhoca de Areia&r", "", "Uma minhoca gigante que nada debaixo da areia e cospe veneno. Quando a areia começar a tremer, saia de perto: colunas de areia sobem do chão.", "", "Mora no &fDeserto&r.", "&6Mais fácil: depois do Ato 2&r", "", "&7Pegue a recompensa para ver no chat as coordenadas de onde Sirok mora.&r", "", "&eBússola:&r a recompensa traz uma &fbússola que aponta direto para o lugar&r. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar."]
 			dependencies: ["3CC89136178E34A5"]
 			optional: true
 			tasks: [
@@ -118,15 +118,16 @@
 				}
 			]
 			hide_dependent_lines: true
+			progression_mode: "flexible"
 		}
 		{
 			id: "2E725A048A4FBC4B"
 			title: "Caçada: Tongbi"
 			x: 6.5d
 			y: 0.0d
-			subtitle: "Fácil: a partir do Ato 2"
+			subtitle: "Fácil: depois do Ato 2"
 			icon: "minecraft:chiseled_stone_bricks"
-			description: ["&eTongbi, o Escultor&r", "", "Um mestre que molda a pedra. Ele te desafia a subir uma coluna de pedra até ele enquanto arremessa rochas. Se cair, você recomeça a subida.", "", "Mora num &fmonastério no alto das montanhas&r.", "&6Fácil: a partir do Ato 2&r", "", "&7Pegue a recompensa para ver no chat as coordenadas de onde Tongbi mora.&r", "", "&eBússola:&r a recompensa traz uma &fbússola que aponta direto para o lugar&r. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar."]
+			description: ["&eTongbi, o Escultor&r", "", "Um mestre que molda a pedra. Ele te desafia a subir uma coluna de pedra até ele enquanto arremessa rochas. Se cair, você recomeça a subida.", "", "Mora num &fmonastério no alto das montanhas&r.", "&6Fácil: depois do Ato 2&r", "", "&7Pegue a recompensa para ver no chat as coordenadas de onde Tongbi mora.&r", "", "&eBússola:&r a recompensa traz uma &fbússola que aponta direto para o lugar&r. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar."]
 			dependencies: ["3CC89136178E34A5"]
 			optional: true
 			tasks: [
@@ -208,15 +209,16 @@
 				}
 			]
 			hide_dependent_lines: true
+			progression_mode: "flexible"
 		}
 		{
 			id: "7D10FAEEF47DDC04"
 			title: "Caçada: O Lich da Noite"
 			x: 10.5d
 			y: 0.0d
-			subtitle: "Médio: a partir do Ato 3"
+			subtitle: "Médio: depois do Ato 3"
 			icon: "minecraft:soul_lantern"
-			description: ["&eO Lich da Noite&r", "", "Um feiticeiro morto-vivo que dispara bolas de fogo azuis e cometas, e se teletransporta pela sala. Não o perca de vista.", "", "Mora no alto da &fTorre do Lich&r.", "&6Médio: a partir do Ato 3&r", "", "&7Pegue a recompensa para ver no chat as coordenadas do local onde o Lich da Noite vive.&r", "", "&eBússola:&r a recompensa traz uma &fbússola que aponta direto para o lugar&r. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar."]
+			description: ["&eO Lich da Noite&r", "", "Um feiticeiro morto-vivo que dispara bolas de fogo azuis e cometas, e se teletransporta pela sala. Não o perca de vista.", "", "Mora no alto da &fTorre do Lich&r.", "&6Médio: depois do Ato 3&r", "", "&7Pegue a recompensa para ver no chat as coordenadas do local onde o Lich da Noite vive.&r", "", "&eBússola:&r a recompensa traz uma &fbússola que aponta direto para o lugar&r. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar."]
 			dependencies: ["6191703B0919D2E4"]
 			optional: true
 			tasks: [
@@ -298,15 +300,16 @@
 				}
 			]
 			hide_dependent_lines: true
+			progression_mode: "flexible"
 		}
 		{
 			id: "3A897757C1E4E57F"
 			title: "Caçada: Skor"
 			x: 2.5d
 			y: 2.0d
-			subtitle: "Médio: a partir do Ato 3"
+			subtitle: "Médio: depois do Ato 3"
 			icon: "minecraft:packed_ice"
-			description: ["&eSkor, o Yeti&r", "", "Um yeti enorme num esconderijo de gelo. Solta nevascas e prende você em cubos de gelo.", "", "Mora nas &fPlanícies Nevadas&r.", "&6Médio: a partir do Ato 3&r", "", "&7Pegue a recompensa para ver no chat as coordenadas de onde Skor mora.&r", "", "&eBússola:&r a recompensa traz uma &fbússola que aponta direto para o lugar&r. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar."]
+			description: ["&eSkor, o Yeti&r", "", "Um yeti enorme num esconderijo de gelo. Solta nevascas e prende você em cubos de gelo.", "", "Mora nas &fPlanícies Nevadas&r.", "&6Médio: depois do Ato 3&r", "", "&7Pegue a recompensa para ver no chat as coordenadas de onde Skor mora.&r", "", "&eBússola:&r a recompensa traz uma &fbússola que aponta direto para o lugar&r. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar."]
 			dependencies: ["6191703B0919D2E4"]
 			optional: true
 			tasks: [
@@ -388,15 +391,16 @@
 				}
 			]
 			hide_dependent_lines: true
+			progression_mode: "flexible"
 		}
 		{
 			id: "15F15CBC2B90DDDF"
 			title: "Caçada: Rosalyne"
 			x: 6.5d
 			y: 2.0d
-			subtitle: "Difícil: a partir do Ato 4"
+			subtitle: "Difícil: depois do Ato 4"
 			icon: "meetyourfight:dusk_key"
-			description: ["&eRosalyne, Lâmina do Crepúsculo&r", "", "Uma cavaleira de flores e espinhos, rápida e elegante. Use a chave (clique direito) num lugar aberto e ela aparece. A chave é gasta ao chamá-la.", "", "Aparece onde você usar a &fChave do Crepúsculo&r.", "&6Difícil: a partir do Ato 4&r", "", "&7Pegue a recompensa para receber a chave.&r"]
+			description: ["&eRosalyne, Lâmina do Crepúsculo&r", "", "Uma cavaleira de flores e espinhos, rápida e elegante. Use a chave (clique direito) num lugar aberto e ela aparece. A chave é gasta ao chamá-la.", "", "Aparece onde você usar a &fChave do Crepúsculo&r.", "&6Difícil: depois do Ato 4&r", "", "&7Pegue a recompensa para receber a chave.&r"]
 			dependencies: ["75ACF07311A3832B"]
 			optional: true
 			tasks: [
@@ -463,15 +467,16 @@
 				}
 			]
 			hide_dependent_lines: true
+			progression_mode: "flexible"
 		}
 		{
 			id: "7F1ADF8C42D8F4D9"
 			title: "Caçada: Ashlord"
 			x: 10.5d
 			y: 2.0d
-			subtitle: "Difícil: a partir do Ato 4"
+			subtitle: "Difícil: depois do Ato 4"
 			icon: "minecraft:magma_block"
-			description: ["&eAshlord, o Dragão Infernal&r", "", "Um dragão de fogo no alto de uma torre, protegido por guardas esqueletos em chamas. Quando a vida dele baixa, ele muda para uma segunda forma ainda maior: afaste-se, beba uma poção e volte.", "", "Mora em &fplanícies, selvas ou pântanos&r.", "&6Difícil: a partir do Ato 4&r", "", "&7Pegue a recompensa para ver no chat as coordenadas de onde Ashlord mora.&r", "", "&eBússola:&r a recompensa traz uma &fbússola que aponta direto para o lugar&r. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar."]
+			description: ["&eAshlord, o Dragão Infernal&r", "", "Um dragão de fogo no alto de uma torre, protegido por guardas esqueletos em chamas. Quando a vida dele baixa, ele muda para uma segunda forma ainda maior: afaste-se, beba uma poção e volte.", "", "Mora em &fplanícies, selvas ou pântanos&r.", "&6Difícil: depois do Ato 4&r", "", "&7Pegue a recompensa para ver no chat as coordenadas de onde Ashlord mora.&r", "", "&eBússola:&r a recompensa traz uma &fbússola que aponta direto para o lugar&r. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar."]
 			dependencies: ["75ACF07311A3832B"]
 			optional: true
 			tasks: [
@@ -554,15 +559,16 @@
 				}
 			]
 			hide_dependent_lines: true
+			progression_mode: "flexible"
 		}
 		{
 			id: "4B312756499A9781"
 			title: "Caçada: O Remanescente Antigo"
 			x: 2.5d
 			y: 4.0d
-			subtitle: "Muito difícil: a partir do Ato 5"
+			subtitle: "Muito difícil: depois da história"
 			icon: "minecraft:suspicious_sand"
-			description: ["&eO Remanescente Antigo&r", "", "Uma fera-faraó gigante enterrada na areia. Use o &fpincel&r na &fareia suspeita&r dentro da pirâmide para achar o &fColar do Deserto&r e acordá-la. &cA pirâmide costuma ficar longe: vá de dragão.&r", "", "Mora numa &fpirâmide amaldiçoada no deserto&r.", "&6Muito difícil: a partir do Ato 5&r", "", "&7Pegue a recompensa para ver no chat as coordenadas do local onde o Remanescente Antigo está.&r", "", "&eBússola:&r a recompensa traz uma &fbússola que aponta direto para o lugar&r. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar."]
+			description: ["&eO Remanescente Antigo&r", "", "Uma fera-faraó gigante enterrada na areia. Use o &fpincel&r na &fareia suspeita&r dentro da pirâmide para achar o &fColar do Deserto&r e acordá-la. &cA pirâmide costuma ficar longe: vá de dragão.&r", "", "Mora numa &fpirâmide amaldiçoada no deserto&r.", "&6Muito difícil: depois da história&r", "", "&7Pegue a recompensa para ver no chat as coordenadas do local onde o Remanescente Antigo está.&r", "", "&eBússola:&r a recompensa traz uma &fbússola que aponta direto para o lugar&r. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar."]
 			dependencies: ["5D30ADB7458E563B"]
 			optional: true
 			tasks: [
@@ -638,6 +644,7 @@
 				}
 			]
 			hide_dependent_lines: true
+			progression_mode: "flexible"
 		}
 		{
 			id: "13FC3837529000E6"
@@ -728,6 +735,7 @@
 				}
 			]
 			hide_dependent_lines: true
+			progression_mode: "flexible"
 		}
 		{
 			id: "3978E3AF7FAE3C63"
@@ -819,6 +827,7 @@
 				}
 			]
 			hide_dependent_lines: true
+			progression_mode: "flexible"
 		}
 		{
 			id: "25485A936908404F"
@@ -916,6 +925,67 @@
 					id: "4FA7651059237ADB"
 					type: "xp_levels"
 					xp_levels: 50
+				}
+			]
+		}
+		{
+			id: "5AEF23D648C6555B"
+			title: "Outra Chave do Crepúsculo"
+			x: 6.5d
+			y: 2.9d
+			icon: "meetyourfight:dusk_key"
+			shape: "circle"
+			size: 0.6d
+			description: ["Perdeu a luta contra Rosalyne? Troque &f4 diamantes&r por outra Chave do Crepúsculo."]
+			dependencies: ["15F15CBC2B90DDDF"]
+			optional: true
+			can_repeat: true
+			tasks: [
+				{
+					id: "48544F060D0D9BD7"
+					type: "item"
+					item: "minecraft:diamond"
+					count: 4L
+					consume_items: true
+					title: "Entregar 4 diamantes"
+				}
+			]
+			rewards: [
+				{
+					id: "2204A65C31E3FA53"
+					type: "item"
+					item: "meetyourfight:dusk_key"
+				}
+			]
+		}
+		{
+			id: "78045CD16C5CCB82"
+			title: "Bússolas de Novo"
+			x: 0.0d
+			y: 3.5d
+			icon: "minecraft:compass"
+			shape: "circle"
+			size: 0.75d
+			description: ["Perdeu uma bússola, estava com o inventário cheio ou a busca falhou?", "Pegue a recompensa e o Mestre manda de novo as bússolas deste ato que funcionam no mundo em que você está. Pode repetir quantas vezes quiser.", "&7Abra espaço no inventário antes.&r"]
+			dependencies: ["3CC89136178E34A5"]
+			optional: true
+			can_repeat: true
+			tasks: [
+				{
+					id: "11ECC37802321A76"
+					type: "checkmark"
+					title: "Quero as bússolas de novo"
+				}
+			]
+			rewards: [
+				{
+					id: "123FA7F9CC327579"
+					type: "command"
+					command: "/execute as {p} at @s run function terras_partidas:bussola_capitulo/cacadas"
+					elevate_perms: true
+					silent: true
+					title: "Bússolas deste ato"
+					icon: "minecraft:compass"
 				}
 			]
 		}

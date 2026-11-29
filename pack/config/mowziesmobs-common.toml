@@ -382,7 +382,7 @@
 			generation_separation = 8
 			#Maximum height for generation placement. -65 to ignore
 			#Range: -65.0 ~ 256.0
-			height_max = 320.0
+			height_max = 256.0
 			#Minimum height for generation placement. -65 to ignore
 			#Range: -65.0 ~ 256.0
 			height_min = 90.0

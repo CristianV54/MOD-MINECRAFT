@@ -13,7 +13,7 @@
 			id: "51E0EEFACEDA7A78"
 			title: "Abismo e Fogo"
 			x: 0.0d
-			y: 5.0d
+			y: 5.5d
 			subtitle: "Os fragmentos caíram no Nether"
 			icon: "minecraft:obsidian"
 			shape: "gear"
@@ -298,6 +298,7 @@
 					icon: "minecraft:enchanted_book"
 				}
 			]
+			progression_mode: "flexible"
 		}
 		{
 			id: "7FC4C9FEAE9A0441"
@@ -472,6 +473,7 @@
 					icon: "minecraft:enchanted_book"
 				}
 			]
+			progression_mode: "flexible"
 		}
 		{
 			id: "242B7527F524B800"
@@ -629,6 +631,7 @@
 					icon: "minecraft:enchanted_book"
 				}
 			]
+			progression_mode: "flexible"
 		}
 		{
 			id: "36D98A85083C3342"
@@ -761,6 +764,7 @@
 					icon: "minecraft:enchanted_book"
 				}
 			]
+			progression_mode: "flexible"
 		}
 		{
 			id: "6191703B0919D2E4"
@@ -810,6 +814,37 @@
 					silent: true
 					title: "O Mestre Vellan registra seu progresso"
 					icon: "minecraft:writable_book"
+				}
+			]
+		}
+		{
+			id: "411665FCE5F57EC9"
+			title: "Bússolas de Novo"
+			x: 2.0d
+			y: 9.5d
+			icon: "minecraft:compass"
+			shape: "circle"
+			size: 0.75d
+			description: ["Perdeu uma bússola, estava com o inventário cheio ou a busca falhou?", "Pegue a recompensa e o Mestre manda de novo as bússolas deste ato que funcionam no mundo em que você está. Pode repetir quantas vezes quiser.", "&7Abra espaço no inventário antes.&r"]
+			dependencies: ["51E0EEFACEDA7A78"]
+			optional: true
+			can_repeat: true
+			tasks: [
+				{
+					id: "33001E60AC1A5F13"
+					type: "checkmark"
+					title: "Quero as bússolas de novo"
+				}
+			]
+			rewards: [
+				{
+					id: "71EF978A1846C62E"
+					type: "command"
+					command: "/execute as {p} at @s run function terras_partidas:bussola_capitulo/ato3"
+					elevate_perms: true
+					silent: true
+					title: "Bússolas deste ato"
+					icon: "minecraft:compass"
 				}
 			]
 		}

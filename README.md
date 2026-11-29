@@ -209,7 +209,7 @@ O chifre só chama a capitã dentro do "Labirinto de Gelo" e com água aberta pe
 
 ## Regeneração fora de combate
 
-A vida do Minecraft normal só volta com a fome quase cheia e gasta comida. Para não depender só disso, a função `terras_partidas:vida/tick` (tag `minecraft:tick`) conta quanto tempo o jogador está sem levar dano (estatística `damage_taken`). Depois de **6 segundos** sem dano, ela dá **Regeneração II**, que cura cerca de 0,8 de vida por segundo sem gastar comida. Levar dano zera o contador. O efeito é reaplicado só a cada 25 ticks, porque reaplicar a cada tick reinicia o relógio da Regeneração e ela nunca cura. No criativo e no espectador não roda.
+A vida do Minecraft normal só volta com a fome quase cheia e gasta comida. Para não depender só disso, a função `terras_partidas:vida/tick` (tag `minecraft:tick`) conta quanto tempo o jogador está sem levar dano (estatística `damage_taken`). Depois de **6 segundos** sem dano, ela dá **Regeneração II**, que cura cerca de 0,8 de vida por segundo sem gastar comida. Levar dano zera o contador (a Regeneração que já estava ativa ainda pode curar 1 ou 2 vezes antes de acabar). O efeito é reaplicado só a cada 25 ticks, porque reaplicar a cada tick reinicia o relógio da Regeneração e ela nunca cura. No criativo e no espectador não roda.
 
 ## Chefes do começo mais justos para quem luta de perto
 
@@ -219,6 +219,8 @@ Os chefes dos Atos 1 e 2 foram pensados para quem ataca de longe. Para Guerreiro
 - **Capitã Cornelia:** ver acima (sem cura, 200 de vida e 10 de armadura).
 
 ## Bússolas para os destinos
+
+- **Bússolas de Novo:** cada ato tem uma missão repetível que entrega de novo as bússolas daquele ato que funcionam no mundo em que o jogador está (`functions/bussola_capitulo/<ato>.mcfunction`). Serve para quando o inventário estava cheio, a busca falhou ou a bússola se perdeu, porque as recompensas normais não se repetem.
 
 - **Chefe não depende de "chegar no lugar":** a missão de cada chefe depende da missão que dá a direção (mapa, bússola ou coordenadas), não da missão de entrar na estrutura. Antes, quem matava o chefe sem a missão de chegada ter contado perdia o abate (a missão do chefe ainda estava trancada). As missões de chegada e as de achar a chave das masmorras viraram opcionais.
 
@@ -238,8 +240,8 @@ O espaço do livro de feitiços (do Curios, criado pelo Iron's Spells) tem a reg
 O pacote funciona em mundo aberto para a rede (LAN) ou com host. Cada jogador ganha o seu Mestre Vellan na primeira entrada.
 - **Sem aliança:** cada um tem o próprio livro de missões, mas uma missão de chefe só conta para quem deu o último golpe.
 - **Com aliança (time do FTB Teams):** o livro é um só, e as mortes de chefe contam para todos.
-  - **Criar:** no Mestre Vellan, botão **"Jogar com amigos"**. O dono do mundo aperta **"Criar aliança"**, que roda `ftbteams party create Ordem` como ele.
-  - **Convidar:** **"Convidar quem está perto"** convida quem estiver a até 10 blocos. O amigo aceita clicando no convite que aparece no chat.
+  - **Criar e convidar:** pela tela de time do FTB Teams (botão de time no canto do inventário) ou pelo chat, com `/ftbteams party create` e `/ftbteams party invite NomeDoAmigo`. O amigo aceita o convite no chat. A conversa "Jogar com amigos" do Mestre Vellan explica esse caminho.
+  - **Por que o Mestre não cria a aliança sozinho:** o FTB Teams só aceita os comandos de time vindos do próprio jogador. Testado: rodados por um NPC ou pelo console, `party create` e `party invite` dão "argumento incorreto".
   - **Progresso:** o FTB Quests copia para a aliança o progresso de **quem criou**. Quem entra passa a usar o da aliança.
 - **Por jogador mesmo na aliança:**
   - **Classe:** o botão "Escolher" do Mestre dá a conquista invisível `terras_partidas:classe/<classe>` só para quem clicou. A função dela entrega as tags, libera a árvore, dá o kit e completa as missões. A missão da classe no livro completa quando alguém do time vira aquela classe, e as cinco ficam abertas para cada um escolher a sua.
@@ -322,7 +324,7 @@ São 9 chefes fora da história, liberados depois do Ato 2 e em ordem de dificul
 
 - **Mestre Caçador:** quem derrotar os 9 ganha a Lâmina do Mestre Caçador (netherita com Afiação V, Saque III, Inquebrável III e Remendo), +3 pontos em cada árvore geral, 50 níveis de XP e o título `[Mestre Caçador]` no nome (função `terras_partidas:mestre_cacador`).
 - **Torre do Lich:** o mod gera uma a cada 100 chunks (a mais próxima ficava a 3.800 blocos). O datapack muda para 48 chunks.
-- **Monastério do Escultor:** só nascia em picos entre as alturas 120 e 200, e as montanhas do Terralith passam disso (ficava a 9.900 blocos). `pack/config/mowziesmobs-common.toml` aceita qualquer montanha entre 90 e 320.
+- **Monastério do Escultor:** só nascia em picos entre as alturas 120 e 200, e as montanhas do Terralith passam disso (ficava a 9.900 blocos). `pack/config/mowziesmobs-common.toml` aceita qualquer montanha entre 90 e 256 (256 é o máximo que o mod aceita).
 - **Pirâmide Amaldiçoada:** continua longe (~6.500 blocos) mesmo com os desertos do Terralith na lista, porque a posição é decidida por uma regra interna do Cataclysm. A missão avisa para ir de dragão.
 - **Desertos do Terralith:** a minhoca só nascia no deserto comum, que o Terralith deixa raro (a mais próxima ficava a 13.000 blocos). O datapack acrescenta os desertos do Terralith em `block_factorys_bosses/tags/worldgen/biome/sandworm_nest.json`.
 - **Rolamento do mod:** o Bosses'Rise tem uma esquiva própria (tecla Z, a mesma da roda de feitiços, e um contador de "cargas" com duas setas verdes ao lado da barra de itens). O Epic Fight já tem esquiva (Alt), então o rolamento fica desligado (`defaultconfigs/block_factorys_bosses-server.toml`), a tecla fica sem uso e o contador fica escondido (`config/block_factorys_bosses-client.toml`).

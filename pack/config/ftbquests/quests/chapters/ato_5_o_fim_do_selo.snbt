@@ -13,7 +13,7 @@
 			id: "3F15D31F3EA65D8E"
 			title: "O Fim do Selo"
 			x: 0.0d
-			y: 1.5d
+			y: 2.0d
 			subtitle: "A última jornada"
 			icon: "minecraft:ender_eye"
 			shape: "gear"
@@ -188,6 +188,7 @@
 					icon: "minecraft:enchanted_book"
 				}
 			]
+			progression_mode: "flexible"
 		}
 		{
 			id: "6B1C043EF1A10868"
@@ -364,6 +365,7 @@
 					icon: "minecraft:enchanted_book"
 				}
 			]
+			progression_mode: "flexible"
 		}
 		{
 			id: "53188B756916E94C"
@@ -497,6 +499,7 @@
 					icon: "minecraft:enchanted_book"
 				}
 			]
+			progression_mode: "flexible"
 		}
 		{
 			id: "4A43B5CEC5CA9494"
@@ -658,6 +661,7 @@
 					icon: "minecraft:enchanted_book"
 				}
 			]
+			progression_mode: "flexible"
 		}
 		{
 			id: "2BC4B4E8FC3A195F"
@@ -866,6 +870,7 @@
 					icon: "minecraft:enchanted_book"
 				}
 			]
+			progression_mode: "flexible"
 		}
 		{
 			id: "5D30ADB7458E563B"
@@ -931,7 +936,7 @@
 			id: "649B209061CE456E"
 			title: "Desafios Lendários"
 			x: 0.0d
-			y: 15.0d
+			y: 15.5d
 			icon: "minecraft:dragon_egg"
 			shape: "hexagon"
 			description: ["&7Para quem ainda quer mais.&r Dois monstros lendários esperam em lugares que a Ordem já conhece, além das feras antigas das Caçadas. Nenhum guarda fragmentos, só glória."]
@@ -956,7 +961,7 @@
 			id: "4B879F1DD11BBDE4"
 			title: "A Flor do Vazio"
 			x: 2.0d
-			y: 14.0d
+			y: 15.0d
 			icon: "minecraft:spore_blossom"
 			description: ["Nas cavernas verdes e úmidas cresce uma flor gigante e carnívora, a &cFlor do Vazio&r. A Ordem já localizou uma delas.", "", "&7Pegue a recompensa &fno mundo normal&7: as coordenadas aparecem no chat.&r", "", "&eBússola:&r a recompensa traz uma &fbússola que aponta direto para o lugar&r. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar."]
 			dependencies: ["649B209061CE456E"]
@@ -1022,6 +1027,7 @@
 					icon: "minecraft:enchanted_book"
 				}
 			]
+			progression_mode: "flexible"
 		}
 		{
 			id: "30174A75CA9ADA58"
@@ -1108,6 +1114,76 @@
 					silent: true
 					title: "+1 ponto de habilidade"
 					icon: "minecraft:enchanted_book"
+				}
+			]
+			progression_mode: "flexible"
+		}
+		{
+			id: "7A28EA64E47ADD23"
+			title: "Outro Sacrifício Abissal"
+			x: 4.0d
+			y: 17.0d
+			icon: "cataclysm:abyssal_sacrifice"
+			shape: "circle"
+			size: 0.75d
+			description: ["Perdeu a luta contra o Leviatã? Troque &f4 diamantes&r e &f8 cristais de prismarinho&r por outro Sacrifício Abissal."]
+			dependencies: ["30174A75CA9ADA58"]
+			optional: true
+			can_repeat: true
+			tasks: [
+				{
+					id: "0D22FB578FF1B7BD"
+					type: "item"
+					item: "minecraft:diamond"
+					count: 4L
+					consume_items: true
+					title: "Entregar 4 diamantes"
+				}
+				{
+					id: "59AB381A283DB8FD"
+					type: "item"
+					item: "minecraft:prismarine_crystals"
+					count: 8L
+					consume_items: true
+					title: "Entregar 8 cristais de prismarinho"
+				}
+			]
+			rewards: [
+				{
+					id: "2E26CC610ADCC303"
+					type: "item"
+					item: "cataclysm:abyssal_sacrifice"
+				}
+			]
+		}
+		{
+			id: "1029E5771DFAEE1B"
+			title: "Bússolas de Novo"
+			x: 2.0d
+			y: 3.0d
+			icon: "minecraft:compass"
+			shape: "circle"
+			size: 0.75d
+			description: ["Perdeu uma bússola, estava com o inventário cheio ou a busca falhou?", "Pegue a recompensa e o Mestre manda de novo as bússolas deste ato que funcionam no mundo em que você está. Pode repetir quantas vezes quiser.", "&7Abra espaço no inventário antes.&r"]
+			dependencies: ["3F15D31F3EA65D8E"]
+			optional: true
+			can_repeat: true
+			tasks: [
+				{
+					id: "392A1116F319AE96"
+					type: "checkmark"
+					title: "Quero as bússolas de novo"
+				}
+			]
+			rewards: [
+				{
+					id: "121C8115FA8AB65C"
+					type: "command"
+					command: "/execute as {p} at @s run function terras_partidas:bussola_capitulo/ato5"
+					elevate_perms: true
+					silent: true
+					title: "Bússolas deste ato"
+					icon: "minecraft:compass"
 				}
 			]
 		}
