@@ -36,7 +36,7 @@ anglerfish_attributes = ["generic.max_health base(30~40)", "generic.armor base(2
 eel_attributes = ["generic.max_health base(160~200)", "generic.armor base(20)", "generic.attack_damage base(8)", "generic.attack_knockback base(2)", "generic.knockback_resistance base(100)", "generic.movement_speed base(0)"]
 tortured_soul_attributes = ["generic.max_health base(30)", "generic.armor base(4)", "generic.movement_speed base(0.2)", "generic.attack_damage base(7)", "generic.attack_knockback base(0.7)", "generic.knockback_resistance base(0)", "generic.follow_range base(24)"]
 maze_mother_attributes = ["generic.max_health base(100)", "generic.armor base(10)", "generic.movement_speed base(64)", "generic.attack_damage base(5)", "generic.attack_knockback base(0.5)", "generic.knockback_resistance base(0.2)", "generic.follow_range base(128)"]
-captain_cornelia_attributes = ["generic.max_health base(300)", "generic.armor base(16)", "generic.movement_speed base(0.2)", "generic.attack_damage base(1)", "generic.attack_knockback base(2)", "generic.knockback_resistance base(0.75)", "generic.follow_range base(128)", "aquamirae:depths_fury base(2)", "aquamirae:depths_resilience base(2)"]
+captain_cornelia_attributes = ["generic.max_health base(200)", "generic.armor base(10)", "generic.movement_speed base(0.2)", "generic.attack_damage base(1)", "generic.attack_knockback base(2)", "generic.knockback_resistance base(0.75)", "generic.follow_range base(128)", "aquamirae:depths_fury base(2)", "aquamirae:depths_resilience base(2)"]
 shipbreaker_griefing = false
 enable_shipbreaker_spawning = true
 #Range: 1.0 ~ 300.0
