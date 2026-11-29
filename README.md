@@ -203,7 +203,7 @@ O pacote de recursos `pack/config/openloader/resources/terras_partidas_ptbr/` tr
 
 ## Chifre de Concha (Capitã Cornelia)
 
-O chifre só chama a capitã dentro do bioma Labirinto de Gelo e com água aberta perto (o oceano de lá é congelado). Quando falha, aparece "Nada aconteceu" e o chifre não é gasto. O pacote leva `pack/config/obscuria/aquamirae-common.toml` com o raio de busca de água em **32 blocos** (o padrão do mod é 12), para não precisar estar colado num buraco no gelo.
+O chifre só chama a capitã dentro do "Labirinto de Gelo" e com água aberta perto (o oceano de lá é congelado). O Labirinto de Gelo é a tag de bioma `#aquamirae:ice_maze`, que inclui `minecraft:deep_frozen_ocean`. Como o Terralith substitui a geração do mundo normal, o bioma próprio `aquamirae:ice_maze` não aparece: na prática, o Labirinto é o **Oceano Congelado Profundo** (`/locate biome minecraft:deep_frozen_ocean`). Quando falha, aparece "Nada aconteceu" e o chifre não é gasto. O pacote leva `pack/config/obscuria/aquamirae-common.toml` com o raio de busca de água em **32 blocos** (o padrão do mod é 12), para não precisar estar colado num buraco no gelo.
 
 ## Bússolas para os destinos
 
