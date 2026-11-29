@@ -34,7 +34,7 @@ hash = "1836bcf170a83cad0659de020b435c0904a0a82c2cccd7cf080aa0d572f4ea9b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ato_2_terras_selvagens.snbt"
-hash = "62a91a0c565caf0ebacbf9867aa0555d53f7a30aa655b4c41d7ad6574b2deeef"
+hash = "77353e9cdb23ce65da217f56911be9999ba70c0f3aa31e5ee40378ad58e72b49"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ato_3_abismo_e_fogo.snbt"
@@ -63,6 +63,10 @@ hash = "a5d8f5e291175bcdef5029e7d24e3dc7a8d4a5d16074f08e3fb1568a418becc6"
 [[files]]
 file = "config/mutantmonsters-common.toml"
 hash = "f97c88847b4e705e61cc19899da2c31e971fb235e33e967658dcfbec2b27a9c4"
+
+[[files]]
+file = "config/obscuria/aquamirae-common.toml"
+hash = "09f1f12a7f245d331e05fa35808f0043501e4a8390e8d71df3cb968ccf2c3419"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/block_factorys_bosses/tags/worldgen/biome/sandworm_nest.json"

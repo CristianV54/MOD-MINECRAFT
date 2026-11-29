@@ -859,6 +859,8 @@ def ato2():
     c.quest("corneta", "O Chifre de Concha", -10, 2.5, icone="aquamirae:shell_horn", deps=["mar"],
             descricao=[f"{M} &7(por carta)&r: \"Encontrei nos arquivos da Ordem: a capitã atende ao som de um &fChifre de Concha&r. Mandei um para você.\"",
                        "", "Use o Chifre de Concha &fperto da água, dentro do Labirinto de Gelo&r, para invocar a capitã.",
+                       "&eImportante:&r precisa ter &fágua aberta&r (sem gelo por cima) perto de você. Se aparecer \"Nada aconteceu\", fique na beira de um canal de água ou quebre o gelo em volta e tente de novo: o chifre não é gasto quando falha.",
+                       "&7Confira no F3 (linha Biome) se você está em aquamirae:ice_maze.&r",
                        "", "&7Ela também aparece às vezes em baús dos navios congelados.&r"],
             tarefas=[c.t_check("Obter o Chifre de Concha")],
             recompensas=[c.r_item("aquamirae:shell_horn"), c.r_item(pocao("minecraft:healing"), 3)])

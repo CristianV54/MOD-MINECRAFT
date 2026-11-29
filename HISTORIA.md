@@ -502,6 +502,8 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Mestre Vellan (por carta): "Encontrei nos arquivos da Ordem: a capitã atende ao som de um Chifre de Concha. Mandei um para você."
 >
 > Use o Chifre de Concha perto da água, dentro do Labirinto de Gelo, para invocar a capitã.
+> Importante: precisa ter água aberta (sem gelo por cima) perto de você. Se aparecer "Nada aconteceu", fique na beira de um canal de água ou quebre o gelo em volta e tente de novo: o chifre não é gasto quando falha.
+> Confira no F3 (linha Biome) se você está em aquamirae:ice_maze.
 >
 > Ela também aparece às vezes em baús dos navios congelados.
 

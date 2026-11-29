@@ -201,6 +201,10 @@ O pacote de recursos `pack/config/openloader/resources/terras_partidas_ptbr/` tr
 - **Placas das estruturas:** o texto de uma placa fica gravado dentro do arquivo da estrutura, então não passa pela tradução normal. O script `tools/traduzir_placas.py` copia as estruturas que têm placa em inglês para o datapack, com o texto em português. São 74 placas em 10 estruturas, a maioria nomes de quadros do Dungeons Arise. Placas com números de quebra-cabeça e nomes próprios ficam como estão.
 - **Inventory Profiles Next:** os 192 textos que faltavam no português do mod (trocas com aldeões, configurações) estão em `tools/traducao_ajustes.json`.
 
+## Chifre de Concha (Capitã Cornelia)
+
+O chifre só chama a capitã dentro do bioma Labirinto de Gelo e com água aberta perto (o oceano de lá é congelado). Quando falha, aparece "Nada aconteceu" e o chifre não é gasto. O pacote leva `pack/config/obscuria/aquamirae-common.toml` com o raio de busca de água em **32 blocos** (o padrão do mod é 12), para não precisar estar colado num buraco no gelo.
+
 ## Bússolas para os destinos
 
 - **Chefe não depende de "chegar no lugar":** a missão de cada chefe depende da missão que dá a direção (mapa, bússola ou coordenadas), não da missão de entrar na estrutura. Antes, quem matava o chefe sem a missão de chegada ter contado perdia o abate (a missão do chefe ainda estava trancada). As missões de chegada e as de achar a chave das masmorras viraram opcionais.
