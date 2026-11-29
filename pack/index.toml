@@ -66,7 +66,7 @@ hash = "f97c88847b4e705e61cc19899da2c31e971fb235e33e967658dcfbec2b27a9c4"
 
 [[files]]
 file = "config/obscuria/aquamirae-common.toml"
-hash = "09f1f12a7f245d331e05fa35808f0043501e4a8390e8d71df3cb968ccf2c3419"
+hash = "63bd26be8a396e396680ee0efeaba5b9ca2dbd2ff02a6163c89cceebb3c42b7e"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/block_factorys_bosses/tags/worldgen/biome/sandworm_nest.json"
