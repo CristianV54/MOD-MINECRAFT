@@ -555,7 +555,7 @@
 			icon: "aquamirae:shell_horn"
 			shape: "octagon"
 			size: 1.5d
-			description: ["Toque o Chifre de Concha e derrote a &cCapitã Cornelia&r, que voltou como fantasma.", "", "&7Se perder, o chifre é gasto. A missão &e\"Outro Chifre\"&7 dá outro.&r", "", "&eA fraqueza dela:&r quando a vida dela chega em &f20 ou menos&r, ela &cse cura sozinha&r e a vida trava. Ela só para de se curar com o efeito &fFraqueza&r.", "• Leve a vida dela até perto de 20, jogue uma &fPoção de Fraqueza arremessável&r nela e ataque com tudo enquanto o efeito durar.", "• As poções vêm na recompensa do Chifre de Concha. Para fazer mais: garrafa de água + olho de aranha fermentado, e pólvora para arremessar.", "", "&eComo ela luta:&r troca de arma o tempo todo e tem um &fpuxão&r que te arrasta até ela. Não fique parado a meia distância. Depois da estocada, esquive para o lado (&eAlt&r) e bata.", "Com pouca vida, ela entra em &cfúria&r: flutua e chama raios.", "", "&7Dica: lute em terra firme ou em cima do gelo, nunca dentro da água.&r"]
+			description: ["Toque o Chifre de Concha e derrote a &cCapitã Cornelia&r, que voltou como fantasma.", "", "&7Se perder, o chifre é gasto. A missão &e\"Outro Chifre\"&7 dá outro.&r", "", "&eNeste modpack ela não se cura:&r no mod original ela se regenera com pouca vida e a cada golpe na fúria. Aqui ela fica sempre com &fFraqueza&r, então a vida só desce.", "", "&eComo ela luta:&r troca de arma o tempo todo e tem um &fpuxão&r que te arrasta até ela. Não fique parado a meia distância. Depois da estocada, esquive para o lado (&eAlt&r) e bata.", "Com pouca vida, ela entra em &cfúria&r e chama raios.", "", "&7Dica: lute em terra firme ou em cima do gelo, nunca dentro da água.&r"]
 			dependencies: ["1F91F50E88C08E4C"]
 			tasks: [
 				{
