@@ -763,7 +763,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Bússola: a recompensa traz uma bússola que aponta direto para o lugar. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar.
 
 **Tarefa:** Entrar no Nether
-**Recompensas:** Poção de Resistência ao Fogo (longa) x3; Capacete de Ouro; 5 níveis de XP; Bússola e coordenadas: fortaleza
+**Recompensas:** Poção de Resistência ao Fogo (longa) x3; Capacete de Ouro; 5 níveis de XP; Bússola e coordenadas: Fortaleza do Nether
 
 ### 2. A Fortaleza Negra
 **Depois de:** Abismo e Fogo
@@ -1228,7 +1228,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Bússola: a recompensa traz uma bússola que aponta direto para o lugar. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar.
 
 **Tarefa:** Começar a última jornada
-**Recompensas:** Bússola e coordenadas: fortaleza do End; Olho de Ender x4; 5 níveis de XP
+**Recompensas:** Bússola e coordenadas: Fortaleza do End; Olho de Ender x4; 5 níveis de XP
 
 ### 2. A Fortaleza Escondida
 **Depois de:** O Fim do Selo

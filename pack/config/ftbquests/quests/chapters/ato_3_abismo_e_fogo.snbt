@@ -57,7 +57,7 @@
 					command: "/execute as {p} at @s run function terras_partidas:bussola/betterfortresses_fortress"
 					elevate_perms: true
 					silent: true
-					title: "Bússola e coordenadas: fortaleza"
+					title: "Bússola e coordenadas: Fortaleza do Nether"
 					icon: "minecraft:compass"
 				}
 			]

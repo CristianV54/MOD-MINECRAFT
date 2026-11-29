@@ -1,12 +1,12 @@
 name = "SealCraft"
 author = "cristianv54"
-version = "0.24.2"
+version = "0.24.3"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "e582aa1a8bdb2d624d113aed1bdaf103efcc0f6b0e6402e5758f75aa742d329d"
+hash = "d61472e32c7dd535cea35ac5c288e4393a24b8f98e16964fe33e0cbff7e05314"
 
 [versions]
 forge = "47.4.29"

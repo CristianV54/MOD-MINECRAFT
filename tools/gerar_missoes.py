@@ -1091,7 +1091,7 @@ def ato3():
             ],
             tarefas=[c.t_dimensao("minecraft:the_nether", "Entrar no Nether")],
             recompensas=[c.r_item(pocao("minecraft:long_fire_resistance"), 3), c.r_item("minecraft:golden_helmet"),
-                         c.r_xp(5), c.r_localizar("betterfortresses:fortress", "Coordenadas de uma fortaleza")])
+                         c.r_xp(5), c.r_localizar("betterfortresses:fortress", "Coordenadas da Fortaleza do Nether")])
 
     # ---- Apoio (em cima)
     c.quest("fortaleza", "A Fortaleza Negra", -3, -3, icone="minecraft:nether_bricks", deps=["portal"],
@@ -1405,7 +1405,7 @@ def ato5():
                 coord("no mundo normal"),
             ],
             tarefas=[c.t_check("Começar a última jornada")],
-            recompensas=[c.r_localizar("betterstrongholds:stronghold", "Coordenadas da fortaleza do End", dimensao=OW),
+            recompensas=[c.r_localizar("betterstrongholds:stronghold", "Coordenadas da Fortaleza do End", dimensao=OW),
                          c.r_item("minecraft:ender_eye", 4), c.r_xp(5)])
 
     c.quest("fortaleza", "A Fortaleza Escondida", 3, 0, icone="minecraft:end_portal_frame", deps=["fim"],

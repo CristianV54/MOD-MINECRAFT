@@ -30,27 +30,27 @@ hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ato_1_o_chamado.snbt"
-hash = "1836bcf170a83cad0659de020b435c0904a0a82c2cccd7cf080aa0d572f4ea9b"
+hash = "605b80324ecfdc9fdb5901a6721904077d7e916a401e304d80b95d100220bcbe"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ato_2_terras_selvagens.snbt"
-hash = "7e213c4619c69acc90a4fa63507fdd4a0a551db1642e4bfc3b59ad23552e2e27"
+hash = "0f55ffc8eb8e0345715482316e0c00af3503ab74a63e3e9205d546983093f2d8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ato_3_abismo_e_fogo.snbt"
-hash = "7252f24187acbea5f1b4a270a2b7f966e9797fdb2fbd2604acccf6151ee3975d"
+hash = "120504fb7123adcbe75fcdf412228539682e79e3a8720c7fd57580d2ad0cedf8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ato_4_alem_do_ceu.snbt"
-hash = "949b87d952ecc54a65315261873501ef3cf3a0efddb9bdb5f1d6b2939e61bfa4"
+hash = "80fb1a4713bbb77026269f9ea51a4502556a639170ad289338bf0eb4efa26972"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ato_5_o_fim_do_selo.snbt"
-hash = "86ce63e9109f100372a2e4fe6dd42d01bcfcb1fb5402c68403ac8b1417d686e3"
+hash = "5559cbc7b25c1b272ff357b7885a113886bbea389a26233a47bdcebd8e383bd1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/cacadas.snbt"
-hash = "8e6aa99dffba1031017d21116284164c5a9c17aaf1457eb0e14fc9a7ec24b3fe"
+hash = "d80c9e8ecae100e6f95143ddd098a3d5eb54db342ac82cbb8c29e9c09bfdaa9d"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -62,7 +62,7 @@ hash = "7075bc1eed04876605670c1ae9b38b47149a4252b85746880fb54d55d3d4f674"
 
 [[files]]
 file = "config/mowziesmobs-common.toml"
-hash = "659aff1c897c874aab37ba22045065ffa4c71d4a97013a229e8ac4f4cce3431a"
+hash = "1e8f886813887d934c3afb9b06e9249d46f84a969f027941dbfbd0e93a486f94"
 
 [[files]]
 file = "config/mutantmonsters-common.toml"
@@ -386,11 +386,11 @@ hash = "970037dd3f9ed29bd908dd1551324c9a9fb7ae55dfa9a025c9b107c72ca78bb4"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/easy_npc/preset/humanoid/gabriel.npc.snbt"
-hash = "55d8689bd4789acbd2e3bb0cfba8d108727dab33f2a7224d7badf6b7d8e3a6ad"
+hash = "2efea37ce8c8e639beff9a126d42175e357eff412ae1ffd1e274b9faad48c34c"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/easy_npc/preset/humanoid/mestre_vellan.npc.snbt"
-hash = "da6e07bd5ce1c951e5745e887834af6abf7576a58b6b53ccb8cf28626e284747"
+hash = "28a13f96f798194538dab1d6c6050852250ca07fec9484c856c9ea32902d03a5"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/boas_vindas/carregar.mcfunction"
@@ -406,7 +406,7 @@ hash = "c47cedf29efadbf38477c887693144cc772dd8c452f263f650b32a30976b7ebc"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/boas_vindas/receber.mcfunction"
-hash = "745a59070c9bfc7bac31d61528ff46036514211b1373212bf5c6da8def311da3"
+hash = "6dc50ccc14950e35456e28bdb7ec6b324631e034f08a304d688668dd6008c830"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/boas_vindas/tick.mcfunction"
@@ -414,115 +414,139 @@ hash = "43a1bd896bdfda1389b6420cdebf9f637572b765fafdbc3bb421adaeb16bfb50"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/bussola/betterfortresses_fortress.mcfunction"
-hash = "7ce2161e07d02c2f4e545c61171221045f4d195e2b2d13dd9f80d6717b8eaea7"
+hash = "fb3780bc9d542bcc776dd368d70f509d70c4a319634cecac2bf0d33e87dc22b0"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/bussola/betterstrongholds_stronghold.mcfunction"
-hash = "893be2954fe209e2aab197a09244fa9fad1c6f8c7a496b9e46803782b26db897"
+hash = "a7c4ed6004adebeb338e9c3ecbbb3285d13a2483f1a924c01300f689c395baf4"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/bussola/block_factorys_bosses_dragon_tower.mcfunction"
-hash = "3ccaefa935554f4bae29d9683910db927490e8be91bbfa1e051f7997110321af"
+hash = "37e05e90a8b29985a4eee28cf912c177366023eb619c2b9a57688a448110f4e7"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/bussola/block_factorys_bosses_kraken_ship.mcfunction"
-hash = "8c68bc17269c6e0dcb4ef81e98747ad730796086b4f386cb6f91dfe6788d00bb"
+hash = "8baaf0d3c169f67ebac4fe119bf3b853fbbf2f87214395e1cc16389c8de7153f"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/bussola/block_factorys_bosses_sandworm_nest.mcfunction"
-hash = "903e055273030ccd268cb398edb7d6d66ba39dce3458c97a3c801fde912190c3"
+hash = "eb98fe3f4c4232608c87afb2bb3f55951403ef422e2635cce72da59d2390fa50"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/bussola/block_factorys_bosses_underworld_arena.mcfunction"
-hash = "9559e8ad51dfdf8e7e8355112b17461bfae068285e34ca13d732c8b84fc6567c"
+hash = "b96b679338d02713419e3e04a26c2bfc017a3989375e4ead7981f66c002922e7"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/bussola/block_factorys_bosses_yeti_hideout.mcfunction"
-hash = "839ca473afcb149b12a6d0fed7a91b44765660a3a28c73bf14062ce59c9359f3"
+hash = "7f231cdfe645598f3b3851ba03ff5037e0e5965559532170d746ee4bd42ee1d0"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/bussola/blue_skies_everbright_blinding_dungeon.mcfunction"
-hash = "1fd362041acbaabdcaa2e502e16a82b5d116b0df67ec101dbf0502a2fa02c3fb"
+hash = "bedda2b8593e3c977124fcb8dbb70e01e22d5ac758e05e2484dcdaff527f8f68"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/bussola/blue_skies_everdawn_blinding_dungeon.mcfunction"
-hash = "e72332f1c8990794e745a23129b13241effd12dfbfcad23f5cfb2e5362374297"
+hash = "cda9877f38f7cc5393d72b3998a5520f96a5bc17ae5315fe4864c8aeb607eb88"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/bussola/blue_skies_nature_dungeon.mcfunction"
-hash = "98c4aacb124eddacce8aa64e6c1373bbff35b05aa696883eb5b679c587ec3dca"
+hash = "eaa059c4a528503a90081660acade29bcc8af75ffb37eee37655dd6656321480"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/bussola/blue_skies_poison_dungeon.mcfunction"
-hash = "978e3bc940d26f20f3ce003da6b0143dcc970af0921104ab2b07d6384ba002d7"
+hash = "435b9b0a79261d4312d62f99ac3fa99f60d26e6ca55d0b74dd8c5d8a6b1c5b1e"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/bussola/bosque_umvuthana.mcfunction"
-hash = "77766398dcdeb50f34d6338b47551acb7054f6dc6020f6ed43fb5c90a6f23d42"
+hash = "e41790cf965fb3f1e50bcd43b0ea46e40fd5d968b54fc8cbef7b6171cff92dc4"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/bussola/bosses_of_mass_destruction_gauntlet_arena.mcfunction"
-hash = "aff43dbd7dd51b4e1911d4b0a1c148df61e6307aa2aa6a0033f69ad277b81dd8"
+hash = "8cbdf1d4fdc727ee5059ca1e0763a0872cb5c8daeac2eaee363875cdd2dcd493"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/bussola/bosses_of_mass_destruction_lich_tower.mcfunction"
-hash = "4a368660fec01b5606ae1eadeea86b0381baebded413276cff3bae62c8b38d27"
+hash = "ef703a5b8ddfba55acd6237c464f14ecf7f3766f76b8df6f0d9d8f08e10b9ed7"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/bussola/bosses_of_mass_destruction_obsidilith_arena.mcfunction"
-hash = "e3a67f1e3160ba827a1fc35cd87dade9100d5408ad4e36f1df63d03c4b76d287"
+hash = "8813aea23e1556238ce5196593d271e986f5438b279e12332ba835661bf8e092"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/bussola/bosses_of_mass_destruction_void_blossom.mcfunction"
-hash = "13f3aa45a2a57317fd0975c01fe1821190841c2c5ab0046a19cae1c56061af65"
+hash = "e003dbdece6339dcf656ab407fc4c3d51f5dedea8c390d20274d991c4a57677f"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/bussola/camara_forjada.mcfunction"
-hash = "c114c780ec15e2b1c6d6c1a5bc0bf43a89855b8323e3dc934a9e4fdcf4e68832"
+hash = "99e640578040e3697d704a571db6b8f6ac1422bcfac81095a45b978338100459"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/bussola/casa_do_guardiao.mcfunction"
-hash = "5ac593c41387ef0541df1e8a14e05035d5b422ccdafb6cf4878ec66b83cdb87f"
+hash = "1a993c80a0f7c9a28af1a883b04f7d03c98c87be05873588fb55922bb9e6d604"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/bussola/cataclysm_ancient_factory.mcfunction"
-hash = "ba0afdede33c5d865cdb1afa35526cc1a88d3da4d4fd4166d12ac58076c9ce3a"
+hash = "5ba07eed68db9d8eb84284cb1e66582156051cbbff1e899b3770faea629465e7"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/bussola/cataclysm_burning_arena.mcfunction"
-hash = "5dfab1720cf5a0850bdf7e11c7136592744635eae8e4a6b89990e944b5551f9d"
+hash = "420d7330cb0c0e7efc0423b3377e231a97880eb5bcd581d5c185bfcd3d16df37"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/bussola/cataclysm_cursed_pyramid.mcfunction"
-hash = "f85dca2723d7c74bbbb5c2afdb9738614b5dfee74cb59e45964d40ce55f8b90d"
+hash = "a5336871ce07167e572eb9b3a21ac71405d44592985a755df8c62ecd195cc22a"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/bussola/cataclysm_frosted_prison.mcfunction"
-hash = "e234758cc02c93d2e60b7ecfc304ca4ccdef360a01ec11412d58d6850b2fcaf3"
+hash = "45c79a222a66ca7b464e36f547a00bd897b35ab47f0903bdc11de45af066d40c"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/bussola/cataclysm_ruined_citadel.mcfunction"
-hash = "a1e52b8129cdb02f555541c708e310e430ad6e25907b8f0c9c1a5c2debbaf59a"
+hash = "c247386f3e44c77dd21c8b7740bb231332a9099ddc9465baa2694a5656867409"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/bussola/cataclysm_soul_black_smith.mcfunction"
-hash = "096bf010248f0b6b85c9156ab646db361a40c037e8d8868ecd24b4b06a4ae5c0"
+hash = "e0343775af4ced7d3b378d422e34e444f4f20a58831118a64942bbea3999d0a3"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/bussola/cataclysm_sunken_city.mcfunction"
-hash = "c51b7c7f7438f0a34c7d62679a65d21e15274725b2090048e039fc48aa0ae871"
+hash = "076073c740fa94286568714c1ee20bf144d63a708cdae8b62016ef278d5627e7"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/bussola/covil_frostmaw.mcfunction"
-hash = "a6eb12520a0fa004b2827bd449f84976835016e3d63dfcf4d8728a85f068f1a6"
+hash = "2bcf973c2ca55e03982538fe77f59993937a29e2d5a154f7ed1f4f62531e124e"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/bussola/labirinto_de_gelo.mcfunction"
-hash = "9b6125ae187a5847d515edb2dbb22309d73ca73f35c0031cbbe2a9d04e26e4a4"
+hash = "cd44fc4b9967f0b92c01788b381e4eded3fcf300a149b9e2745e58e36052500f"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/bussola/mowziesmobs_monastery.mcfunction"
-hash = "f223996c56520cb07515a693b36757b16186bece0f3e4c139f0f063465ed2f53"
+hash = "1f64cd9bfd60d2d2c8021257dd777505b0901aa88a02b283d35bf0c19e42aa49"
+
+[[files]]
+file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/bussola_capitulo/ato1.mcfunction"
+hash = "57e9b56f491f84b93ab95ac7a6cb729bf47132785e3e833167ecf7ff8d8c3c89"
+
+[[files]]
+file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/bussola_capitulo/ato2.mcfunction"
+hash = "54b4cd786e2b74d2579d531e2f058fed371ffe72ef4f56500c93da452e97b75b"
+
+[[files]]
+file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/bussola_capitulo/ato3.mcfunction"
+hash = "187a8f3210eeef7a5fdf534c1c7453b24532ed359f62823ccaf22562650de8c2"
+
+[[files]]
+file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/bussola_capitulo/ato4.mcfunction"
+hash = "ca832bd0cdb2ac12bcc89781417bfb673355aefed2cc138ae03374c1e5314819"
+
+[[files]]
+file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/bussola_capitulo/ato5.mcfunction"
+hash = "e060f4c7b405a3ef60dd68bfb5b4f5d27b87c5573e71ae0aa266582d26029633"
+
+[[files]]
+file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/bussola_capitulo/cacadas.mcfunction"
+hash = "633637adb481fd22141aa9bcbe1ef94bca8aa93a04043363db20e43e993cc0f8"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/chamar_vellan.mcfunction"
