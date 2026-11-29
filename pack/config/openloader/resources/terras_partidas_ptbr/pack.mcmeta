@@ -2,5 +2,13 @@
   "pack": {
     "pack_format": 15,
     "description": "SealCraft: tradução PT-BR dos mods"
+  },
+  "filter": {
+    "block": [
+      {
+        "namespace": "mowziesmobs",
+        "path": "lang/pt_br.json"
+      }
+    ]
   }
 }

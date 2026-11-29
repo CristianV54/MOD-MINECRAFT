@@ -39,8 +39,12 @@ def main(pasta):
             por_mod.setdefault(ns, {}).update(textos)
     os.makedirs(DESTINO, exist_ok=True)
     with open(os.path.join(DESTINO, "pack.mcmeta"), "w", encoding="utf-8") as f:
+        # O pt_br.json do Mowzie's Mobs vem com erro de JSON. Quando isso acontece, o Minecraft pula o
+        # português do mod inteiro, inclusive o deste pacote. O "filter" esconde o arquivo quebrado.
         json.dump({"pack": {"pack_format": 15,
-                            "description": "SealCraft: tradução PT-BR dos mods"}}, f, ensure_ascii=False, indent=2)
+                            "description": "SealCraft: tradução PT-BR dos mods"},
+                   "filter": {"block": [{"namespace": "mowziesmobs", "path": "lang/pt_br.json"}]}},
+                  f, ensure_ascii=False, indent=2)
     total = 0
     for ns, textos in sorted(por_mod.items()):
         caminho = os.path.join(DESTINO, "assets", ns, "lang", "pt_br.json")
