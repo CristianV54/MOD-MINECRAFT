@@ -220,7 +220,7 @@
 			health_multiplier = 1.0
 			#Scale mob attack damage by this value
 			#Range: 0.0 ~ 1.7976931348623157E308
-			attack_multiplier = 1.0
+			attack_multiplier = 0.75
 
 	[mobs.umvuthi]
 		#Disable/enable Umvuthi's boss health bar
@@ -281,7 +281,7 @@
 			health_multiplier = 1.0
 			#Scale mob attack damage by this value
 			#Range: 0.0 ~ 1.7976931348623157E308
-			attack_multiplier = 1.0
+			attack_multiplier = 0.75
 
 	[mobs.ferrous_wroughtnaut]
 		#Disable/enable Ferrous Wroughtnaut's boss health bar
@@ -333,7 +333,7 @@
 			health_multiplier = 1.0
 			#Scale mob attack damage by this value
 			#Range: 0.0 ~ 1.7976931348623157E308
-			attack_multiplier = 1.0
+			attack_multiplier = 0.8
 
 	[mobs.sculptor]
 		#How tall (in blocks) the Sculptor's test will be
@@ -576,7 +576,7 @@
 			health_multiplier = 1.0
 			#Scale mob attack damage by this value
 			#Range: 0.0 ~ 1.7976931348623157E308
-			attack_multiplier = 1.0
+			attack_multiplier = 0.8
 
 	[mobs.naga]
 

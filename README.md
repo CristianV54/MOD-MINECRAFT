@@ -207,6 +207,17 @@ O chifre só chama a capitã dentro do "Labirinto de Gelo" e com água aberta pe
 
 **Capitã Cornelia sem cura:** pelo código do Aquamirae, quando a vida dela chega em 20 ou menos ela se cura sozinha (0,1 por tick), a não ser que esteja com Fraqueza, e na fúria ela flutua e se cura a cada golpe. A função `terras_partidas:chefes/tick` (na tag `minecraft:tick`) dá Fraqueza o tempo todo a ela e tira a levitação, então a vida só desce. Testado: com 15 de vida, ela ganha só 2 pontos uma vez (no instante em que entra na fúria) e para aí. O pacote também baixa a vida dela de 300 para **200** e a armadura de 16 para **10** (`captain_cornelia_attributes` em `pack/config/obscuria/aquamirae-common.toml`), porque ela chega no Ato 2. A missão do Chifre de Concha ainda dá 3 Poções de Fraqueza arremessáveis, que servem para outros monstros.
 
+## Regeneração fora de combate
+
+A vida do Minecraft normal só volta com a fome quase cheia e gasta comida. Para não depender só disso, a função `terras_partidas:vida/tick` (tag `minecraft:tick`) conta quanto tempo o jogador está sem levar dano (estatística `damage_taken`). Depois de **6 segundos** sem dano, ela dá **Regeneração II**, que cura cerca de 0,8 de vida por segundo sem gastar comida. Levar dano zera o contador. O efeito é reaplicado só a cada 25 ticks, porque reaplicar a cada tick reinicia o relógio da Regeneração e ela nunca cura. No criativo e no espectador não roda.
+
+## Chefes do começo mais justos para quem luta de perto
+
+Os chefes dos Atos 1 e 2 foram pensados para quem ataca de longe. Para Guerreiro, Tanque e Assassino terem chance, o pacote baixa o dano deles:
+- **Meet Your Fight** (`pack/config/meetyourfight-common.toml`): Swampjaw com mordida 0,7 e explosão 1,75 (padrão 2,5), Bellringer com dano 0,7, Dame Fortuna com dano 0,6 e vida 0,85.
+- **Mowzie's Mobs** (`pack/config/mowziesmobs-common.toml`): ataque do Frostmaw e do Umvuthi em 0,75, do Cavaleiro Forjado e dos guerreiros Umvuthana em 0,8.
+- **Capitã Cornelia:** ver acima (sem cura, 200 de vida e 10 de armadura).
+
 ## Bússolas para os destinos
 
 - **Chefe não depende de "chegar no lugar":** a missão de cada chefe depende da missão que dá a direção (mapa, bússola ou coordenadas), não da missão de entrar na estrutura. Antes, quem matava o chefe sem a missão de chegada ter contado perdia o abate (a missão do chefe ainda estava trancada). As missões de chegada e as de achar a chave das masmorras viraram opcionais.
