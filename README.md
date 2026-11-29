@@ -205,7 +205,7 @@ O pacote de recursos `pack/config/openloader/resources/terras_partidas_ptbr/` tr
 
 O chifre só chama a capitã dentro do "Labirinto de Gelo" e com água aberta perto (o oceano de lá é congelado). O Labirinto de Gelo é a tag de bioma `#aquamirae:ice_maze`, que inclui `minecraft:deep_frozen_ocean`. Como o Terralith substitui a geração do mundo normal, o bioma próprio `aquamirae:ice_maze` não aparece: na prática, o Labirinto é o **Oceano Congelado Profundo** (`/locate biome minecraft:deep_frozen_ocean`). Quando falha, aparece "Nada aconteceu" e o chifre não é gasto. O pacote leva `pack/config/obscuria/aquamirae-common.toml` com o raio de busca de água em **32 blocos** (o padrão do mod é 12), para não precisar estar colado num buraco no gelo.
 
-**A fraqueza da Capitã Cornelia:** pelo código do Aquamirae, quando a vida dela chega em 20 ou menos ela se cura sozinha (0,1 por tick) e só para com o efeito Fraqueza. A fúria (levitação e raios) vem abaixo de 25% da vida. A missão do Chifre de Concha dá 3 Poções de Fraqueza arremessáveis (a "Outro Chifre" dá mais 1), porque o suporte de poções precisa de pó de blaze, que só vem do Nether.
+**Capitã Cornelia sem cura:** pelo código do Aquamirae, quando a vida dela chega em 20 ou menos ela se cura sozinha (0,1 por tick), a não ser que esteja com Fraqueza, e na fúria ela flutua e se cura a cada golpe. A função `terras_partidas:chefes/tick` (na tag `minecraft:tick`) dá Fraqueza o tempo todo a ela e tira a levitação, então a vida só desce. Testado: com 15 de vida, ela ficou em 15 por 12 segundos. A missão do Chifre de Concha ainda dá 3 Poções de Fraqueza arremessáveis, que servem para outros monstros.
 
 ## Bússolas para os destinos
 

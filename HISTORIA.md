@@ -517,12 +517,10 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 >
 > Se perder, o chifre é gasto. A missão "Outro Chifre" dá outro.
 >
-> A fraqueza dela: quando a vida dela chega em 20 ou menos, ela se cura sozinha e a vida trava. Ela só para de se curar com o efeito Fraqueza.
-> • Leve a vida dela até perto de 20, jogue uma Poção de Fraqueza arremessável nela e ataque com tudo enquanto o efeito durar.
-> • As poções vêm na recompensa do Chifre de Concha. Para fazer mais: garrafa de água + olho de aranha fermentado, e pólvora para arremessar.
+> Neste modpack ela não se cura: no mod original ela se regenera com pouca vida e a cada golpe na fúria. Aqui ela fica sempre com Fraqueza, então a vida só desce.
 >
 > Como ela luta: troca de arma o tempo todo e tem um puxão que te arrasta até ela. Não fique parado a meia distância. Depois da estocada, esquive para o lado (Alt) e bata.
-> Com pouca vida, ela entra em fúria: flutua e chama raios.
+> Com pouca vida, ela entra em fúria e chama raios.
 >
 > Dica: lute em terra firme ou em cima do gelo, nunca dentro da água.
 

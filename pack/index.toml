@@ -34,7 +34,7 @@ hash = "1836bcf170a83cad0659de020b435c0904a0a82c2cccd7cf080aa0d572f4ea9b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ato_2_terras_selvagens.snbt"
-hash = "fdd5e40d1816a3c711a99ddd5be57272a8a659f8a39bae48c33a67cfc8105869"
+hash = "7e213c4619c69acc90a4fa63507fdd4a0a551db1642e4bfc3b59ad23552e2e27"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ato_3_abismo_e_fogo.snbt"
@@ -342,7 +342,7 @@ hash = "efb6811306ee5b5517dc5dbbfa8dda119e845ab40c3d20fcec7620d4d338676e"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/minecraft/tags/functions/tick.json"
-hash = "e024e4b347e7c82cd8eeea5205c29fcaa017ec5c98afa101310bd0c8a8838d35"
+hash = "3319b5f3fd46a7fb644e249a9776dea3c5c044f21c0ea3a6d895266c4056ba61"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/mowziesmobs/tags/worldgen/biome/has_structure/has_mowzie_structure.json"
@@ -523,6 +523,10 @@ hash = "f223996c56520cb07515a693b36757b16186bece0f3e4c139f0f063465ed2f53"
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/chamar_vellan.mcfunction"
 hash = "b8adb0ec4feb34d0118e764ad646a1fc3cef70f43fc84694ef910259d34f31f0"
+
+[[files]]
+file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/chefes/tick.mcfunction"
+hash = "409bb098f77c5005706b22c721dd1c0cf217ed3f930697522053ea5653060933"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/classe/assassino.mcfunction"
