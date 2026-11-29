@@ -258,10 +258,11 @@
 			id: "4539DAADCFF61EFC"
 			title: "Dentro da Cidadela"
 			x: 10.0d
-			y: 1.5d
+			y: 0.0d
 			icon: "minecraft:end_stone_bricks"
 			description: ["Vá até as coordenadas e entre na &fCidadela Arruinada&r.", "&7Cuidado com os Golens do Ender pelo caminho.&r"]
 			dependencies: ["5A1148C35F3CCAEF"]
+			optional: true
 			tasks: [
 				{
 					id: "7AB554DEDD2D4E9A"
@@ -293,13 +294,13 @@
 		{
 			id: "271B4CCE60F7E22F"
 			title: "Chefe: Guardião Ender"
-			x: 12.0d
+			x: 10.0d
 			y: 1.5d
 			icon: "minecraft:end_crystal"
 			shape: "octagon"
 			size: 1.5d
 			description: ["Chegue perto do &fAltar do Vazio&r no centro da cidadela. O &cGuardião Ender&r vai aparecer.", "", "&7Dica: ele invoca runas do vazio no chão. Não fique parado em cima delas.&r"]
-			dependencies: ["4539DAADCFF61EFC"]
+			dependencies: ["5A1148C35F3CCAEF"]
 			tasks: [
 				{
 					id: "60E29BF1A7B359AE"
@@ -406,6 +407,7 @@
 			icon: "minecraft:crying_obsidian"
 			description: ["Vá até as coordenadas e encontre a &fArena de Obsidiana&r."]
 			dependencies: ["53188B756916E94C"]
+			optional: true
 			tasks: [
 				{
 					id: "4DBBF125E6128633"
@@ -425,13 +427,13 @@
 		{
 			id: "52AC667E6ADB8873"
 			title: "Chefe: Obsidilith"
-			x: 12.0d
-			y: 3.0d
+			x: 10.0d
+			y: 4.5d
 			icon: "minecraft:obsidian"
 			shape: "octagon"
 			size: 1.5d
 			description: ["Coloque um Olho do Ender no &faltar de obsidiana&r e derrote o &cObsidilith&r.", "", "&7Dica: ele não se mexe, mas atira pilares e ondas de choque. Quando ele brilhar, se afaste.&r"]
-			dependencies: ["42B49E61F973B954"]
+			dependencies: ["53188B756916E94C"]
 			tasks: [
 				{
 					id: "72367F5B89E86397"
@@ -500,7 +502,7 @@
 			id: "4A43B5CEC5CA9494"
 			title: "A Verdade sobre o Selo"
 			x: 0.0d
-			y: 7.5d
+			y: 9.0d
 			subtitle: "O coração do Selo"
 			icon: "minecraft:nether_star"
 			shape: "hexagon"
@@ -562,10 +564,11 @@
 			id: "7CEEF225CBD59975"
 			title: "A Fábrica Antiga"
 			x: 2.0d
-			y: 7.5d
+			y: 8.0d
 			icon: "minecraft:redstone_block"
 			description: ["Vá até as coordenadas. A &fFábrica Antiga&r fica no subsolo, em cavernas profundas.", "&7Leve tochas e uma picareta boa.&r"]
 			dependencies: ["4A43B5CEC5CA9494"]
+			optional: true
 			tasks: [
 				{
 					id: "4D1688020B183EC7"
@@ -585,13 +588,13 @@
 		{
 			id: "07409C87B9FB6E33"
 			title: "Chefe Final: O Arauto"
-			x: 4.0d
-			y: 7.5d
+			x: 2.0d
+			y: 10.0d
 			icon: "minecraft:wither_skeleton_skull"
 			shape: "octagon"
 			size: 2.25d
 			description: ["No centro da fábrica está o &cArauto&r, desligado.", "Clique nele com a &fEstrela do Nether&r na mão para despertá-lo e derrote-o.", "&cA estrela é gasta ao despertá-lo.&r Só desperte o Arauto quando estiver preparado. Se perder a luta, vai precisar de outra estrela (de outro Wither).", "", "&7Dica: ele dispara mísseis teleguiados e lasers. Use pilares como cobertura, e na segunda fase fique perto dele: os lasers são piores de longe.&r", "", "&5O núcleo dele guarda mais do que um fragmento.&r"]
-			dependencies: ["7CEEF225CBD59975"]
+			dependencies: ["4A43B5CEC5CA9494"]
 			tasks: [
 				{
 					id: "1E463B71A328A812"
@@ -659,8 +662,8 @@
 		{
 			id: "2BC4B4E8FC3A195F"
 			title: "A Porta do Submundo"
-			x: 6.0d
-			y: 7.5d
+			x: 4.0d
+			y: 10.0d
 			subtitle: "O verdadeiro mal antigo"
 			icon: "minecraft:soul_lantern"
 			shape: "hexagon"
@@ -719,8 +722,8 @@
 		{
 			id: "6AB7B62BF6921CED"
 			title: "A Arena do Submundo"
-			x: 8.0d
-			y: 7.5d
+			x: 6.0d
+			y: 10.0d
 			icon: "minecraft:soul_sand"
 			description: ["Vá até as coordenadas, no &cNether&r. A arena fica &fenterrada&r, mais ou menos na altura Y=30, nos biomas Ermos do Nether ou Vale de Areia de Almas.", "", "&7Os corredores são guardados por &fEsqueletos das Almas&7 e &fCavaleiros Wither&7. Leve picareta para cavar até a entrada.&r", "", "&6Mestre Vellan&r: \"Quando chegar lá, pegue a recompensa. A Ordem guardou a &fchave da porta&o por trezentos anos, esperando este dia.\""]
 			dependencies: ["2BC4B4E8FC3A195F"]
@@ -772,8 +775,8 @@
 		{
 			id: "42E935A66EA567D9"
 			title: "Outra Chave da Arena"
-			x: 10.0d
-			y: 7.0d
+			x: 8.0d
+			y: 9.0d
 			icon: "minecraft:tripwire_hook"
 			size: 0.75d
 			description: ["Gastou a chave e perdeu a luta? Troque recursos por outra.", "", "&7Os Esqueletos das Almas e os Cavaleiros Wither da arena também deixam a chave, mas é raro.&r"]
@@ -809,8 +812,8 @@
 		{
 			id: "68CBC7BC751A9064"
 			title: "Chefe Final: Helvar, o Cavaleiro do Submundo"
-			x: 10.0d
-			y: 8.0d
+			x: 8.0d
+			y: 10.5d
 			subtitle: "O mal que o Selo prendia"
 			icon: "block_factorys_bosses:knight_sword"
 			shape: "octagon"
@@ -867,8 +870,8 @@
 		{
 			id: "5D30ADB7458E563B"
 			title: "O Selo Restaurado"
-			x: 0.0d
-			y: 13.0d
+			x: 10.0d
+			y: 10.5d
 			subtitle: "Fim da história"
 			icon: "minecraft:beacon"
 			shape: "gear"
@@ -927,8 +930,8 @@
 		{
 			id: "649B209061CE456E"
 			title: "Desafios Lendários"
-			x: 2.0d
-			y: 13.0d
+			x: 0.0d
+			y: 15.0d
 			icon: "minecraft:dragon_egg"
 			shape: "hexagon"
 			description: ["&7Para quem ainda quer mais.&r Dois monstros lendários esperam em lugares que a Ordem já conhece, além das feras antigas das Caçadas. Nenhum guarda fragmentos, só glória."]
@@ -952,8 +955,8 @@
 		{
 			id: "4B879F1DD11BBDE4"
 			title: "A Flor do Vazio"
-			x: 4.0d
-			y: 12.0d
+			x: 2.0d
+			y: 14.0d
 			icon: "minecraft:spore_blossom"
 			description: ["Nas cavernas verdes e úmidas cresce uma flor gigante e carnívora, a &cFlor do Vazio&r. A Ordem já localizou uma delas.", "", "&7Pegue a recompensa &fno mundo normal&7: as coordenadas aparecem no chat.&r", "", "&eBússola:&r a recompensa traz uma &fbússola que aponta direto para o lugar&r. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar."]
 			dependencies: ["649B209061CE456E"]
@@ -980,8 +983,8 @@
 		{
 			id: "2CA80BCF97964759"
 			title: "Lendário: Flor do Vazio"
-			x: 6.0d
-			y: 12.0d
+			x: 4.0d
+			y: 14.0d
 			icon: "minecraft:spore_blossom"
 			shape: "octagon"
 			size: 1.25d
@@ -1023,8 +1026,8 @@
 		{
 			id: "30174A75CA9ADA58"
 			title: "A Cidade Afundada"
-			x: 4.0d
-			y: 13.5d
+			x: 2.0d
+			y: 16.0d
 			icon: "minecraft:prismarine_bricks"
 			description: ["No fundo do oceano existe uma cidade afundada. No altar dela, um &cLeviatã&r espera ser chamado.", "", "Use o &fSacrifício Abissal&r no &fAltar do Abismo&r da cidade para chamá-lo. &cO sacrifício é gasto ao chamar o Leviatã.&r", "&7Ele é invencível fora da água. Leve poções de respiração aquática.&r", "", "&7Pegue a recompensa &fno mundo normal&7: as coordenadas aparecem no chat.&r", "", "&eBússola:&r a recompensa traz uma &fbússola que aponta direto para o lugar&r. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar."]
 			dependencies: ["649B209061CE456E"]
@@ -1068,8 +1071,8 @@
 		{
 			id: "025CC0FAC279BC9F"
 			title: "Lendário: O Leviatã"
-			x: 6.0d
-			y: 13.5d
+			x: 4.0d
+			y: 16.0d
 			icon: "minecraft:heart_of_the_sea"
 			shape: "octagon"
 			size: 1.25d

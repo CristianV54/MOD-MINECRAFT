@@ -184,10 +184,11 @@
 			id: "5D7D192BF04E4FFF"
 			title: "O Covil Congelado"
 			x: 4.0d
-			y: 4.0d
+			y: 1.0d
 			icon: "minecraft:packed_ice"
 			description: ["Siga o mapa até o &fX vermelho&r, em um bioma de neve."]
 			dependencies: ["25E2C127B70E8DA3"]
+			optional: true
 			tasks: [
 				{
 					id: "357D3052200CDBBE"
@@ -207,13 +208,13 @@
 		{
 			id: "0EE70670AF58EFC2"
 			title: "Chefe: Frostmaw"
-			x: 6.0d
-			y: 4.0d
+			x: 4.0d
+			y: 2.5d
 			icon: "mowziesmobs:ice_crystal"
 			shape: "octagon"
 			size: 1.5d
 			description: ["O &cFrostmaw&r está dormindo. Acorde-o com um golpe e prepare-se.", "", "&7Dica: ele sopra gelo em linha reta e dá saltos que esmagam. Corra para os lados e ataque depois do salto.", "&7Depois da luta, procure o &fCristal de Gelo&7 perto dele: é uma arma muito poderosa.&r"]
-			dependencies: ["5D7D192BF04E4FFF"]
+			dependencies: ["25E2C127B70E8DA3"]
 			tasks: [
 				{
 					id: "6974F902C6DF7272"
@@ -322,10 +323,11 @@
 			id: "3CC4D20B79C8AC57"
 			title: "O Bosque dos Umvuthana"
 			x: 4.0d
-			y: 5.5d
+			y: 4.0d
 			icon: "minecraft:acacia_log"
 			description: ["Siga o mapa até o bosque, em uma savana."]
 			dependencies: ["21C5178876648D62"]
+			optional: true
 			tasks: [
 				{
 					id: "534692D6D38E3DF9"
@@ -357,13 +359,13 @@
 		{
 			id: "11037820C7E3E17C"
 			title: "Chefe: Umvuthi"
-			x: 6.0d
+			x: 4.0d
 			y: 5.5d
 			icon: "minecraft:blaze_powder"
 			shape: "octagon"
 			size: 1.5d
 			description: ["Atravesse os guerreiros mascarados e suba até o &ftrono&r no centro do bosque. &cUmvuthi&r vai aparecer.", "", "&7Dica: ele invoca raios de sol e guerreiros que o curam. Derrube os curandeiros primeiro.&r"]
-			dependencies: ["3CC4D20B79C8AC57"]
+			dependencies: ["21C5178876648D62"]
 			tasks: [
 				{
 					id: "7875243F1654C674"
@@ -481,6 +483,7 @@
 			icon: "minecraft:packed_ice"
 			description: ["Siga o mapa e entre no &3Labirinto de Gelo&r: o oceano congelado profundo, cheio de icebergs e navios presos no gelo."]
 			dependencies: ["3CA456EAC7EE4D16"]
+			optional: true
 			tasks: [
 				{
 					id: "5A984F476BAA47C9"
@@ -500,11 +503,11 @@
 		{
 			id: "1F91F50E88C08E4C"
 			title: "O Chifre de Concha"
-			x: 6.0d
-			y: 7.0d
+			x: 4.0d
+			y: 8.5d
 			icon: "aquamirae:shell_horn"
 			description: ["&6Mestre Vellan&r &7(por carta)&r: \"Encontrei nos arquivos da Ordem: a capitã atende ao som de um &fChifre de Concha&r. Mandei um para você.\"", "", "Use o Chifre de Concha &fperto da água, dentro do Labirinto de Gelo&r, para invocar a capitã.", "", "&7Ela também aparece às vezes em baús dos navios congelados.&r"]
-			dependencies: ["2A9B4C51EC1D1ABD"]
+			dependencies: ["3CA456EAC7EE4D16"]
 			tasks: [
 				{
 					id: "5C7BD451DD515D25"
@@ -535,8 +538,8 @@
 		{
 			id: "6BB74675F63F848A"
 			title: "Chefe: Capitã Cornelia"
-			x: 8.0d
-			y: 6.0d
+			x: 6.0d
+			y: 7.5d
 			icon: "aquamirae:shell_horn"
 			shape: "octagon"
 			size: 1.5d
@@ -609,8 +612,8 @@
 		{
 			id: "0668117422983D4B"
 			title: "Outro Chifre"
-			x: 8.0d
-			y: 7.5d
+			x: 6.0d
+			y: 9.0d
 			icon: "aquamirae:shell_horn"
 			shape: "circle"
 			size: 0.75d
@@ -639,12 +642,12 @@
 		{
 			id: "3FF3F2EFC599F18B"
 			title: "A Mãe do Labirinto"
-			x: 6.0d
-			y: 8.5d
+			x: 4.0d
+			y: 10.0d
 			icon: "minecraft:spider_eye"
 			shape: "circle"
 			description: ["&7Missão extra.&r Dizem que uma criatura chamada &cMãe do Labirinto&r caça nos corredores de gelo.", "Derrote-a se tiver coragem."]
-			dependencies: ["2A9B4C51EC1D1ABD"]
+			dependencies: ["3CA456EAC7EE4D16"]
 			optional: true
 			tasks: [
 				{
@@ -711,7 +714,7 @@
 			id: "1BE278E0C76CB18D"
 			title: "Chefe: Dame Fortuna"
 			x: 4.0d
-			y: 8.5d
+			y: 11.5d
 			icon: "meetyourfight:devils_ante"
 			shape: "octagon"
 			size: 1.5d
@@ -785,7 +788,7 @@
 			id: "7B882A7794CB2C23"
 			title: "Nova Aposta"
 			x: 4.0d
-			y: 10.0d
+			y: 13.0d
 			icon: "meetyourfight:devils_ante"
 			shape: "circle"
 			size: 0.75d
@@ -814,8 +817,8 @@
 		{
 			id: "5A0236B98D30AC09"
 			title: "Relatório: Terras Selvagens"
-			x: 10.0d
-			y: 6.0d
+			x: 8.0d
+			y: 6.5d
 			subtitle: "Fim do Ato 2"
 			icon: "minecraft:amethyst_shard"
 			shape: "gear"
@@ -878,8 +881,8 @@
 		{
 			id: "107626CF4FF8F2EB"
 			title: "O Guardião dos Dragões"
-			x: 0.0d
-			y: 17.0d
+			x: 10.0d
+			y: 6.5d
 			subtitle: "Um velho amigo da Ordem"
 			icon: "minecraft:shield"
 			shape: "hexagon"
@@ -909,8 +912,8 @@
 		{
 			id: "3A664B5E35E678BC"
 			title: "Fale com o Gabriel"
-			x: 2.0d
-			y: 16.0d
+			x: 12.0d
+			y: 6.0d
 			icon: "minecraft:writable_book"
 			shape: "circle"
 			description: ["Clique no &bGabriel&r com o botão direito para conversar.", "", "Ele guarda os últimos ovos de dragão da Ordem e só entrega um a quem tem coragem de cuidar dele.", "", "Quando estiver pronto, aperte &e\"Estou pronto\"&r na conversa."]
@@ -928,8 +931,8 @@
 		{
 			id: "0484763462B8ECD8"
 			title: "Chamar o Gabriel"
-			x: 2.0d
-			y: 17.5d
+			x: 12.0d
+			y: 7.5d
 			icon: "minecraft:bell"
 			shape: "circle"
 			size: 0.75d
@@ -959,8 +962,8 @@
 		{
 			id: "37E5C75BE7F753FD"
 			title: "O Presente de Gabriel"
-			x: 4.0d
-			y: 16.0d
+			x: 14.0d
+			y: 6.0d
 			subtitle: "Escolha só um ovo"
 			icon: "dragonmounts:dragon_egg"
 			shape: "hexagon"
@@ -978,8 +981,8 @@
 		{
 			id: "6722E765449B3A7A"
 			title: "&6Ovo de Dragão de Fogo"
-			x: 6.0d
-			y: 14.0d
+			x: 16.0d
+			y: 3.5d
 			icon: {
 				id: "dragonmounts:dragon_egg"
 				Count: 1b
@@ -1022,8 +1025,8 @@
 		{
 			id: "442B24C6617282A8"
 			title: "&bOvo de Dragão de Gelo"
-			x: 6.0d
-			y: 15.5d
+			x: 16.0d
+			y: 5.0d
 			icon: {
 				id: "dragonmounts:dragon_egg"
 				Count: 1b
@@ -1066,8 +1069,8 @@
 		{
 			id: "73682D458DEC7CE6"
 			title: "&3Ovo de Dragão de Água"
-			x: 6.0d
-			y: 17.0d
+			x: 16.0d
+			y: 6.5d
 			icon: {
 				id: "dragonmounts:dragon_egg"
 				Count: 1b
@@ -1110,8 +1113,8 @@
 		{
 			id: "499EF19D7636C3EE"
 			title: "&aOvo de Dragão de Floresta"
-			x: 6.0d
-			y: 18.5d
+			x: 16.0d
+			y: 8.0d
 			icon: {
 				id: "dragonmounts:dragon_egg"
 				Count: 1b
@@ -1154,8 +1157,8 @@
 		{
 			id: "6B52EB5089E6C5F3"
 			title: "Primeiro Voo"
-			x: 8.0d
-			y: 16.0d
+			x: 18.0d
+			y: 6.0d
 			icon: "minecraft:saddle"
 			shape: "gear"
 			size: 1.5d

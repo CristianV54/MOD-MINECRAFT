@@ -13,7 +13,7 @@
 			id: "51E0EEFACEDA7A78"
 			title: "Abismo e Fogo"
 			x: 0.0d
-			y: 3.0d
+			y: 5.0d
 			subtitle: "Os fragmentos caíram no Nether"
 			icon: "minecraft:obsidian"
 			shape: "gear"
@@ -66,7 +66,7 @@
 			id: "5E07FB527C1F6DE7"
 			title: "A Fortaleza Negra"
 			x: 2.0d
-			y: 0.0d
+			y: 2.0d
 			icon: "minecraft:nether_bricks"
 			description: ["As fortalezas do Nether são cheias de blazes e esqueletos wither.", "Encontre uma. Você vai precisar voltar lá para o chefe final deste ato."]
 			dependencies: ["51E0EEFACEDA7A78"]
@@ -134,7 +134,7 @@
 			id: "1F152172EAA2A88B"
 			title: "Metal das Profundezas"
 			x: 2.0d
-			y: 1.5d
+			y: 3.5d
 			icon: "minecraft:netherite_ingot"
 			description: ["&7Missão extra.&r Os &fdetritos antigos&r ficam escondidos no fundo do Nether. Faça um &flingote de netherita&r."]
 			dependencies: ["51E0EEFACEDA7A78"]
@@ -164,7 +164,7 @@
 			id: "29CD4FA2786E9CCF"
 			title: "A Forja das Almas"
 			x: 2.0d
-			y: 3.0d
+			y: 5.0d
 			subtitle: "Primeira frente"
 			icon: "minecraft:soul_lantern"
 			description: ["&6Mestre Vellan&r: \"Existe uma forja antiga, movida a almas, onde um colosso de netherita dorme dentro da lava. O fragmento caiu na fornalha dele.\"", "", "&7Pegue a recompensa &festando no Nether&7: as coordenadas aparecem no chat. Aperte &eF3&7 para ver onde você está.&r", "", "&eBússola:&r a recompensa traz uma &fbússola que aponta direto para o lugar&r. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar."]
@@ -196,6 +196,7 @@
 			icon: "minecraft:soul_campfire"
 			description: ["Vá até as coordenadas e encontre a &fForja das Almas&r."]
 			dependencies: ["29CD4FA2786E9CCF"]
+			optional: true
 			tasks: [
 				{
 					id: "18208CFDDD1C12EB"
@@ -227,13 +228,13 @@
 		{
 			id: "00C38D9253CE0A46"
 			title: "Chefe: Monstruosidade de Netherita"
-			x: 6.0d
-			y: 3.0d
+			x: 4.0d
+			y: 4.5d
 			icon: "minecraft:netherite_block"
 			shape: "octagon"
 			size: 1.5d
 			description: ["A &cMonstruosidade de Netherita&r acorda quando você chega perto.", "", "&7Dica: ela é lenta, mas cada golpe é devastador. Fique fora do alcance dos socos e cuidado com as bombas de lava. Leve blocos para fazer plataformas e saiba por onde fugir antes de acordá-la.&r"]
-			dependencies: ["7A39B292E1727F65"]
+			dependencies: ["29CD4FA2786E9CCF"]
 			tasks: [
 				{
 					id: "684F009FA9A616DF"
@@ -302,7 +303,7 @@
 			id: "7FC4C9FEAE9A0441"
 			title: "A Arena Ardente"
 			x: 2.0d
-			y: 4.5d
+			y: 6.5d
 			subtitle: "Segunda frente"
 			icon: "minecraft:magma_block"
 			description: ["&6Mestre Vellan&r: \"Um campeão de fogo chamado &6Ignis&r guarda uma arena nos desertos do Nether. Ele só aparece quando alguém coloca &fCinzas Flamejantes&r no &fAltar de Fogo&r, no centro da arena.\"", "", "&7Pegue a recompensa &festando no Nether&7: as coordenadas aparecem no chat. Aperte &eF3&7 para ver onde você está.&r", "", "&eBússola:&r a recompensa traz uma &fbússola que aponta direto para o lugar&r. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar."]
@@ -330,10 +331,11 @@
 			id: "4268B1AC7DD2DA4F"
 			title: "Chegando na Arena"
 			x: 4.0d
-			y: 4.5d
+			y: 6.0d
 			icon: "minecraft:blackstone"
 			description: ["Vá até as coordenadas e encontre a &fArena Ardente&r."]
 			dependencies: ["7FC4C9FEAE9A0441"]
+			optional: true
 			tasks: [
 				{
 					id: "3865A5BE89B3D80D"
@@ -353,11 +355,11 @@
 		{
 			id: "5E124444FE2C7082"
 			title: "Cinzas Flamejantes"
-			x: 6.0d
-			y: 4.5d
+			x: 4.0d
+			y: 7.5d
 			icon: "cataclysm:burning_ashes"
 			description: ["&6Mestre Vellan&r &7(por carta)&r: \"Mandei as &fCinzas Flamejantes&r. Use-as no &fAltar de Fogo&r, no centro da arena, para chamar Ignis.\"", "", "&7Equipamento recomendado: diamante encantado ou netherita. Leve muitas poções de resistência ao fogo.&r"]
-			dependencies: ["4268B1AC7DD2DA4F"]
+			dependencies: ["7FC4C9FEAE9A0441"]
 			tasks: [
 				{
 					id: "739BAA4CD0D8AA35"
@@ -400,8 +402,8 @@
 		{
 			id: "49A04A987520E157"
 			title: "Chefe: Ignis"
-			x: 8.0d
-			y: 4.0d
+			x: 6.0d
+			y: 7.0d
 			icon: "cataclysm:burning_ashes"
 			shape: "octagon"
 			size: 1.5d
@@ -474,8 +476,8 @@
 		{
 			id: "242B7527F524B800"
 			title: "Mais Cinzas"
-			x: 8.0d
-			y: 5.0d
+			x: 6.0d
+			y: 8.0d
 			icon: "cataclysm:burning_ashes"
 			shape: "circle"
 			size: 0.75d
@@ -505,7 +507,7 @@
 			id: "172CA18925732A8F"
 			title: "A Mão de Ferro"
 			x: 2.0d
-			y: 6.0d
+			y: 8.0d
 			subtitle: "Terceira frente"
 			icon: "minecraft:iron_bars"
 			description: ["&6Mestre Vellan&r: \"Os piglins falam de uma &fmão gigante de metal&r que flutua numa arena e esmaga quem entra. Ela agarrou um fragmento quando ele caiu.\"", "", "&7Pegue a recompensa &festando no Nether&7: as coordenadas aparecem no chat. Aperte &eF3&7 para ver onde você está.&r", "", "&eBússola:&r a recompensa traz uma &fbússola que aponta direto para o lugar&r. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar."]
@@ -533,10 +535,11 @@
 			id: "3E990353495E559E"
 			title: "A Arena da Manopla"
 			x: 4.0d
-			y: 6.0d
+			y: 9.0d
 			icon: "minecraft:chiseled_polished_blackstone"
 			description: ["Vá até as coordenadas e encontre a &fArena da Manopla&r."]
 			dependencies: ["172CA18925732A8F"]
+			optional: true
 			tasks: [
 				{
 					id: "5CEE900A8ACEFB89"
@@ -556,13 +559,13 @@
 		{
 			id: "2B2B4D1C77CAD04F"
 			title: "Chefe: Manopla do Nether"
-			x: 6.0d
-			y: 6.0d
+			x: 4.0d
+			y: 10.5d
 			icon: "minecraft:iron_block"
 			shape: "octagon"
 			size: 1.5d
 			description: ["Derrote a &cManopla do Nether&r.", "", "&7Dica: quando o olho vermelho dela brilhar, ela vai disparar um laser. Saia da linha de visão: atrás de um pilar ou de blocos que você colocar.&r"]
-			dependencies: ["3E990353495E559E"]
+			dependencies: ["172CA18925732A8F"]
 			tasks: [
 				{
 					id: "3857CDD86DC5D26E"
@@ -630,8 +633,8 @@
 		{
 			id: "36D98A85083C3342"
 			title: "O Que Despertou"
-			x: 10.0d
-			y: 3.0d
+			x: 8.0d
+			y: 6.0d
 			subtitle: "O último fragmento do Nether"
 			icon: "minecraft:wither_skeleton_skull"
 			description: ["&6Mestre Vellan&r: \"O fragmento mais forte do Nether não corrompeu uma criatura comum. Ele se misturou à energia sombria dos &8esqueletos wither&r, e só aparece quando o &8Wither&r desperta.\"", "", "&o\"É perigoso, mas é a única forma de arrancar o último pedaço do Selo do Nether.\"", "", "&o\"Mais uma coisa. Os batedores acharam um nome gravado com fogo de alma nas paredes de uma fortaleza: &3Helvar&o. Não sei quem é. Mas não esqueça esse nome.\"", "", "Junte &f3 crânios de esqueleto wither&r (das fortalezas) e &f4 areias das almas&r."]
@@ -688,8 +691,8 @@
 		{
 			id: "493B1BC37A2277E5"
 			title: "Chefe: O Wither"
-			x: 12.0d
-			y: 3.0d
+			x: 10.0d
+			y: 6.0d
 			icon: "minecraft:nether_star"
 			shape: "octagon"
 			size: 2.0d
@@ -762,8 +765,8 @@
 		{
 			id: "6191703B0919D2E4"
 			title: "Relatório: Abismo e Fogo"
-			x: 14.0d
-			y: 3.0d
+			x: 12.0d
+			y: 6.0d
 			subtitle: "Fim do Ato 3"
 			icon: "minecraft:amethyst_shard"
 			shape: "gear"

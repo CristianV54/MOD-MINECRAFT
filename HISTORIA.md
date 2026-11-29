@@ -319,7 +319,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 **Tarefa:** Obter o mapa
 **Recompensas:** Mapa: Câmara Forjada e bússola; Poção de Visão Noturna x2
 
-### 22. A Câmara Forjada
+### 22. A Câmara Forjada  (opcional)
 **Depois de:** Rumores na Vila
 
 > Siga o mapa até o X vermelho. A Câmara fica no subsolo, quase sempre entre as alturas Y=20 e Y=50: cave para baixo quando chegar no ponto.
@@ -330,7 +330,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 **Recompensas:** 3 níveis de XP; Poção de Força x2
 
 ### 23. Chefe: Cavaleiro Forjado  (chefe)
-**Depois de:** A Câmara Forjada
+**Depois de:** Rumores na Vila
 
 > Derrote o Cavaleiro de Ferro Forjado (Ferrous Wroughtnaut).
 >
@@ -421,7 +421,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 **Tarefa:** Obter o mapa do gelo
 **Recompensas:** Mapa: Covil do Frostmaw e bússola; Salmão Assado x12
 
-### 6. O Covil Congelado
+### 6. O Covil Congelado  (opcional)
 **Depois de:** O Gelo Eterno
 
 > Siga o mapa até o X vermelho, em um bioma de neve.
@@ -430,7 +430,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 **Recompensas:** 3 níveis de XP
 
 ### 7. Chefe: Frostmaw  (chefe)
-**Depois de:** O Covil Congelado
+**Depois de:** O Gelo Eterno
 
 > O Frostmaw está dormindo. Acorde-o com um golpe e prepare-se.
 >
@@ -454,7 +454,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 **Tarefa:** Obter o mapa da savana
 **Recompensas:** Mapa: Bosque dos Umvuthana e bússola; Poção de Resistência ao Fogo x2
 
-### 9. O Bosque dos Umvuthana
+### 9. O Bosque dos Umvuthana  (opcional)
 **Depois de:** As Savanas Queimadas
 
 > Siga o mapa até o bosque, em uma savana.
@@ -463,7 +463,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 **Recompensas:** 3 níveis de XP; Poção de Cura x2
 
 ### 10. Chefe: Umvuthi  (chefe)
-**Depois de:** O Bosque dos Umvuthana
+**Depois de:** As Savanas Queimadas
 
 > Atravesse os guerreiros mascarados e suba até o trono no centro do bosque. Umvuthi vai aparecer.
 >
@@ -488,7 +488,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 **Tarefa:** Obter o mapa do mar
 **Recompensas:** Mapa: Labirinto de Gelo e bússola; Bote de Carvalho; Poção de Respiração Aquática x2
 
-### 12. O Labirinto de Gelo
+### 12. O Labirinto de Gelo  (opcional)
 **Depois de:** O Mar Congelado
 
 > Siga o mapa e entre no Labirinto de Gelo: o oceano congelado profundo, cheio de icebergs e navios presos no gelo.
@@ -497,7 +497,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 **Recompensas:** 3 níveis de XP
 
 ### 13. O Chifre de Concha
-**Depois de:** O Labirinto de Gelo
+**Depois de:** O Mar Congelado
 
 > Mestre Vellan (por carta): "Encontrei nos arquivos da Ordem: a capitã atende ao som de um Chifre de Concha. Mandei um para você."
 >
@@ -529,7 +529,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 **Recompensas:** Chifre de Concha
 
 ### 16. A Mãe do Labirinto  (opcional)
-**Depois de:** O Labirinto de Gelo
+**Depois de:** O Mar Congelado
 
 > Missão extra. Dizem que uma criatura chamada Mãe do Labirinto caça nos corredores de gelo.
 > Derrote-a se tiver coragem.
@@ -777,7 +777,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 **Tarefa:** Pedir a localização da Forja
 **Recompensas:** Bússola e coordenadas: Forja das Almas
 
-### 6. Chegando na Forja
+### 6. Chegando na Forja  (opcional)
 **Depois de:** A Forja das Almas
 
 > Vá até as coordenadas e encontre a Forja das Almas.
@@ -786,7 +786,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 **Recompensas:** 4 níveis de XP; Poção de Força x2
 
 ### 7. Chefe: Monstruosidade de Netherita  (chefe)
-**Depois de:** Chegando na Forja
+**Depois de:** A Forja das Almas
 
 > A Monstruosidade de Netherita acorda quando você chega perto.
 >
@@ -809,7 +809,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 **Tarefa:** Pedir a localização da Arena
 **Recompensas:** Bússola e coordenadas: Arena Ardente
 
-### 9. Chegando na Arena
+### 9. Chegando na Arena  (opcional)
 **Depois de:** A Arena Ardente
 
 > Vá até as coordenadas e encontre a Arena Ardente.
@@ -818,7 +818,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 **Recompensas:** 4 níveis de XP
 
 ### 10. Cinzas Flamejantes
-**Depois de:** Chegando na Arena
+**Depois de:** A Arena Ardente
 
 > Mestre Vellan (por carta): "Mandei as Cinzas Flamejantes. Use-as no Altar de Fogo, no centro da arena, para chamar Ignis."
 >
@@ -859,7 +859,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 **Tarefa:** Pedir a localização da Arena da Manopla
 **Recompensas:** Bússola e coordenadas: Arena da Manopla
 
-### 14. A Arena da Manopla
+### 14. A Arena da Manopla  (opcional)
 **Depois de:** A Mão de Ferro
 
 > Vá até as coordenadas e encontre a Arena da Manopla.
@@ -868,7 +868,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 **Recompensas:** 4 níveis de XP
 
 ### 15. Chefe: Manopla do Nether  (chefe)
-**Depois de:** A Arena da Manopla
+**Depois de:** A Mão de Ferro
 
 > Derrote a Manopla do Nether.
 >
@@ -989,7 +989,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 **Tarefa:** Pedir a localização da masmorra
 **Recompensas:** Bússola e coordenadas: Masmorra do Invocador; Poção de Cura x3
 
-### 6. Entrar na masmorra
+### 6. Entrar na masmorra  (opcional)
 **Depois de:** Masmorra do Invocador
 
 > Vá até as coordenadas e entre na masmorra.
@@ -998,8 +998,8 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 **Tarefa:** Entrar na masmorra
 **Recompensas:** 5 níveis de XP
 
-### 7. Chave da Masmorra do Invocador
-**Depois de:** Entrar na masmorra
+### 7. Chave da Masmorra do Invocador  (opcional)
+**Depois de:** Masmorra do Invocador
 
 > A sala do chefe fica trancada. Explore a masmorra e encontre a chave em um dos baús.
 > Depois, use a chave correspondente na pedra-chave da porta do chefe.
@@ -1010,7 +1010,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 **Recompensas:** 5 níveis de XP
 
 ### 8. Chefe: Summoner  (chefe)
-**Depois de:** Chave da Masmorra do Invocador
+**Depois de:** Masmorra do Invocador
 
 > Derrote Summoner, um dos guardiões do Selo, corrompido pelo fragmento.
 >
@@ -1031,7 +1031,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 **Tarefa:** Pedir a localização da masmorra
 **Recompensas:** Bússola e coordenadas: Masmorra da Natureza; Poção de Cura x3
 
-### 10. Entrar na masmorra
+### 10. Entrar na masmorra  (opcional)
 **Depois de:** Masmorra da Natureza
 
 > Vá até as coordenadas e entre na masmorra.
@@ -1040,8 +1040,8 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 **Tarefa:** Entrar na masmorra
 **Recompensas:** 5 níveis de XP
 
-### 11. Chave da Masmorra da Natureza
-**Depois de:** Entrar na masmorra
+### 11. Chave da Masmorra da Natureza  (opcional)
+**Depois de:** Masmorra da Natureza
 
 > A sala do chefe fica trancada. Explore a masmorra e encontre a chave em um dos baús.
 > Depois, use a chave correspondente na pedra-chave da porta do chefe.
@@ -1050,7 +1050,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 **Recompensas:** 5 níveis de XP
 
 ### 12. Chefe: Starlit Crusher  (chefe)
-**Depois de:** Chave da Masmorra da Natureza
+**Depois de:** Masmorra da Natureza
 
 > Derrote Starlit Crusher, um dos guardiões do Selo, corrompido pelo fragmento.
 >
@@ -1071,7 +1071,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 **Tarefa:** Pedir a localização da masmorra
 **Recompensas:** Bússola e coordenadas: Masmorra do Alquimista; Poção de Cura x3
 
-### 14. Entrar na masmorra
+### 14. Entrar na masmorra  (opcional)
 **Depois de:** Masmorra do Alquimista
 
 > Vá até as coordenadas e entre na masmorra.
@@ -1080,8 +1080,8 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 **Tarefa:** Entrar na masmorra
 **Recompensas:** 5 níveis de XP
 
-### 15. Chave da Masmorra do Alquimista
-**Depois de:** Entrar na masmorra
+### 15. Chave da Masmorra do Alquimista  (opcional)
+**Depois de:** Masmorra do Alquimista
 
 > A sala do chefe fica trancada. Explore a masmorra e encontre a chave em um dos baús.
 > Depois, use a chave correspondente na pedra-chave da porta do chefe.
@@ -1092,7 +1092,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 **Recompensas:** 5 níveis de XP
 
 ### 16. Chefe: Alchemist  (chefe)
-**Depois de:** Chave da Masmorra do Alquimista
+**Depois de:** Masmorra do Alquimista
 
 > Derrote Alchemist, um dos guardiões do Selo, corrompido pelo fragmento.
 >
@@ -1113,7 +1113,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 **Tarefa:** Pedir a localização da masmorra
 **Recompensas:** Bússola e coordenadas: Masmorra do Veneno; Poção de Cura x3
 
-### 18. Entrar na masmorra
+### 18. Entrar na masmorra  (opcional)
 **Depois de:** Masmorra do Veneno
 
 > Vá até as coordenadas e entre na masmorra.
@@ -1122,8 +1122,8 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 **Tarefa:** Entrar na masmorra
 **Recompensas:** 5 níveis de XP
 
-### 19. Chave da Masmorra do Veneno
-**Depois de:** Entrar na masmorra
+### 19. Chave da Masmorra do Veneno  (opcional)
+**Depois de:** Masmorra do Veneno
 
 > A sala do chefe fica trancada. Explore a masmorra e encontre a chave em um dos baús.
 > Depois, use a chave correspondente na pedra-chave da porta do chefe.
@@ -1132,7 +1132,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 **Recompensas:** 5 níveis de XP
 
 ### 20. Chefe: Arachnarch  (chefe)
-**Depois de:** Chave da Masmorra do Veneno
+**Depois de:** Masmorra do Veneno
 
 > Derrote Arachnarch, um dos guardiões do Selo, corrompido pelo fragmento.
 >
@@ -1234,7 +1234,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 **Tarefa:** Pedir a localização da Cidadela
 **Recompensas:** Bússola e coordenadas: Cidadela Arruinada; Pérola de Ender x8
 
-### 7. Dentro da Cidadela
+### 7. Dentro da Cidadela  (opcional)
 **Depois de:** A Cidadela Arruinada
 
 > Vá até as coordenadas e entre na Cidadela Arruinada.
@@ -1244,7 +1244,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 **Recompensas:** 5 níveis de XP; Poção de Cura (forte) x3
 
 ### 8. Chefe: Guardião Ender  (chefe)
-**Depois de:** Dentro da Cidadela
+**Depois de:** A Cidadela Arruinada
 
 > Chegue perto do Altar do Vazio no centro da cidadela. O Guardião Ender vai aparecer.
 >
@@ -1269,7 +1269,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 **Tarefa:** Pedir a localização da Arena de Obsidiana
 **Recompensas:** Bússola e coordenadas: Arena de Obsidiana; Olho de Ender x4
 
-### 10. A Arena de Obsidiana
+### 10. A Arena de Obsidiana  (opcional)
 **Depois de:** O Monolito Negro
 
 > Vá até as coordenadas e encontre a Arena de Obsidiana.
@@ -1278,7 +1278,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 **Recompensas:** 5 níveis de XP
 
 ### 11. Chefe: Obsidilith  (chefe)
-**Depois de:** A Arena de Obsidiana
+**Depois de:** O Monolito Negro
 
 > Coloque um Olho do Ender no altar de obsidiana e derrote o Obsidilith.
 >
@@ -1308,7 +1308,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 **Tarefa:** Obter uma Estrela do Nether
 **Recompensas:** Bússola e coordenadas: Fábrica Antiga; Poção de Cura (forte) x4; Poção de Força (forte) x2; Maçã Dourada Encantada x2
 
-### 13. A Fábrica Antiga
+### 13. A Fábrica Antiga  (opcional)
 **Depois de:** A Verdade sobre o Selo
 
 > Vá até as coordenadas. A Fábrica Antiga fica no subsolo, em cavernas profundas.
@@ -1318,7 +1318,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 **Recompensas:** 5 níveis de XP
 
 ### 14. Chefe Final: O Arauto  (chefe)
-**Depois de:** A Fábrica Antiga
+**Depois de:** A Verdade sobre o Selo
 
 > No centro da fábrica está o Arauto, desligado.
 > Clique nele com a Estrela do Nether na mão para despertá-lo e derrote-o.

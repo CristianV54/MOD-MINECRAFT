@@ -30,23 +30,23 @@ hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ato_1_o_chamado.snbt"
-hash = "9755928a0a5c3ab5f9c8c89ac2667b3ae4141db47fe2c393d034bc6209f5942f"
+hash = "1836bcf170a83cad0659de020b435c0904a0a82c2cccd7cf080aa0d572f4ea9b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ato_2_terras_selvagens.snbt"
-hash = "576197b8e4335147c90bf52afd3700784b0d1427fc6ba857aa933ee575c2fdce"
+hash = "62a91a0c565caf0ebacbf9867aa0555d53f7a30aa655b4c41d7ad6574b2deeef"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ato_3_abismo_e_fogo.snbt"
-hash = "48c52b7c39464058f24ffeb495cea5d64f7ae63c129301a8b323dc819796724e"
+hash = "7252f24187acbea5f1b4a270a2b7f966e9797fdb2fbd2604acccf6151ee3975d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ato_4_alem_do_ceu.snbt"
-hash = "ec363e7804da1de0ab9b994d24530bde8e82a3f3f79667447cad2ff8bd04bdfe"
+hash = "949b87d952ecc54a65315261873501ef3cf3a0efddb9bdb5f1d6b2939e61bfa4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ato_5_o_fim_do_selo.snbt"
-hash = "33e7d5f5fcb111fd86ce663399742a0fe9e37ef41fd5af3e893f00a1a2d81df2"
+hash = "86ce63e9109f100372a2e4fe6dd42d01bcfcb1fb5402c68403ac8b1417d686e3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/cacadas.snbt"
@@ -1466,7 +1466,7 @@ hash = "94388c7c3f7c889d939ec40296466d29c1faab9ce249302d980e0d403d4b08f8"
 
 [[files]]
 file = "config/openloader/resources/terras_partidas_ptbr/pack.mcmeta"
-hash = "4251e18a47957aec0a7f12b2cc192ca11a09ff522484732bd282f0ecff9a84b3"
+hash = "35ce58457fe07f44b5bb14439b010f4b9ba9faa9487429e308857111d903b5ee"
 
 [[files]]
 file = "defaultconfigs/block_factorys_bosses-server.toml"

@@ -609,7 +609,7 @@
 			id: "687FD9580D24CDE1"
 			title: "Chefe: Bellringer"
 			x: 14.0d
-			y: 3.0d
+			y: 3.5d
 			icon: "meetyourfight:haunted_bell"
 			shape: "octagon"
 			size: 1.5d
@@ -683,7 +683,7 @@
 			id: "208DE0E0CA9FC9FD"
 			title: "Outro Sino"
 			x: 14.0d
-			y: 4.5d
+			y: 5.0d
 			icon: "meetyourfight:haunted_bell"
 			shape: "circle"
 			size: 0.75d
@@ -753,10 +753,11 @@
 			id: "11F210357E4C4450"
 			title: "A Câmara Forjada"
 			x: 14.0d
-			y: 1.5d
+			y: 0.5d
 			icon: "mowziesmobs:wrought_helmet"
 			description: ["Siga o mapa até o &fX vermelho&r. A Câmara fica &fno subsolo&r, quase sempre entre as alturas Y=20 e Y=50: cave para baixo quando chegar no ponto.", "", "&7Dica: os mapas do Xaero ajudam a marcar o caminho (tecla &eB&7 para criar um ponto de referência).&r"]
 			dependencies: ["25F06794A8E1D9BF"]
+			optional: true
 			tasks: [
 				{
 					id: "7FCFEEE480AD6DE0"
@@ -788,13 +789,13 @@
 		{
 			id: "31549F6EF053CF36"
 			title: "Chefe: Cavaleiro Forjado"
-			x: 16.0d
-			y: 1.5d
+			x: 14.0d
+			y: 2.0d
 			icon: "mowziesmobs:wrought_axe"
 			shape: "octagon"
 			size: 1.5d
 			description: ["Derrote o &cCavaleiro de Ferro Forjado&r (Ferrous Wroughtnaut).", "", "&eA fraqueza dele:&r quase sempre ele é &cinvencível&r, até por trás. Quando o golpe não entra, você ouve um \"tim\" metálico.", "• Ele só toma dano logo depois do &fgolpe de cima para baixo&r: o machado fica preso no chão por alguns segundos.", "• Nesse momento, corra para as &fcostas&r dele e bata com tudo. Pela frente não entra nem nessa hora.", "• Fique a uma distância média, esquive o golpe para o lado (&eAlt&r) e vá para as costas.", "• Quando ele &fgirar&r com o machado, saia de perto.", "&7Mago: guarde a mana para a hora em que o machado está preso.&r"]
-			dependencies: ["11F210357E4C4450"]
+			dependencies: ["25F06794A8E1D9BF"]
 			tasks: [
 				{
 					id: "706694CA15CD3ADE"
@@ -862,7 +863,7 @@
 		{
 			id: "5733992D42C9FA1E"
 			title: "Relatório ao Mestre"
-			x: 18.0d
+			x: 16.0d
 			y: 3.0d
 			subtitle: "Fim do Ato 1"
 			icon: "minecraft:amethyst_shard"

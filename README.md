@@ -203,6 +203,8 @@ O pacote de recursos `pack/config/openloader/resources/terras_partidas_ptbr/` tr
 
 ## Bússolas para os destinos
 
+- **Chefe não depende de "chegar no lugar":** a missão de cada chefe depende da missão que dá a direção (mapa, bússola ou coordenadas), não da missão de entrar na estrutura. Antes, quem matava o chefe sem a missão de chegada ter contado perdia o abate (a missão do chefe ainda estava trancada). As missões de chegada e as de achar a chave das masmorras viraram opcionais.
+
 Toda missão que manda o jogador para um lugar dá uma **bússola magnetizada** que aponta direto para ele, além das coordenadas no chat. Quem não sabe ler mapa só precisa seguir a agulha.
 - **Como funciona:** a função `terras_partidas:bussola/<destino>` gera um mapa de exploração (o mesmo cálculo do `/locate`), lê as coordenadas do X dentro dele e cria uma bússola de magnetita apontando para lá. É a mesma bússola que aponta para um bloco de magnetita, só que sem o bloco.
 - **Missões de mapa** (Câmara Forjada, Covil do Frostmaw, Bosque dos Umvuthana, Labirinto de Gelo e Casa do Guardião): o jogador fica com o mapa e ganha a bússola.

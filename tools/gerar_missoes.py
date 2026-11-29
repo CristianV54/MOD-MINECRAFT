@@ -706,14 +706,14 @@ def ato1():
                          c.r_item(pocao("minecraft:night_vision"), 2)])
 
     c.quest("camara", "A Câmara Forjada", 17.5, -4.5, icone="mowziesmobs:wrought_helmet",
-            deps=["rumores"],
+            deps=["rumores"], optional=True,
             descricao=["Siga o mapa até o &fX vermelho&r. A Câmara fica &fno subsolo&r, quase sempre entre as alturas Y=20 e Y=50: cave para baixo quando chegar no ponto.",
                        "", "&7Dica: os mapas do Xaero ajudam a marcar o caminho (tecla &eB&7 para criar um ponto de referência).&r"],
             tarefas=[c.t_estrutura("mowziesmobs:wrought_chamber", "Encontrar a Câmara Forjada")],
             recompensas=[c.r_xp(3), c.r_item(pocao("minecraft:strength"), 2)])
 
     c.quest("wroughtnaut", "Chefe: Cavaleiro Forjado", 20, -4.5, icone="mowziesmobs:wrought_axe",
-            deps=["camara"], forma="octagon", tamanho=1.5,
+            deps=["rumores"], forma="octagon", tamanho=1.5,
             descricao=["Derrote o &cCavaleiro de Ferro Forjado&r (Ferrous Wroughtnaut).",
                        "", "&eA fraqueza dele:&r quase sempre ele é &cinvencível&r, até por trás. Quando o golpe não entra, você ouve um \"tim\" metálico.",
                        "• Ele só toma dano logo depois do &fgolpe de cima para baixo&r: o machado fica preso no chão por alguns segundos.",
@@ -806,13 +806,13 @@ def ato2():
             tarefas=[c.t_check("Obter o mapa do gelo")],
             recompensas=[c.r_mapa("covil_frostmaw", "Mapa: Covil do Frostmaw"), c.r_item("minecraft:cooked_salmon", 12)])
 
-    c.quest("covil", "O Covil Congelado", 7, 2.5, icone="minecraft:packed_ice", deps=["gelo"],
+    c.quest("covil", "O Covil Congelado", 7, 2.5, icone="minecraft:packed_ice", deps=["gelo"], optional=True,
             descricao=["Siga o mapa até o &fX vermelho&r, em um bioma de neve."],
             tarefas=[c.t_estrutura("mowziesmobs:frostmaw_spawn", "Encontrar o covil do Frostmaw")],
             recompensas=[c.r_xp(3)])
 
     c.quest("frostmaw", "Chefe: Frostmaw", 10, 2.5, icone="mowziesmobs:ice_crystal",
-            deps=["covil"], forma="octagon", tamanho=1.5,
+            deps=["gelo"], forma="octagon", tamanho=1.5,
             descricao=["O &cFrostmaw&r está dormindo. Acorde-o com um golpe e prepare-se.",
                        "", "&7Dica: ele sopra gelo em linha reta e dá saltos que esmagam. Corra para os lados e ataque depois do salto.",
                        "&7Depois da luta, procure o &fCristal de Gelo&7 perto dele: é uma arma muito poderosa.&r"],
@@ -828,13 +828,13 @@ def ato2():
             tarefas=[c.t_check("Obter o mapa da savana")],
             recompensas=[c.r_mapa("bosque_umvuthana", "Mapa: Bosque dos Umvuthana"), c.r_item(pocao("minecraft:fire_resistance"), 2)])
 
-    c.quest("bosque", "O Bosque dos Umvuthana", 7, 5.5, icone="minecraft:acacia_log", deps=["savana"],
+    c.quest("bosque", "O Bosque dos Umvuthana", 7, 5.5, icone="minecraft:acacia_log", deps=["savana"], optional=True,
             descricao=["Siga o mapa até o bosque, em uma savana."],
             tarefas=[c.t_estrutura("mowziesmobs:umvuthana_grove", "Encontrar o bosque")],
             recompensas=[c.r_xp(3), c.r_item(pocao("minecraft:healing"), 2)])
 
     c.quest("umvuthi", "Chefe: Umvuthi", 10, 5.5, icone="minecraft:blaze_powder",
-            deps=["bosque"], forma="octagon", tamanho=1.5,
+            deps=["savana"], forma="octagon", tamanho=1.5,
             descricao=["Atravesse os guerreiros mascarados e suba até o &ftrono&r no centro do bosque. &cUmvuthi&r vai aparecer.",
                        "", "&7Dica: ele invoca raios de sol e guerreiros que o curam. Derrube os curandeiros primeiro.&r"],
             tarefas=[c.t_matar("mowziesmobs:umvuthi", 1, "Derrotar Umvuthi")],
@@ -851,12 +851,12 @@ def ato2():
             recompensas=[c.r_mapa("labirinto_de_gelo", "Mapa: Labirinto de Gelo"), c.r_item("minecraft:oak_boat"),
                          c.r_item(pocao("minecraft:water_breathing"), 2)])
 
-    c.quest("labirinto", "O Labirinto de Gelo", -7, 2.5, icone="minecraft:packed_ice", deps=["mar"],
+    c.quest("labirinto", "O Labirinto de Gelo", -7, 2.5, icone="minecraft:packed_ice", deps=["mar"], optional=True,
             descricao=["Siga o mapa e entre no &3Labirinto de Gelo&r: o oceano congelado profundo, cheio de icebergs e navios presos no gelo."],
             tarefas=[{"id": "", "type": "biome", "biome": "#aquamirae:ice_maze", "title": "Entrar no Labirinto de Gelo"}],
             recompensas=[c.r_xp(3)])
 
-    c.quest("corneta", "O Chifre de Concha", -10, 2.5, icone="aquamirae:shell_horn", deps=["labirinto"],
+    c.quest("corneta", "O Chifre de Concha", -10, 2.5, icone="aquamirae:shell_horn", deps=["mar"],
             descricao=[f"{M} &7(por carta)&r: \"Encontrei nos arquivos da Ordem: a capitã atende ao som de um &fChifre de Concha&r. Mandei um para você.\"",
                        "", "Use o Chifre de Concha &fperto da água, dentro do Labirinto de Gelo&r, para invocar a capitã.",
                        "", "&7Ela também aparece às vezes em baús dos navios congelados.&r"],
@@ -878,7 +878,7 @@ def ato2():
             recompensas=[c.r_item("aquamirae:shell_horn")])
 
     c.quest("mae_labirinto", "A Mãe do Labirinto", -10, 0.5, icone="minecraft:spider_eye",
-            deps=["labirinto"], forma="circle", optional=True,
+            deps=["mar"], forma="circle", optional=True,
             descricao=["&7Missão extra.&r Dizem que uma criatura chamada &cMãe do Labirinto&r caça nos corredores de gelo.",
                        "Derrote-a se tiver coragem."],
             tarefas=[c.t_matar("aquamirae:maze_mother", 1, "Derrotar a Mãe do Labirinto")],
@@ -1078,13 +1078,13 @@ def ato3():
             tarefas=[c.t_check("Pedir a localização da Forja")],
             recompensas=[c.r_localizar("cataclysm:soul_black_smith", "Coordenadas da Forja das Almas")])
 
-    c.quest("forja_achar", "Chegando na Forja", -7, 3, icone="minecraft:soul_campfire", deps=["forja"],
+    c.quest("forja_achar", "Chegando na Forja", -7, 3, icone="minecraft:soul_campfire", deps=["forja"], optional=True,
             descricao=["Vá até as coordenadas e encontre a &fForja das Almas&r."],
             tarefas=[c.t_estrutura("cataclysm:soul_black_smith", "Encontrar a Forja das Almas")],
             recompensas=[c.r_xp(4), c.r_item(pocao("minecraft:strength"), 2)])
 
     c.quest("monstruosidade", "Chefe: Monstruosidade de Netherita", -10, 3, icone="minecraft:netherite_block",
-            deps=["forja_achar"], forma="octagon", tamanho=1.5,
+            deps=["forja"], forma="octagon", tamanho=1.5,
             descricao=["A &cMonstruosidade de Netherita&r acorda quando você chega perto.",
                        "", "&7Dica: ela é lenta, mas cada golpe é devastador. Fique fora do alcance dos socos e cuidado com as bombas de lava. Leve blocos para fazer plataformas e saiba por onde fugir antes de acordá-la.&r"],
             tarefas=[c.t_matar("cataclysm:netherite_monstrosity", 1, "Derrotar a Monstruosidade de Netherita")],
@@ -1099,12 +1099,12 @@ def ato3():
             tarefas=[c.t_check("Pedir a localização da Arena")],
             recompensas=[c.r_localizar("cataclysm:burning_arena", "Coordenadas da Arena Ardente")])
 
-    c.quest("arena_achar", "Chegando na Arena", 7, 3, icone="minecraft:blackstone", deps=["arena"],
+    c.quest("arena_achar", "Chegando na Arena", 7, 3, icone="minecraft:blackstone", deps=["arena"], optional=True,
             descricao=["Vá até as coordenadas e encontre a &fArena Ardente&r."],
             tarefas=[c.t_estrutura("cataclysm:burning_arena", "Encontrar a Arena Ardente")],
             recompensas=[c.r_xp(4)])
 
-    c.quest("cinzas", "Cinzas Flamejantes", 10, 3, icone="cataclysm:burning_ashes", deps=["arena_achar"],
+    c.quest("cinzas", "Cinzas Flamejantes", 10, 3, icone="cataclysm:burning_ashes", deps=["arena"],
             descricao=[f"{M} &7(por carta)&r: \"Mandei as &fCinzas Flamejantes&r. Use-as no &fAltar de Fogo&r, no centro da arena, para chamar Ignis.\"",
                        "", "&7Equipamento recomendado: diamante encantado ou netherita. Leve muitas poções de resistência ao fogo.&r"],
             tarefas=[c.t_check("Obter as Cinzas Flamejantes")],
@@ -1133,13 +1133,13 @@ def ato3():
             tarefas=[c.t_check("Pedir a localização da Arena da Manopla")],
             recompensas=[c.r_localizar("bosses_of_mass_destruction:gauntlet_arena", "Coordenadas da Arena da Manopla")])
 
-    c.quest("manopla_achar", "A Arena da Manopla", 0, 7.5, icone="minecraft:chiseled_polished_blackstone", deps=["manopla"],
+    c.quest("manopla_achar", "A Arena da Manopla", 0, 7.5, icone="minecraft:chiseled_polished_blackstone", deps=["manopla"], optional=True,
             descricao=["Vá até as coordenadas e encontre a &fArena da Manopla&r."],
             tarefas=[c.t_estrutura("bosses_of_mass_destruction:gauntlet_arena", "Encontrar a Arena da Manopla")],
             recompensas=[c.r_xp(4)])
 
     c.quest("gauntlet", "Chefe: Manopla do Nether", 0, 10, icone="minecraft:iron_block",
-            deps=["manopla_achar"], forma="octagon", tamanho=1.5,
+            deps=["manopla"], forma="octagon", tamanho=1.5,
             descricao=["Derrote a &cManopla do Nether&r.",
                        "", "&7Dica: quando o olho vermelho dela brilhar, ela vai disparar um laser. Saia da linha de visão: atrás de um pilar ou de blocos que você colocar.&r"],
             tarefas=[c.t_matar("bosses_of_mass_destruction:gauntlet", 1, "Derrotar a Manopla do Nether")],
@@ -1220,17 +1220,17 @@ def ato4():
                 recompensas=[c.r_localizar(estrutura, f"Coordenadas: {titulo}", dimensao=dim),
                              c.r_item(pocao("minecraft:healing"), 3)])
         c.quest(chave + "_achar", "Entrar na masmorra", x + 3, y, icone="minecraft:mossy_stone_bricks",
-                deps=[chave],
+                deps=[chave], optional=True,
                 descricao=["Vá até as coordenadas e entre na masmorra.",
                            "&7Masmorras têm armadilhas e monstros. Leve tochas e comida.&r"],
                 tarefas=[c.t_estrutura(estrutura, "Entrar na masmorra")],
                 recompensas=[c.r_xp(5)])
-        c.quest(chave + "_chave", nome_chave, x + 6, y, icone=chave_item, deps=[chave + "_achar"],
+        c.quest(chave + "_chave", nome_chave, x + 6, y, icone=chave_item, deps=[chave], optional=True,
                 descricao=["A sala do chefe fica trancada. Explore a masmorra e encontre a &fchave&r em um dos baús.",
                            "Depois, use a chave correspondente na &fpedra-chave&r da porta do chefe."] + aviso_chave,
                 tarefas=[c.t_item(chave_item, titulo=f"Encontrar a {nome_chave}")],
                 recompensas=[c.r_xp(5)])
-        c.quest(boss_chave, f"Chefe: {boss_nome}", x + 9, y, icone=icone_boss, deps=[chave + "_chave"],
+        c.quest(boss_chave, f"Chefe: {boss_nome}", x + 9, y, icone=icone_boss, deps=[chave],
                 forma="octagon", tamanho=1.5,
                 descricao=[f"Derrote &c{boss_nome}&r, um dos guardiões do Selo, corrompido pelo fragmento.", "", dica],
                 tarefas=[c.t_matar(boss_id, 1, f"Derrotar {boss_nome}")],
@@ -1395,14 +1395,14 @@ def ato5():
             recompensas=[c.r_localizar("cataclysm:ruined_citadel", "Coordenadas da Cidadela Arruinada", dimensao=END),
                          c.r_item("minecraft:ender_pearl", 8)])
 
-    c.quest("cidadela_achar", "Dentro da Cidadela", 15, 0, icone="minecraft:end_stone_bricks", deps=["cidadela"],
+    c.quest("cidadela_achar", "Dentro da Cidadela", 15, 0, icone="minecraft:end_stone_bricks", deps=["cidadela"], optional=True,
             descricao=["Vá até as coordenadas e entre na &fCidadela Arruinada&r.",
                        "&7Cuidado com os Golens do Ender pelo caminho.&r"],
             tarefas=[c.t_estrutura("cataclysm:ruined_citadel", "Encontrar a Cidadela Arruinada")],
             recompensas=[c.r_xp(5), c.r_item(pocao("minecraft:strong_healing"), 3)])
 
     c.quest("ender_guardian", "Chefe: Guardião Ender", 18, 0, icone="minecraft:end_crystal",
-            deps=["cidadela_achar"], forma="octagon", tamanho=1.5,
+            deps=["cidadela"], forma="octagon", tamanho=1.5,
             descricao=["Chegue perto do &fAltar do Vazio&r no centro da cidadela. O &cGuardião Ender&r vai aparecer.",
                        "", "&7Dica: ele invoca runas do vazio no chão. Não fique parado em cima delas.&r"],
             tarefas=[c.t_matar("cataclysm:ender_guardian", 1, "Derrotar o Guardião Ender")],
@@ -1419,13 +1419,13 @@ def ato5():
             recompensas=[c.r_localizar("bosses_of_mass_destruction:obsidilith_arena", "Coordenadas da Arena de Obsidiana", dimensao=END),
                          c.r_item("minecraft:ender_eye", 4)])
 
-    c.quest("arena_achar", "A Arena de Obsidiana", 15, 3, icone="minecraft:crying_obsidian", deps=["arena"],
+    c.quest("arena_achar", "A Arena de Obsidiana", 15, 3, icone="minecraft:crying_obsidian", deps=["arena"], optional=True,
             descricao=["Vá até as coordenadas e encontre a &fArena de Obsidiana&r."],
             tarefas=[c.t_estrutura("bosses_of_mass_destruction:obsidilith_arena", "Encontrar a Arena de Obsidiana")],
             recompensas=[c.r_xp(5)])
 
     c.quest("obsidilith", "Chefe: Obsidilith", 18, 3, icone="minecraft:obsidian",
-            deps=["arena_achar"], forma="octagon", tamanho=1.5,
+            deps=["arena"], forma="octagon", tamanho=1.5,
             descricao=["Coloque um Olho do Ender no &faltar de obsidiana&r e derrote o &cObsidilith&r.",
                        "", "&7Dica: ele não se mexe, mas atira pilares e ondas de choque. Quando ele brilhar, se afaste.&r"],
             tarefas=[c.t_matar("bosses_of_mass_destruction:obsidilith", 1, "Derrotar o Obsidilith")],
@@ -1450,14 +1450,14 @@ def ato5():
                          c.r_item(pocao("minecraft:strong_healing"), 4), c.r_item(pocao("minecraft:strong_strength"), 2),
                          c.r_item("minecraft:enchanted_golden_apple", 2)])
 
-    c.quest("fabrica", "A Fábrica Antiga", 24, 1.5, icone="minecraft:redstone_block", deps=["revelacao"],
+    c.quest("fabrica", "A Fábrica Antiga", 24, 1.5, icone="minecraft:redstone_block", deps=["revelacao"], optional=True,
             descricao=["Vá até as coordenadas. A &fFábrica Antiga&r fica no subsolo, em cavernas profundas.",
                        "&7Leve tochas e uma picareta boa.&r"],
             tarefas=[c.t_estrutura("cataclysm:ancient_factory", "Encontrar a Fábrica Antiga")],
             recompensas=[c.r_xp(5)])
 
     c.quest("harbinger", "Chefe Final: O Arauto", 27, 1.5, icone="minecraft:wither_skeleton_skull",
-            deps=["fabrica"], forma="octagon", tamanho=2.25,
+            deps=["revelacao"], forma="octagon", tamanho=2.25,
             descricao=["No centro da fábrica está o &cArauto&r, desligado.",
                        "Clique nele com a &fEstrela do Nether&r na mão para despertá-lo e derrote-o.",
                        "&cA estrela é gasta ao despertá-lo.&r Só desperte o Arauto quando estiver preparado. Se perder a luta, vai precisar de outra estrela (de outro Wither).",
