@@ -16,7 +16,7 @@ Não dá pra abrir o Minecraft com tela neste ambiente, então ninguém "jogou" 
 
 | Verificação | Resultado |
 |---|---|
-| Missões carregam no servidor | 109 de 109 |
+| Missões carregam no servidor | 144 de 144 (versão 0.24.3) |
 | IDs se mantêm depois de o servidor salvar | 0 trocados |
 | Missões alcançáveis numa jogada | 102. As 7 restantes são as alternativas de escolha única: 4 classes e 3 ovos de dragão. |
 | Dependências quebradas | 0 |

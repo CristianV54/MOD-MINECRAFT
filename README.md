@@ -6,14 +6,14 @@
 - **Mods:** 119 no total (98 rodam no servidor e 21 só no jogador), mais 1 pacote de animações
 - **Objetivo:** ser mais leve que o DawnCraft (305 mods) e rodar bem com 6 GB de RAM
 - **Publicação:** textos da página do CurseForge e do Modrinth em `PUBLICACAO.md`
-- **Estado:** **história completa**, com 5 atos, 108 missões em português, 19 chefes de história, 2 desafios lendários e dragões. Ainda não foi jogada de ponta a ponta.
+- **Estado:** **história completa**, com 5 atos, 144 missões em português (contando as Caçadas), 19 chefes de história, 2 desafios lendários e dragões. Ainda não foi jogada de ponta a ponta.
 
 **Sobre o nome:** o nome do pacote é SealCraft. O identificador interno continua `terras_partidas` (datapack, funções, tags, árvores de habilidades) para não quebrar mundos e o progresso de quem já está jogando. O jogador não vê esse identificador.
 
 ## O que já foi testado
 
 - Um servidor dedicado ligou com todos os mods de servidor em cerca de 35 segundos, gerou o mundo e desligou sem travar.
-- As 108 missões carregam sem erro, e o servidor mantém os IDs delas (o progresso dos jogadores não se perde entre atualizações).
+- As 144 missões carregam sem erro, e o servidor mantém os IDs delas (o progresso dos jogadores não se perde entre atualizações).
 - Todos os itens, chefes e estruturas citados nas missões existem nos mods.
 - Os 4 mapas do tesouro saem preenchidos, com o X no local certo. Na semente de teste: Câmara Forjada a 450 blocos, Frostmaw a 1.950, navio do Labirinto de Gelo a 1.910 e bosque do Umvuthi a 3.200.
 - **Ainda não foi testado:** abrir o jogo no PC (lado do jogador) e jogar as missões de verdade.
@@ -43,7 +43,7 @@ Embeddium, FerriteCore, ModernFix, ImmediatelyFast, Entity Culling, Canary, Satu
 
 ## Ato 1: O Chamado (pronto)
 
-O livro de missões abre pelo botão do FTB Quests no inventário. O Ato 1 tem 23 missões:
+O livro de missões abre pelo botão do FTB Quests no inventário. O Ato 1 tem 25 missões:
 
 1. **O Chamado**: carta do Mestre Vellan explicando a história e o combate do Epic Fight. Dá o livro da esquiva "Rolar".
 2. **Escolha seu Caminho**: o jogador escolhe **uma** classe entre 5, e as outras ficam bloqueadas. O kit vai **direto para o inventário**, pela função `terras_partidas:kit/<classe>`. A função roda tanto pelo botão do Mestre Vellan quanto pela recompensa automática da missão, e tem uma trava (`tp_kit_recebido`) contra kit duplicado. Os kits:
@@ -66,7 +66,7 @@ Se o jogador perder a luta, as missões opcionais "Mais uma Isca" e "Outro Sino"
 
 ## Ato 2: Terras Selvagens (pronto)
 
-Começa depois do relatório do Ato 1. São 26 missões (contando a linha do dragão) divididas em quatro frentes, que podem ser feitas em qualquer ordem. Em três delas o Mestre entrega um **mapa do tesouro** com o X no local do chefe, como no DawnCraft.
+Começa depois do relatório do Ato 1. São 30 missões (contando a linha do dragão e do Gabriel) divididas em quatro frentes, que podem ser feitas em qualquer ordem. Em três delas o Mestre entrega um **mapa do tesouro** com o X no local do chefe, como no DawnCraft.
 
 | Frente | Como chegar | Chefe | Habilidade ganha |
 |---|---|---|---|
@@ -81,7 +81,7 @@ Também tem missões de apoio (mochila de ferro, mesa de encantamento, Waystone 
 
 ## Ato 3: Abismo e Fogo (pronto)
 
-Começa depois do relatório do Ato 2, no Nether. São 18 missões. No Nether os mapas ficam ilegíveis por causa do teto, então as missões rodam um `/locate` e **mandam as coordenadas no chat** do jogador.
+Começa depois do relatório do Ato 2, no Nether. São 19 missões. No Nether os mapas ficam ilegíveis por causa do teto, então as missões rodam um `/locate` e **mandam as coordenadas no chat** do jogador.
 
 | Frente | Local | Chefe | Habilidade ganha |
 |---|---|---|---|
@@ -102,7 +102,7 @@ Também tem a fortaleza (com coordenadas), varas de blaze e uma missão extra de
 
 ## Ato 4: Além do Céu (pronto)
 
-Começa depois do relatório do Ato 3. São 21 missões nas duas dimensões do Blue Skies. Os quatro chefes são os guardiões originais do Selo, enlouquecidos pelos fragmentos.
+Começa depois do relatório do Ato 3. São 22 missões nas duas dimensões do Blue Skies. Os quatro chefes são os guardiões originais do Selo, enlouquecidos pelos fragmentos.
 
 **Como entrar:**
 - O Mestre entrega um **mapa até a Casa do Guardião do Portal**, o **Isqueiro Zeal** e 16 tijolos de cada tipo.
@@ -127,7 +127,7 @@ Com o dragão do Ato 2 essas viagens ficam bem mais rápidas.
 
 ## Ato 5: O Fim do Selo (pronto)
 
-Começa depois do relatório do Ato 4. São 20 missões: a jornada até o End, dois guardiões do vazio e o chefe final. Depois do final ficam dois desafios lendários opcionais.
+Começa depois do relatório do Ato 4. São 26 missões: a jornada até o End, dois guardiões do vazio e o chefe final. Depois do final ficam dois desafios lendários opcionais.
 
 | Etapa | Local | Chefe | Habilidade ganha |
 |---|---|---|---|
