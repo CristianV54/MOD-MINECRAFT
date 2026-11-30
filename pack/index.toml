@@ -34,7 +34,7 @@ hash = "250b1860b3d7f0f8978f71fecce65871e584f2d3dfd8e7ffe2db5efd32bfa861"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ato_2_terras_selvagens.snbt"
-hash = "acb4ad05b176bb0dbf10a59806a95e597bf94f88ce21635f582ce2f030ade9b6"
+hash = "85b71b9919b982b0fc6768b10b31d3b0f2aa88c29ff2db2f31c8354f6ae5053d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ato_3_abismo_e_fogo.snbt"
@@ -293,6 +293,38 @@ file = "config/openloader/data/terras_partidas/data/cataclysm/worldgen/structure
 hash = "9283002f8d856f18f484bf9ac47c29094fd0dc953b6f7f53c13c3fa24fb7cd7c"
 
 [[files]]
+file = "config/openloader/data/terras_partidas/data/dragonmounts/dragonmounts/dragon_breeds/aether.json"
+hash = "2c09ea5d3b02e04bb735f2e66e0a72b27194829fe9f8679f924e46ae6eca4582"
+
+[[files]]
+file = "config/openloader/data/terras_partidas/data/dragonmounts/dragonmounts/dragon_breeds/end.json"
+hash = "2384e07d03e61745bddecf852161c2d06d8eeaa9c06e7af6ce8c23eaf8c9dd15"
+
+[[files]]
+file = "config/openloader/data/terras_partidas/data/dragonmounts/dragonmounts/dragon_breeds/fire.json"
+hash = "fe0f13723b5cb3e1a173ca05310478b77e7b98aa13b53e4e8065fca6f9d9621b"
+
+[[files]]
+file = "config/openloader/data/terras_partidas/data/dragonmounts/dragonmounts/dragon_breeds/forest.json"
+hash = "9ef33950032587edf1cf44cf32f954c7b0a2ef0f681ccbd48a5ab320f12f4bfe"
+
+[[files]]
+file = "config/openloader/data/terras_partidas/data/dragonmounts/dragonmounts/dragon_breeds/ghost.json"
+hash = "ba219a5697587ee096271dc299fb9ebdcc6fbfdd6967723453260cb41b447077"
+
+[[files]]
+file = "config/openloader/data/terras_partidas/data/dragonmounts/dragonmounts/dragon_breeds/ice.json"
+hash = "6639b1f38eb122d7841ac453186ceee36d55d37c71715b7e7711d93158b75010"
+
+[[files]]
+file = "config/openloader/data/terras_partidas/data/dragonmounts/dragonmounts/dragon_breeds/nether.json"
+hash = "e44851bad1c94907eff3a6c3df94146d1f245fb0a86654fe188af3eae462831d"
+
+[[files]]
+file = "config/openloader/data/terras_partidas/data/dragonmounts/dragonmounts/dragon_breeds/water.json"
+hash = "08a79c8dd7eb81035f3e8212a1664b7e68a95d9f15e59f1d2dcf95cb40509d7b"
+
+[[files]]
 file = "config/openloader/data/terras_partidas/data/dungeons_arise/structures/aviary/aviary_part_5.nbt"
 hash = "3a92a60ef1722edcd20c608d222c4796b530d3a17c67fb41e686e71b7130ffec"
 
@@ -390,7 +422,7 @@ hash = "970037dd3f9ed29bd908dd1551324c9a9fb7ae55dfa9a025c9b107c72ca78bb4"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/easy_npc/preset/humanoid/gabriel.npc.snbt"
-hash = "9ea24bc611bfe95b7ad5e63a70273b3b670ff5a8799aeb086314ff88f20fbe3c"
+hash = "f245046d875adc9425d6a3bf11cf786edf6191f3821e062a24c3698978c0b16f"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/easy_npc/preset/humanoid/mestre_vellan.npc.snbt"
@@ -601,6 +633,14 @@ file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/cl
 hash = "2b6618dedec8f6fe79c041d97d76a42539c2d77c542adb7f8f52a4a5e92872c0"
 
 [[files]]
+file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/dragao/domar.mcfunction"
+hash = "3857acd6e8852b9d2fde163325904d00d9baebf32c28c86a90d49298fcf8df3c"
+
+[[files]]
+file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/dragao/segundo.mcfunction"
+hash = "e233fcf34f5631800a9da020544de1c3d76e85013ad8c68f5d15612c933cc587"
+
+[[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/gabriel/aparecer.mcfunction"
 hash = "bff41b0abfeb4b01229512a179b6728504f0767fe8b420b6b358e11f5f24480f"
 
@@ -646,7 +686,7 @@ hash = "ea51aaf2f70b9969fb3a04e2de9baa3fd02b6e41e4bef4fb44066753840afad9"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/lento/segundo.mcfunction"
-hash = "ee1e652e79c39c0c2a70e4853a3f2624e0857f1927ea378368271b5a4d4a260b"
+hash = "3dd86b29c8c9ae6da59d83a57cbe2cf14c7e4c5897b3671287c88e1cfce3e05a"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/lento/tick.mcfunction"
@@ -658,19 +698,19 @@ hash = "a95b81a58d5c5a297e52dd286f2342475e40230cc00d4f7b93003b97d7c5ac22"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/ovo/ovo_agua.mcfunction"
-hash = "cb0ec7d8a66c13ce361ad59c7880294f50dea1faf80a983eff80459965ba3b36"
+hash = "6cd44fb21d3d897904d4108da1d43c77d53fdb18093d049cc091dedeeaf234d3"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/ovo/ovo_floresta.mcfunction"
-hash = "fa84e078693f4699c5b68a6de713f18c2f90bd749e41b8de8ee378d420a1d004"
+hash = "f58e5d0c5e866f9125f2b09cee03617df6264759cfbdcbea019b473ecc03040f"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/ovo/ovo_fogo.mcfunction"
-hash = "3c894d30b8698b84c60355c669046404d810003899f1598de30b3e6ecf11a9dc"
+hash = "fc775904783c2402d22363014617c2a7789e02a690ed7e977ff7c27a36d21dac"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/ovo/ovo_gelo.mcfunction"
-hash = "d440a63dc78ee38113b16a371f0776d06fcda9aa74eac17680f75b8ca36215ff"
+hash = "5b532bfaeb7e9a261564bdfc6e0739beeed01c7f96896903bdcf57c98b7203b4"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/ponto_de_habilidade.mcfunction"
