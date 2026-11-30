@@ -207,9 +207,9 @@ O chifre só chama a capitã dentro do "Labirinto de Gelo" e com água aberta pe
 
 **Capitã Cornelia sem cura:** pelo código do Aquamirae, quando a vida dela chega em 20 ou menos ela se cura sozinha (0,1 por tick), a não ser que esteja com Fraqueza, e na fúria ela flutua e se cura a cada golpe. A função `terras_partidas:chefes/tick` (na tag `minecraft:tick`) dá Fraqueza o tempo todo a ela e tira a levitação, então a vida só desce. Testado: com 15 de vida, ela ganha só 2 pontos uma vez (no instante em que entra na fúria) e para aí. O pacote também baixa a vida dela de 300 para **200** e a armadura de 16 para **10** (`captain_cornelia_attributes` em `pack/config/obscuria/aquamirae-common.toml`), porque ela chega no Ato 2. A missão do Chifre de Concha ainda dá 3 Poções de Fraqueza arremessáveis, que servem para outros monstros.
 
-## Regeneração fora de combate
+## Regeneração natural mais forte
 
-A vida do Minecraft normal só volta com a fome quase cheia e gasta comida. Para não depender só disso, a função `terras_partidas:vida/tick` (tag `minecraft:tick`) conta quanto tempo o jogador está sem levar dano (estatística `damage_taken`). Depois de **6 segundos** sem dano, ela dá **Regeneração II**, que cura cerca de 0,8 de vida por segundo sem gastar comida. Levar dano zera o contador (a Regeneração que já estava ativa ainda pode curar 1 ou 2 vezes antes de acabar). O efeito é reaplicado só a cada 25 ticks, porque reaplicar a cada tick reinicia o relógio da Regeneração e ela nunca cura. No criativo e no espectador não roda.
+A vida do Minecraft normal volta devagar e custa caro: cada coração regenerado gasta umas 2 barras de comida. A função `terras_partidas:lento/segundo` (chamada uma vez por segundo pelo relógio `lento/tick`) dá a todo jogador um modificador de **cura recebida +100%** (`attributeslib:healing_received`, UUID fixo). Assim, cada cura da fome vale o dobro: dois corações pelas mesmas 2 barras, e a vida sobe duas vezes mais rápido. Não é efeito, não aparece ícone. O modificador volta sozinho depois da morte. Ele também dobra a cura de poções e feitiços de cura.
 
 ## Chefes do começo mais justos para quem luta de perto
 

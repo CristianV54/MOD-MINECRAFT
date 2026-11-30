@@ -470,6 +470,100 @@ def escrever_ovo(chave, raca, bloco):
                 "tag @s add tp_ovo_recebido\n")
 
 
+# ---------------------------------------------------------------- CONSELHOS DO MESTRE ANTES DOS CHEFES
+
+# Quando um chefe aparece a até 32 blocos do jogador pela primeira vez, o Mestre Vellan fala com ele:
+# título na tela + o conselho no chat. Uma vez por chefe e por jogador (tag tp_dica_<chave>).
+DICAS = {
+    "meetyourfight:swampjaw": ("swampjaw", "Swampjaw",
+        "Ele roda no alto e desce num rasante para morder. No rasante, esquive para o lado (Alt) e bata enquanto ele passa baixo. Quando ele ficar tonto, ataque com tudo."),
+    "meetyourfight:bellringer": ("bellringer", "Bellringer",
+        "Ele dá investidas em linha reta. Espere, esquive para o lado no último segundo e bata enquanto ele ainda está perto. Na fúria, recue e beba uma poção."),
+    "mowziesmobs:ferrous_wroughtnaut": ("wroughtnaut", "Cavaleiro Forjado",
+        "Ele só toma dano logo depois do golpe de cima para baixo, quando o machado fica preso no chão, e só pelas COSTAS. Fora disso o golpe faz \"tim\". Esquive para o lado e corra para trás dele."),
+    "mowziesmobs:frostmaw": ("frostmaw", "Frostmaw",
+        "Ele está dormindo: prepare-se antes do primeiro golpe. Ele sopra gelo em linha reta e dá saltos que esmagam. Corra para os lados e ataque depois do salto."),
+    "mowziesmobs:umvuthi": ("umvuthi", "Umvuthi",
+        "Os guerreiros mascarados curam o Umvuthi: derrube os curandeiros primeiro. Ele chama raios de sol, então não fique parado."),
+    "aquamirae:captain_cornelia": ("cornelia", "Capitã Cornelia",
+        "Ela troca de arma e tem um puxão que te arrasta até ela. Não fique parado a meia distância. Depois da estocada, esquive para o lado e bata. Lute no gelo, nunca dentro da água."),
+    "meetyourfight:dame_fortuna": ("fortuna", "Dame Fortuna",
+        "Com 83%, 50% e 22% da vida ela vira cartas e fica invencível. Siga com os olhos a carta em que ela entrou; quando pararem, a certa dá uma mexidinha. Bata SÓ nela. Carta errada faz ela voltar com a vida daquela marca. Fuja quando ela girar."),
+    "cataclysm:netherite_monstrosity": ("monstruosidade", "Monstruosidade de Netherita",
+        "Ela é lenta, mas cada golpe é devastador. Fique fora do alcance dos socos, cuidado com as bombas de lava e tenha uma rota de fuga."),
+    "cataclysm:ignis": ("ignis", "Ignis",
+        "Ele tem três fases, cada uma mais rápida. Na última o escudo dele quebra: é a hora de atacar. Resistência ao fogo o tempo todo."),
+    "bosses_of_mass_destruction:gauntlet": ("manopla", "Manopla do Nether",
+        "Quando o olho vermelho brilhar, vem um laser: saia da linha de visão, atrás de um pilar ou de blocos que você colocar."),
+    "minecraft:wither": ("wither", "Wither",
+        "Lute num lugar fechado, para ele não fugir voando. Com metade da vida ele fica imune a flechas: vá de espada ou magia."),
+    "blue_skies:summoner": ("summoner", "Summoner",
+        "Ele chama ajudantes sem parar. Derrube os ajudantes rápido e ataque o Summoner entre uma invocação e outra."),
+    "blue_skies:starlit_crusher": ("starlit", "Starlit Crusher",
+        "Ele é lento, mas bate muito forte. Fique sempre se movendo e ataque pelas costas."),
+    "blue_skies:alchemist": ("alchemist", "Alchemist",
+        "Ele joga poções que mudam o chão da arena. Saia das poças e leve leite para tirar os efeitos ruins."),
+    "blue_skies:arachnarch": ("arachnarch", "Arachnarch",
+        "O veneno é o perigo maior, não as mordidas. Leve leite e poções de cura."),
+    "minecraft:ender_dragon": ("dragao_ender", "Dragão do Ender",
+        "Destrua primeiro os cristais no alto das torres. Quando ele pousar no centro, ataque de perto, e fuja do sopro roxo no chão."),
+    "cataclysm:ender_guardian": ("guardiao_ender", "Guardião Ender",
+        "Ele cria runas do vazio no chão. Não fique parado em cima delas."),
+    "bosses_of_mass_destruction:obsidilith": ("obsidilith", "Obsidilith",
+        "Ele não se mexe, mas atira pilares e ondas de choque. Quando ele brilhar, afaste-se."),
+    "cataclysm:the_harbinger": ("arauto", "Arauto",
+        "Mísseis teleguiados e lasers: use pilares como cobertura. Na segunda fase fique perto dele, porque os lasers são piores de longe."),
+    "block_factorys_bosses:underworld_knight": ("helvar", "Helvar",
+        "Nos saltos giratórios, esquive para o lado, não para trás. Fendas no ar disparam fogo: saia da frente delas. Quando ele cair, prepare-se: ele volta mais forte. Se cair de joelhos, ataque com tudo."),
+    "bosses_of_mass_destruction:void_blossom": ("flor_vazio", "Flor do Vazio",
+        "Espinhos saem do chão o tempo todo. Fique sempre se movendo."),
+    "cataclysm:the_leviathan": ("leviata", "Leviatã",
+        "Ele é invencível fora da água. Lute dentro d'água, com poções de respiração aquática."),
+    "block_factorys_bosses:sandworm": ("sirok", "Sirok",
+        "Quando a areia tremer, saia de perto: colunas de areia sobem do chão. Ele cospe veneno, então leve leite."),
+    "mowziesmobs:sculptor": ("tongbi", "Tongbi",
+        "Suba a coluna de pedra até ele desviando das rochas. Se cair, a subida recomeça."),
+    "bosses_of_mass_destruction:lich": ("lich", "Lich da Noite",
+        "Bolas de fogo azuis, cometas e teletransporte. Não o perca de vista e não fique parado."),
+    "block_factorys_bosses:yeti": ("skor", "Skor",
+        "Nevascas e cubos de gelo que te prendem. Fique sempre se movendo e leve poções de cura."),
+    "meetyourfight:rosalyne": ("rosalyne", "Rosalyne",
+        "Ela é rápida e elegante. Não troque golpes com ela: esquive e contra-ataque."),
+    "block_factorys_bosses:infernal_dragon": ("ashlord", "Ashlord",
+        "Quando a vida dele baixa, ele muda para uma forma maior. Afaste-se, beba uma poção e volte. Resistência ao fogo o tempo todo."),
+    "cataclysm:ancient_remnant": ("remanescente", "Remanescente Antigo",
+        "Uma fera gigante e muito forte. Fique sempre se movendo e leve muitas poções de cura."),
+    "cataclysm:maledictus": ("maledictus", "Maledictus",
+        "Um cavaleiro amaldiçoado e rápido. Esquive os golpes e ataque logo depois de cada um."),
+    "block_factorys_bosses:kraken": ("nerakyss", "Nerakyss",
+        "Tentáculos saem do chão e há piratas e canhões. Não fique parado, leve blocos e saiba por onde fugir."),
+}
+
+
+def escrever_dicas():
+    """Gera functions/dicas/<chefe>.mcfunction e dicas/verificar.mcfunction (rodada a cada segundo)."""
+    os.makedirs(os.path.join(PASTA_FUNCOES, "dicas"), exist_ok=True)
+    verificar = ["# Gerado por tools/gerar_missoes.py. Roda a cada segundo (ver lento.mcfunction)."]
+    for entidade, (chave, nome, texto) in DICAS.items():
+        titulo = json.dumps({"text": "Conselho do Mestre Vellan", "color": "gold"}, ensure_ascii=False)
+        sub = json.dumps({"text": nome, "color": "red"}, ensure_ascii=False)
+        chat = json.dumps(["", {"text": "[Mestre Vellan] ", "color": "gold"},
+                           {"text": f"{nome}: ", "color": "red", "bold": True},
+                           {"text": texto, "color": "white"}], ensure_ascii=False)
+        with open(os.path.join(PASTA_FUNCOES, "dicas", f"{chave}.mcfunction"), "w", encoding="utf-8") as f:
+            f.write(f"# Conselho do Mestre Vellan sobre {nome}. Gerado por tools/gerar_missoes.py.\n"
+                    f"tag @s add tp_dica_{chave}\n"
+                    "title @s times 10 60 20\n"
+                    f"title @s subtitle {sub}\n"
+                    f"title @s title {titulo}\n"
+                    "playsound minecraft:block.bell.use master @s ~ ~ ~ 0.8 1.2\n"
+                    f"tellraw @s {chat}\n")
+        verificar.append(f"execute as @a[tag=!tp_dica_{chave}] at @s if entity @e[type={entidade},distance=..32] "
+                         f"run function terras_partidas:dicas/{chave}")
+    with open(os.path.join(PASTA_FUNCOES, "dicas", "verificar.mcfunction"), "w", encoding="utf-8") as f:
+        f.write("\n".join(verificar) + "\n")
+
+
 # ---------------------------------------------------------------- ATO 1
 
 def ato1():
@@ -2187,6 +2281,9 @@ def main():
     for cap, capitulo in capitulos.items():
         for q in capitulo["quests"]:
             if q.get("shape") == "octagon" and any(t["type"] == "kill" for t in q["tasks"]):
+                for t in q["tasks"]:
+                    if t["type"] == "kill":
+                        assert t["entity"] in DICAS, f"chefe sem conselho do Mestre: {t['entity']}"
                 # Conta o abate mesmo antes das missões anteriores (chefe morto cedo, sem a missão ativa).
                 q["progression_mode"] = "flexible"
                 q["rewards"].append({"id": qid(f"{q['id']}/recompensa/ponto_habilidade"), "type": "command",
