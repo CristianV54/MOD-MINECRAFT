@@ -346,7 +346,7 @@ hash = "efb6811306ee5b5517dc5dbbfa8dda119e845ab40c3d20fcec7620d4d338676e"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/minecraft/tags/functions/tick.json"
-hash = "7b8fd5cfa6837f8fd334bbaf5cd1c89f3d84738f4c507fc77ab3a61413749a51"
+hash = "441eb7cbbbb3e1e9fe1433280f9c42cd2836242c2dbcd79b85a0d9f7bbf3fe45"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/mowziesmobs/tags/worldgen/biome/has_structure/has_mowzie_structure.json"
@@ -386,7 +386,7 @@ hash = "970037dd3f9ed29bd908dd1551324c9a9fb7ae55dfa9a025c9b107c72ca78bb4"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/easy_npc/preset/humanoid/gabriel.npc.snbt"
-hash = "2efea37ce8c8e639beff9a126d42175e357eff412ae1ffd1e274b9faad48c34c"
+hash = "4984d219959998dff352f48dea38ff00772cd84de42ee82661968c93b78eba64"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/easy_npc/preset/humanoid/mestre_vellan.npc.snbt"
@@ -394,7 +394,7 @@ hash = "28a13f96f798194538dab1d6c6050852250ca07fec9484c856c9ea32902d03a5"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/boas_vindas/carregar.mcfunction"
-hash = "0085b7345c8b3846f35e648a6825cacf7d36e311632aaabbfa49ba98a2f7cdc6"
+hash = "dff66d3a4521326227ff8d4d015b65b36652a1d35042e588b84e23a5540da021"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/boas_vindas/esperar.mcfunction"
@@ -641,6 +641,14 @@ file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/ki
 hash = "ea51aaf2f70b9969fb3a04e2de9baa3fd02b6e41e4bef4fb44066753840afad9"
 
 [[files]]
+file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/lento/segundo.mcfunction"
+hash = "ee1e652e79c39c0c2a70e4853a3f2624e0857f1927ea378368271b5a4d4a260b"
+
+[[files]]
+file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/lento/tick.mcfunction"
+hash = "dfea738b35e696ea88e94d077f8157d92e3ce80545528fa5bfcdfba63185d08b"
+
+[[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/mestre_cacador.mcfunction"
 hash = "a95b81a58d5c5a297e52dd286f2342475e40230cc00d4f7b93003b97d7c5ac22"
 
@@ -675,10 +683,6 @@ hash = "7989979809f1eccdbee67a969d429afbb37e9cd40ca9be417dcc572086c1c94e"
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/vellan/aparecer.mcfunction"
 hash = "a83e8f9a36994acf81b0295e4a7cdbfd388877e05826a9e8a8de6cd8fb71c9c9"
-
-[[files]]
-file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/vida/tick.mcfunction"
-hash = "a88e74f083cb6dd15a6170c1ab026587207fcfbd4d4d68487b2e45752d798044"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/loot_tables/alvos/betterfortresses_fortress.json"

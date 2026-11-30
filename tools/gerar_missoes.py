@@ -2156,7 +2156,8 @@ def gabriel():
             "CustomName": json.dumps({"color": "aqua", "bold": True, "text": "Gabriel"}, ensure_ascii=False),
             "DialogData": {"DialogDataSet": falas, "Type": "STANDARD"},
             "EasyNPCVersion": 3,
-            "HandItems": [{"Count": B, "id": "minecraft:iron_sword"}, {"Count": B, "id": "minecraft:shield"}],
+            # Segura um ovo de dragão, e não espada e escudo: NPC armado pode ser tratado como lutador por mods de combate.
+            "HandItems": [{"Count": B, "id": "dragonmounts:dragon_egg"}, {}],
             "Invulnerable": B,
             "ObjectiveData": {"ObjectiveDataSet": [{"Type": "LOOK_AT_PLAYER"}, {"Type": "LOOK_AT_RESET"}]},
             "PersistenceRequired": B,

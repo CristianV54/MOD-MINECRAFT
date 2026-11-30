@@ -342,12 +342,9 @@
     HandItems:[
       {
         Count:1b,
-        id:"minecraft:iron_sword"
+        id:"dragonmounts:dragon_egg"
       },
-      {
-        Count:1b,
-        id:"minecraft:shield"
-      }
+      {}
     ],
     Invulnerable:1b,
     ObjectiveData:{
