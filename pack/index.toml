@@ -30,11 +30,11 @@ hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ato_1_o_chamado.snbt"
-hash = "605b80324ecfdc9fdb5901a6721904077d7e916a401e304d80b95d100220bcbe"
+hash = "250b1860b3d7f0f8978f71fecce65871e584f2d3dfd8e7ffe2db5efd32bfa861"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ato_2_terras_selvagens.snbt"
-hash = "0f55ffc8eb8e0345715482316e0c00af3503ab74a63e3e9205d546983093f2d8"
+hash = "acb4ad05b176bb0dbf10a59806a95e597bf94f88ce21635f582ce2f030ade9b6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ato_3_abismo_e_fogo.snbt"
@@ -381,16 +381,20 @@ file = "config/openloader/data/terras_partidas/data/terras_partidas/advancements
 hash = "81a35f560b06ac241124f5995e01a968e2a3c39d5ba5f36e83e83379ff28f16e"
 
 [[files]]
+file = "config/openloader/data/terras_partidas/data/terras_partidas/advancements/primeiro_voo.json"
+hash = "d8872df2286d3fbbb48feb60361666eab8ab57797153216eceed560081075112"
+
+[[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/advancements/selo_restaurado.json"
 hash = "970037dd3f9ed29bd908dd1551324c9a9fb7ae55dfa9a025c9b107c72ca78bb4"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/easy_npc/preset/humanoid/gabriel.npc.snbt"
-hash = "4984d219959998dff352f48dea38ff00772cd84de42ee82661968c93b78eba64"
+hash = "9ea24bc611bfe95b7ad5e63a70273b3b670ff5a8799aeb086314ff88f20fbe3c"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/easy_npc/preset/humanoid/mestre_vellan.npc.snbt"
-hash = "28a13f96f798194538dab1d6c6050852250ca07fec9484c856c9ea32902d03a5"
+hash = "cfe924895e94346d5ac40537df161e9bfd24cb24e030e830ec2b915fba10983c"
 
 [[files]]
 file = "config/openloader/data/terras_partidas/data/terras_partidas/functions/boas_vindas/carregar.mcfunction"

@@ -92,7 +92,7 @@
           Priority:1,
           Texts:[
             {
-              Text:"Então você é o caçador de quem o Mestre Vellan tanto fala.\\n\\nEu sou o Gabriel. Há anos guardo os últimos ovos de dragão da Ordem. Já vi caçadores fortes fugirem de um filhote chorando. Força não basta: um dragão precisa de alguém que fique quando o fogo chegar.\\n\\nVocê derrotou sete criaturas corrompidas pelos fragmentos e não recuou. Isso eu respeito. Está pronto para essa responsabilidade?"
+              Text:"Então você é o caçador de quem o Mestre Vellan tanto fala.\\n\\nEu sou o Gabriel. Há anos guardo os últimos ovos de dragão da Ordem. Já vi caçadores fortes fugirem de um filhote chorando. Força não basta: um dragão precisa de alguém que fique quando o fogo chegar.\\n\\nVocê derrotou três criaturas corrompidas pelos fragmentos e não recuou. Isso eu respeito. Está pronto para essa responsabilidade?"
             }
           ]
         },
@@ -228,7 +228,7 @@
           Priority:3,
           Texts:[
             {
-              Text:"Eu vi você no céu, @initiator.\\n\\nFaz muito tempo que um dragão da Ordem não voava. Os antigos guardiões ficariam orgulhosos, e eu também estou.\\n\\nAgora vá. O Nether espera, e você não está mais sozinho."
+              Text:"Eu vi você no céu, @initiator.\\n\\nFaz muito tempo que um dragão da Ordem não voava. Os antigos guardiões ficariam orgulhosos, e eu também estou.\\n\\nAgora vá. As Terras Selvagens esperam, e você não está mais sozinho."
             }
           ],
           Conditions:[

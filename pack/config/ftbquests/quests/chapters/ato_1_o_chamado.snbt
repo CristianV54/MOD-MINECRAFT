@@ -872,7 +872,7 @@
 			icon: "minecraft:amethyst_shard"
 			shape: "gear"
 			size: 2.0d
-			description: ["&6Mestre Vellan&r: \"Três fragmentos... Você fez o que nenhum caçador conseguiu em anos.\"", "", "&o\"Mas sinto o Selo pulsando mais forte. Os outros fragmentos foram para lugares piores: o gelo eterno, as savanas queimadas, o labirinto de gelo e a Mesa da Fortuna, onde um espírito aposta almas.", "&oVocê vai precisar ir longe. Leve isto: um planador, para atravessar o mundo pelos céus.\"", "", "&dFim do Ato 1. O Ato 2 &7(Terras Selvagens)&d já está liberado no livro.&r"]
+			description: ["&6Mestre Vellan&r: \"Três fragmentos... Você fez o que nenhum caçador conseguiu em anos.\"", "", "&o\"Mas sinto o Selo pulsando mais forte. Os outros fragmentos foram para lugares piores: o gelo eterno, as savanas queimadas, o labirinto de gelo e a Mesa da Fortuna, onde um espírito aposta almas.", "&oVocê vai precisar ir longe. Leve isto: um planador, para atravessar o mundo pelos céus.\"", "", "&dFim do Ato 1. O Ato 2 &7(Terras Selvagens)&d já está liberado no livro.&r", "", "&bNa aba do Ato 2, a missão \"O Guardião dos Dragões\" já está liberada: um ovo de dragão te espera. Com ele, a viagem pelas Terras Selvagens fica bem mais rápida.&r"]
 			dependencies: ["7FCBF496418E37A1", "687FD9580D24CDE1", "31549F6EF053CF36"]
 			tasks: [
 				{

@@ -858,7 +858,8 @@ def ato1():
                        "&o\"Mas sinto o Selo pulsando mais forte. Os outros fragmentos foram para lugares piores: o gelo eterno, as savanas queimadas, o labirinto de gelo e a Mesa da Fortuna, onde um espírito aposta almas.",
                        "&oVocê vai precisar ir longe. Leve isto: um planador, para atravessar o mundo pelos céus.\"",
                        "",
-                       "&dFim do Ato 1. O Ato 2 &7(Terras Selvagens)&d já está liberado no livro.&r"],
+                       "&dFim do Ato 1. O Ato 2 &7(Terras Selvagens)&d já está liberado no livro.&r",
+                       "", "&bNa aba do Ato 2, a missão \"O Guardião dos Dragões\" já está liberada: um ovo de dragão te espera. Com ele, a viagem pelas Terras Selvagens fica bem mais rápida.&r"],
             tarefas=[c.t_check("Entregar o relatório")],
             recompensas=[c.r_item("paraglider:paraglider"), c.r_item("minecraft:diamond", 3),
                          c.r_item("minecraft:golden_apple", 2), c.r_xp(10)])
@@ -1060,9 +1061,9 @@ def ato2():
     # ---- Gabriel, o Guardião dos Dragões (homenagem a um amigo do autor do pacote)
     G = "&bGabriel&r"
     c.quest("gabriel", "O Guardião dos Dragões", 0, 11, icone="minecraft:shield",
-            deps=["relatorio"], forma="hexagon", tamanho=1.25,
+            deps=["@ato1/relatorio"], forma="hexagon", tamanho=1.25,
             subtitulo="Um velho amigo da Ordem",
-            descricao=[f"{M}: \"Antes de você partir para o Nether, quero que conheça alguém.\"",
+            descricao=[f"{M}: \"Antes de você partir para as Terras Selvagens, quero que conheça alguém. A viagem é longa, e você vai precisar de asas.\"",
                        "",
                        "&o\"Os antigos guardiões do Selo voavam em dragões. Quando o Selo foi criado, eles esconderam os últimos ovos com a Ordem, e um só homem jurou protegê-los: o &bGabriel&o.\"",
                        "",
@@ -1139,8 +1140,8 @@ def ato2():
                        "",
                        "&eControles do dragão:&r use as teclas de pular e agachar para subir e descer. Os controles de voo ficam em &eOpções > Controles&r, na seção do Dragon Mounts.",
                        "",
-                       "Marque esta missão quando fizer o primeiro voo."],
-            tarefas=[c.t_check("Voei no meu dragão!")],
+                       "A missão completa sozinha quando você voar montado no seu dragão."],
+            tarefas=[c.t_conquista("terras_partidas:primeiro_voo", titulo="Voar montado no seu dragão")],
             recompensas=[c.r_item("minecraft:golden_apple", 3), c.r_item("minecraft:cooked_beef", 32), c.r_xp(10),
                          c.r_comando(f"/tag {{p}} add {TAG_VOOU}", titulo="O Gabriel fica sabendo do seu voo",
                                      icone="minecraft:feather")])
@@ -1973,7 +1974,7 @@ def mestre_vellan():
         fala("ato2", "Terras Selvagens", 3,
              "Três fragmentos, @initiator. Melhor do que qualquer caçador em anos.\\n\\n"
              "Os próximos estão longe: no gelo eterno, nas savanas queimadas, no mar congelado e com Dame Fortuna, o espírito que aposta almas. "
-             "Use os mapas que eu te der e o planador para atravessar o mundo.",
+             "Use os mapas, o planador e, logo, um dragão: antes de partir, conheça o Gabriel, o guardião dos últimos ovos da Ordem.",
              tag=tag_ato(1)),
         fala("ato3", "Abismo e Fogo", 4,
              "Sete fragmentos... e os que faltam caíram no Nether, @initiator.\\n\\n"
@@ -2112,7 +2113,7 @@ def gabriel():
              "Então você é o caçador de quem o Mestre Vellan tanto fala.\\n\\n"
              "Eu sou o Gabriel. Há anos guardo os últimos ovos de dragão da Ordem. Já vi caçadores fortes fugirem de um filhote chorando. "
              "Força não basta: um dragão precisa de alguém que fique quando o fogo chegar.\\n\\n"
-             "Você derrotou sete criaturas corrompidas pelos fragmentos e não recuou. Isso eu respeito. Está pronto para essa responsabilidade?",
+             "Você derrotou três criaturas corrompidas pelos fragmentos e não recuou. Isso eu respeito. Está pronto para essa responsabilidade?",
              [pronto, historia, dragoes, tchau]),
         fala("depois", "Gabriel", 2,
              "@initiator. Os ovos continuam seguros, e a sua escolha está no livro de missões.\\n\\n"
@@ -2121,7 +2122,7 @@ def gabriel():
         fala("voou", "Gabriel", 3,
              "Eu vi você no céu, @initiator.\\n\\n"
              "Faz muito tempo que um dragão da Ordem não voava. Os antigos guardiões ficariam orgulhosos, e eu também estou.\\n\\n"
-             "Agora vá. O Nether espera, e você não está mais sozinho.",
+             "Agora vá. As Terras Selvagens esperam, e você não está mais sozinho.",
              [livro, dragoes, historia, tchau], tag=TAG_VOOU),
         fala("pronto", "Estou pronto", -1,
              "Foi o que eu esperava ouvir.\\n\\n"

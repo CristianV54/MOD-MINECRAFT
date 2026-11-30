@@ -355,6 +355,8 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Você vai precisar ir longe. Leve isto: um planador, para atravessar o mundo pelos céus."
 >
 > Fim do Ato 1. O Ato 2 (Terras Selvagens) já está liberado no livro.
+>
+> Na aba do Ato 2, a missão "O Guardião dos Dragões" já está liberada: um ovo de dragão te espera. Com ele, a viagem pelas Terras Selvagens fica bem mais rápida.
 
 **Tarefa:** Entregar o relatório
 **Recompensas:** Planador; Diamante x3; Maçã Dourada x2; 10 níveis de XP
@@ -608,9 +610,9 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 ### 21. O Guardião dos Dragões
 *Um velho amigo da Ordem*
 
-**Depois de:** Relatório: Terras Selvagens
+**Depois de:** Relatório ao Mestre (Ato 1)
 
-> Mestre Vellan: "Antes de você partir para o Nether, quero que conheça alguém."
+> Mestre Vellan: "Antes de você partir para as Terras Selvagens, quero que conheça alguém. A viagem é longa, e você vai precisar de asas."
 >
 > "Os antigos guardiões do Selo voavam em dragões. Quando o Selo foi criado, eles esconderam os últimos ovos com a Ordem, e um só homem jurou protegê-los: o Gabriel."
 >
@@ -727,9 +729,9 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 >
 > Controles do dragão: use as teclas de pular e agachar para subir e descer. Os controles de voo ficam em Opções > Controles, na seção do Dragon Mounts.
 >
-> Marque esta missão quando fizer o primeiro voo.
+> A missão completa sozinha quando você voar montado no seu dragão.
 
-**Tarefa:** Voei no meu dragão!
+**Tarefa:** Voar montado no seu dragão
 **Recompensas:** Maçã Dourada x3; Bife x32; 10 níveis de XP; O Gabriel fica sabendo do seu voo
 
 ### 30. Bússolas de Novo  (opcional, repetível)
@@ -1852,7 +1854,7 @@ Clique nele com o botão direito. Ele mostra a fala do ato mais avançado que o 
 ### Terras Selvagens (quando o jogador tem a marca `terras_partidas_ato1`)
 > Três fragmentos, [seu nome]. Melhor do que qualquer caçador em anos.
 >
-> Os próximos estão longe: no gelo eterno, nas savanas queimadas, no mar congelado e com Dame Fortuna, o espírito que aposta almas. Use os mapas que eu te der e o planador para atravessar o mundo.
+> Os próximos estão longe: no gelo eterno, nas savanas queimadas, no mar congelado e com Dame Fortuna, o espírito que aposta almas. Use os mapas, o planador e, logo, um dragão: antes de partir, conheça o Gabriel, o guardião dos últimos ovos da Ordem.
 
 **Botões:** Abrir o livro de missões · Conte a história do Selo · Dicas de combate · Jogar com amigos · Até mais, Mestre
 
@@ -2018,7 +2020,7 @@ Aparece no fim do Ato 2. A fala muda depois de "Estou pronto" e depois do primei
 >
 > Eu sou o Gabriel. Há anos guardo os últimos ovos de dragão da Ordem. Já vi caçadores fortes fugirem de um filhote chorando. Força não basta: um dragão precisa de alguém que fique quando o fogo chegar.
 >
-> Você derrotou sete criaturas corrompidas pelos fragmentos e não recuou. Isso eu respeito. Está pronto para essa responsabilidade?
+> Você derrotou três criaturas corrompidas pelos fragmentos e não recuou. Isso eu respeito. Está pronto para essa responsabilidade?
 
 **Botões:** Estou pronto · Quem é você? · Como cuidar de um dragão · Até mais, Gabriel
 
@@ -2034,7 +2036,7 @@ Aparece no fim do Ato 2. A fala muda depois de "Estou pronto" e depois do primei
 >
 > Faz muito tempo que um dragão da Ordem não voava. Os antigos guardiões ficariam orgulhosos, e eu também estou.
 >
-> Agora vá. O Nether espera, e você não está mais sozinho.
+> Agora vá. As Terras Selvagens esperam, e você não está mais sozinho.
 
 **Botões:** Abrir o livro de missões · Como cuidar de um dragão · Quem é você? · Até mais, Gabriel
 
