@@ -1020,7 +1020,7 @@
 				}
 			}
 			shape: "diamond"
-			description: ["Você escolheu o &6Ovo de Dragão de Fogo&r.", "", "&eComo chocar:&r coloque o ovo no chão e &fclique nele com o botão direito&r para ele começar a chocar. Depois é só esperar.", "&7O ovo funciona como areia: coloque em cima de um bloco firme.&r", "", "&cImportante:&r o ambiente em volta decide se o ovo continua deste tipo. Até ele chocar, deixe-o perto de &flava, fogo, fogueira ou blocos de magma&r. Os blocos que vieram junto servem para isso.", "", "&eDepois de chocar:&r alimente o filhote com &fcarne&r. Quando ele crescer, coloque a &fsela&r e monte."]
+			description: ["Você escolheu o &6Ovo de Dragão de Fogo&r.", "", "&eComo chocar:&r coloque o ovo no chão e &fclique nele com o botão direito&r para ele começar a chocar. Depois é só esperar.", "&7O ovo funciona como areia: coloque em cima de um bloco firme.&r", "", "&cImportante:&r o ambiente em volta decide se o ovo continua deste tipo. Até ele chocar, deixe-o perto de &flava, fogo, fogueira ou blocos de magma&r. Os blocos que vieram junto servem para isso.", "", "&eDepois de chocar:&r o filhote &fjá nasce domado por você&r (fique perto do ovo quando ele chocar) e cresce sozinho em uns &f10 minutos&r. Quando crescer, coloque a &fsela&r e monte.", "&7Carne cura o dragão quando ele está machucado. Peixe serve para cruzar dois dragões adultos.&r"]
 			dependencies: ["37E5C75BE7F753FD"]
 			tasks: [
 				{
@@ -1036,7 +1036,7 @@
 					command: "/execute as {p} at @s run function terras_partidas:ovo/ovo_fogo"
 					elevate_perms: true
 					silent: true
-					title: "&6Ovo de Dragão de Fogo&r, 8 blocos do habitat, sela e 32 bifes"
+					title: "&6Ovo de Dragão de Fogo&r, 8 blocos do habitat, sela, 16 bifes e 16 peixes"
 					icon: {
 						id: "dragonmounts:dragon_egg"
 						Count: 1b
@@ -1064,7 +1064,7 @@
 				}
 			}
 			shape: "diamond"
-			description: ["Você escolheu o &bOvo de Dragão de Gelo&r.", "", "&eComo chocar:&r coloque o ovo no chão e &fclique nele com o botão direito&r para ele começar a chocar. Depois é só esperar.", "&7O ovo funciona como areia: coloque em cima de um bloco firme.&r", "", "&cImportante:&r o ambiente em volta decide se o ovo continua deste tipo. Até ele chocar, deixe-o perto de &fgelo ou neve&r. Os blocos que vieram junto servem para isso.", "", "&eDepois de chocar:&r alimente o filhote com &fcarne&r. Quando ele crescer, coloque a &fsela&r e monte."]
+			description: ["Você escolheu o &bOvo de Dragão de Gelo&r.", "", "&eComo chocar:&r coloque o ovo no chão e &fclique nele com o botão direito&r para ele começar a chocar. Depois é só esperar.", "&7O ovo funciona como areia: coloque em cima de um bloco firme.&r", "", "&cImportante:&r o ambiente em volta decide se o ovo continua deste tipo. Até ele chocar, deixe-o perto de &fgelo ou neve&r. Os blocos que vieram junto servem para isso.", "", "&eDepois de chocar:&r o filhote &fjá nasce domado por você&r (fique perto do ovo quando ele chocar) e cresce sozinho em uns &f10 minutos&r. Quando crescer, coloque a &fsela&r e monte.", "&7Carne cura o dragão quando ele está machucado. Peixe serve para cruzar dois dragões adultos.&r"]
 			dependencies: ["37E5C75BE7F753FD"]
 			tasks: [
 				{
@@ -1080,7 +1080,7 @@
 					command: "/execute as {p} at @s run function terras_partidas:ovo/ovo_gelo"
 					elevate_perms: true
 					silent: true
-					title: "&bOvo de Dragão de Gelo&r, 8 blocos do habitat, sela e 32 bifes"
+					title: "&bOvo de Dragão de Gelo&r, 8 blocos do habitat, sela, 16 bifes e 16 peixes"
 					icon: {
 						id: "dragonmounts:dragon_egg"
 						Count: 1b
@@ -1108,7 +1108,7 @@
 				}
 			}
 			shape: "diamond"
-			description: ["Você escolheu o &3Ovo de Dragão de Água&r.", "", "&eComo chocar:&r coloque o ovo no chão e &fclique nele com o botão direito&r para ele começar a chocar. Depois é só esperar.", "&7O ovo funciona como areia: coloque em cima de um bloco firme.&r", "", "&cImportante:&r o ambiente em volta decide se o ovo continua deste tipo. Até ele chocar, deixe-o perto de &fprismarinho, lanterna do mar, algas ou corais&r. Os blocos que vieram junto servem para isso.", "", "&eDepois de chocar:&r alimente o filhote com &fcarne&r. Quando ele crescer, coloque a &fsela&r e monte."]
+			description: ["Você escolheu o &3Ovo de Dragão de Água&r.", "", "&eComo chocar:&r coloque o ovo no chão e &fclique nele com o botão direito&r para ele começar a chocar. Depois é só esperar.", "&7O ovo funciona como areia: coloque em cima de um bloco firme.&r", "", "&cImportante:&r o ambiente em volta decide se o ovo continua deste tipo. Até ele chocar, deixe-o perto de &fprismarinho, lanterna do mar, algas ou corais&r. Os blocos que vieram junto servem para isso.", "", "&eDepois de chocar:&r o filhote &fjá nasce domado por você&r (fique perto do ovo quando ele chocar) e cresce sozinho em uns &f10 minutos&r. Quando crescer, coloque a &fsela&r e monte.", "&7Carne cura o dragão quando ele está machucado. Peixe serve para cruzar dois dragões adultos.&r"]
 			dependencies: ["37E5C75BE7F753FD"]
 			tasks: [
 				{
@@ -1124,7 +1124,7 @@
 					command: "/execute as {p} at @s run function terras_partidas:ovo/ovo_agua"
 					elevate_perms: true
 					silent: true
-					title: "&3Ovo de Dragão de Água&r, 8 blocos do habitat, sela e 32 bifes"
+					title: "&3Ovo de Dragão de Água&r, 8 blocos do habitat, sela, 16 bifes e 16 peixes"
 					icon: {
 						id: "dragonmounts:dragon_egg"
 						Count: 1b
@@ -1152,7 +1152,7 @@
 				}
 			}
 			shape: "diamond"
-			description: ["Você escolheu o &aOvo de Dragão de Floresta&r.", "", "&eComo chocar:&r coloque o ovo no chão e &fclique nele com o botão direito&r para ele começar a chocar. Depois é só esperar.", "&7O ovo funciona como areia: coloque em cima de um bloco firme.&r", "", "&cImportante:&r o ambiente em volta decide se o ovo continua deste tipo. Até ele chocar, deixe-o perto de &ffolhas, flores, mudas ou musgo&r. Os blocos que vieram junto servem para isso.", "", "&eDepois de chocar:&r alimente o filhote com &fcarne&r. Quando ele crescer, coloque a &fsela&r e monte."]
+			description: ["Você escolheu o &aOvo de Dragão de Floresta&r.", "", "&eComo chocar:&r coloque o ovo no chão e &fclique nele com o botão direito&r para ele começar a chocar. Depois é só esperar.", "&7O ovo funciona como areia: coloque em cima de um bloco firme.&r", "", "&cImportante:&r o ambiente em volta decide se o ovo continua deste tipo. Até ele chocar, deixe-o perto de &ffolhas, flores, mudas ou musgo&r. Os blocos que vieram junto servem para isso.", "", "&eDepois de chocar:&r o filhote &fjá nasce domado por você&r (fique perto do ovo quando ele chocar) e cresce sozinho em uns &f10 minutos&r. Quando crescer, coloque a &fsela&r e monte.", "&7Carne cura o dragão quando ele está machucado. Peixe serve para cruzar dois dragões adultos.&r"]
 			dependencies: ["37E5C75BE7F753FD"]
 			tasks: [
 				{
@@ -1168,7 +1168,7 @@
 					command: "/execute as {p} at @s run function terras_partidas:ovo/ovo_floresta"
 					elevate_perms: true
 					silent: true
-					title: "&aOvo de Dragão de Floresta&r, 8 blocos do habitat, sela e 32 bifes"
+					title: "&aOvo de Dragão de Floresta&r, 8 blocos do habitat, sela, 16 bifes e 16 peixes"
 					icon: {
 						id: "dragonmounts:dragon_egg"
 						Count: 1b

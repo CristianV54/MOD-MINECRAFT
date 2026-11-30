@@ -672,10 +672,11 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 >
 > Importante: o ambiente em volta decide se o ovo continua deste tipo. Até ele chocar, deixe-o perto de lava, fogo, fogueira ou blocos de magma. Os blocos que vieram junto servem para isso.
 >
-> Depois de chocar: alimente o filhote com carne. Quando ele crescer, coloque a sela e monte.
+> Depois de chocar: o filhote já nasce domado por você (fique perto do ovo quando ele chocar) e cresce sozinho em uns 10 minutos. Quando crescer, coloque a sela e monte.
+> Carne cura o dragão quando ele está machucado. Peixe serve para cruzar dois dragões adultos.
 
 **Tarefa:** Escolher o Ovo de Dragão de Fogo
-**Recompensas:** Ovo de Dragão de Fogo, 8 blocos do habitat, sela e 32 bifes
+**Recompensas:** Ovo de Dragão de Fogo, 8 blocos do habitat, sela, 16 bifes e 16 peixes
 
 ### 26. Ovo de Dragão de Gelo
 **Depois de:** O Presente de Gabriel
@@ -687,10 +688,11 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 >
 > Importante: o ambiente em volta decide se o ovo continua deste tipo. Até ele chocar, deixe-o perto de gelo ou neve. Os blocos que vieram junto servem para isso.
 >
-> Depois de chocar: alimente o filhote com carne. Quando ele crescer, coloque a sela e monte.
+> Depois de chocar: o filhote já nasce domado por você (fique perto do ovo quando ele chocar) e cresce sozinho em uns 10 minutos. Quando crescer, coloque a sela e monte.
+> Carne cura o dragão quando ele está machucado. Peixe serve para cruzar dois dragões adultos.
 
 **Tarefa:** Escolher o Ovo de Dragão de Gelo
-**Recompensas:** Ovo de Dragão de Gelo, 8 blocos do habitat, sela e 32 bifes
+**Recompensas:** Ovo de Dragão de Gelo, 8 blocos do habitat, sela, 16 bifes e 16 peixes
 
 ### 27. Ovo de Dragão de Água
 **Depois de:** O Presente de Gabriel
@@ -702,10 +704,11 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 >
 > Importante: o ambiente em volta decide se o ovo continua deste tipo. Até ele chocar, deixe-o perto de prismarinho, lanterna do mar, algas ou corais. Os blocos que vieram junto servem para isso.
 >
-> Depois de chocar: alimente o filhote com carne. Quando ele crescer, coloque a sela e monte.
+> Depois de chocar: o filhote já nasce domado por você (fique perto do ovo quando ele chocar) e cresce sozinho em uns 10 minutos. Quando crescer, coloque a sela e monte.
+> Carne cura o dragão quando ele está machucado. Peixe serve para cruzar dois dragões adultos.
 
 **Tarefa:** Escolher o Ovo de Dragão de Água
-**Recompensas:** Ovo de Dragão de Água, 8 blocos do habitat, sela e 32 bifes
+**Recompensas:** Ovo de Dragão de Água, 8 blocos do habitat, sela, 16 bifes e 16 peixes
 
 ### 28. Ovo de Dragão de Floresta
 **Depois de:** O Presente de Gabriel
@@ -717,10 +720,11 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 >
 > Importante: o ambiente em volta decide se o ovo continua deste tipo. Até ele chocar, deixe-o perto de folhas, flores, mudas ou musgo. Os blocos que vieram junto servem para isso.
 >
-> Depois de chocar: alimente o filhote com carne. Quando ele crescer, coloque a sela e monte.
+> Depois de chocar: o filhote já nasce domado por você (fique perto do ovo quando ele chocar) e cresce sozinho em uns 10 minutos. Quando crescer, coloque a sela e monte.
+> Carne cura o dragão quando ele está machucado. Peixe serve para cruzar dois dragões adultos.
 
 **Tarefa:** Escolher o Ovo de Dragão de Floresta
-**Recompensas:** Ovo de Dragão de Floresta, 8 blocos do habitat, sela e 32 bifes
+**Recompensas:** Ovo de Dragão de Floresta, 8 blocos do habitat, sela, 16 bifes e 16 peixes
 
 ### 29. Primeiro Voo  (opcional)
 **Depois de:** Ovo de Dragão de Fogo ou Ovo de Dragão de Gelo ou Ovo de Dragão de Água ou Ovo de Dragão de Floresta
@@ -2054,7 +2058,9 @@ Aparece no fim do Ato 2. A fala muda depois de "Estou pronto" e depois do primei
 >
 > O lugar importa: até chocar, mantenha o ovo perto dos blocos do tipo dele (magma, gelo, prismarinho ou musgo) para ele continuar do tipo escolhido. Nunca leve um dragão de gelo para dentro do Nether: ele não sobrevive ao calor daquele mundo.
 >
-> Alimente o filhote com carne até ele crescer. Depois coloque a sela e monte. Pular sobe, agachar desce.
+> Fique perto quando ele chocar: o filhote já nasce seu. Em uns dez minutos ele cresce. Depois coloque a sela e monte. Pular sobe, agachar desce.
+>
+> Carne cura o dragão quando ele está ferido. Peixe serve para cruzar dois adultos.
 
 **Botões:** Voltar
 

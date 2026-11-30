@@ -455,7 +455,7 @@ def escrever_classe(chave, nome):
 
 
 def escrever_ovo(chave, raca, bloco):
-    """Função terras_partidas:ovo/<raça>: entrega um ovo de dragão por jogador (com blocos, sela e carne)."""
+    """Função terras_partidas:ovo/<raça>: entrega um ovo de dragão por jogador (com blocos, sela, carne e peixe)."""
     os.makedirs(os.path.join(PASTA_FUNCOES, "ovo"), exist_ok=True)
     ovo = _item_para_comando(ovo_dragao(raca))
     with open(os.path.join(PASTA_FUNCOES, "ovo", f"{chave}.mcfunction"), "w", encoding="utf-8") as f:
@@ -465,7 +465,8 @@ def escrever_ovo(chave, raca, bloco):
                 f"execute unless entity @s[tag=tp_ovo_recebido] run give @s {ovo} 1\n"
                 f"execute unless entity @s[tag=tp_ovo_recebido] run give @s {bloco} 8\n"
                 "execute unless entity @s[tag=tp_ovo_recebido] run give @s minecraft:saddle 1\n"
-                "execute unless entity @s[tag=tp_ovo_recebido] run give @s minecraft:cooked_beef 32\n"
+                "execute unless entity @s[tag=tp_ovo_recebido] run give @s minecraft:cooked_beef 16\n"
+                "execute unless entity @s[tag=tp_ovo_recebido] run give @s minecraft:cod 16\n"
                 "execute unless entity @s[tag=tp_ovo_recebido] run playsound minecraft:entity.ender_dragon.growl neutral @s ~ ~ ~ 0.4 1.6\n"
                 "tag @s add tp_ovo_recebido\n")
 
@@ -1127,10 +1128,11 @@ def ato2():
                            "",
                            f"&cImportante:&r o ambiente em volta decide se o ovo continua deste tipo. Até ele chocar, deixe-o perto de &f{habitat}&r. Os blocos que vieram junto servem para isso.",
                            "",
-                           "&eDepois de chocar:&r alimente o filhote com &fcarne&r. Quando ele crescer, coloque a &fsela&r e monte."],
+                           "&eDepois de chocar:&r o filhote &fjá nasce domado por você&r (fique perto do ovo quando ele chocar) e cresce sozinho em uns &f10 minutos&r. Quando crescer, coloque a &fsela&r e monte.",
+                           "&7Carne cura o dragão quando ele está machucado. Peixe serve para cruzar dois dragões adultos.&r"],
                 tarefas=[c.t_check(f"Escolher o {nome}")],
                 recompensas=[c.r_comando(f"/execute as {{p}} at @s run function terras_partidas:ovo/{chave}",
-                                         titulo=f"{nome}&r, 8 blocos do habitat, sela e 32 bifes", icone=ovo_dragao(raca))])
+                                         titulo=f"{nome}&r, 8 blocos do habitat, sela, 16 bifes e 16 peixes", icone=ovo_dragao(raca))])
         escrever_ovo(chave, raca, bloco)
 
     c.quest("primeiro_voo", "Primeiro Voo", 0, 17.5, icone="minecraft:saddle",
@@ -2133,7 +2135,8 @@ def gabriel():
         fala("dragoes", "Como cuidar de um dragão", -1,
              "Coloque o ovo em cima de um bloco firme e clique nele com o botão direito para ele começar a chocar.\\n\\n"
              "O lugar importa: até chocar, mantenha o ovo perto dos blocos do tipo dele (magma, gelo, prismarinho ou musgo) para ele continuar do tipo escolhido. Nunca leve um dragão de gelo para dentro do Nether: ele não sobrevive ao calor daquele mundo.\\n\\n"
-             "Alimente o filhote com carne até ele crescer. Depois coloque a sela e monte. Pular sobe, agachar desce.",
+             "Fique perto quando ele chocar: o filhote já nasce seu. Em uns dez minutos ele cresce. Depois coloque a sela e monte. Pular sobe, agachar desce.\\n\\n"
+             "Carne cura o dragão quando ele está ferido. Peixe serve para cruzar dois adultos.",
              [voltar]),
         fala("quem", "Quem é você?", -1,
              "Meu pai serviu à Ordem, e o pai dele antes. Quando o Selo foi criado, minha família jurou guardar os ovos dos dragões dos guardiões.\\n\\n"
