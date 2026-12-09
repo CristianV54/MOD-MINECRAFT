@@ -5,7 +5,7 @@
 - **Versão:** Minecraft 1.20.1 com Forge 47.4.29
 - **Mods:** 119 no total (98 rodam no servidor e 21 só no jogador), mais 1 pacote de animações
 - **Objetivo:** ser mais leve que o DawnCraft (305 mods) e rodar bem com 6 GB de RAM
-- **Publicação:** textos da página do CurseForge e do Modrinth em `PUBLICACAO.md`
+- **Publicação:** textos da página do CurseForge e do Modrinth em `docs/PUBLICACAO.md`
 - **Estado:** **história completa**, com 5 atos, 144 missões em português (contando as Caçadas), 19 chefes de história, 2 desafios lendários e dragões. Ainda não foi jogada de ponta a ponta.
 
 **Sobre o nome:** o nome do pacote é SealCraft. O identificador interno continua `terras_partidas` (datapack, funções, tags, árvores de habilidades) para não quebrar mundos e o progresso de quem já está jogando. O jogador não vê esse identificador.
@@ -374,10 +374,12 @@ A história vai se revelando ato por ato:
 ## Próximos passos
 
 1. Jogar no PC de ponta a ponta e ajustar o que pesar, bugar ou ficar desequilibrado.
-2. Colocar o Mestre Vellan no mundo como NPC (Easy NPC).
-5. Configurar dificuldade, drops e o bloqueio de progressão.
+2. Auditoria de jogabilidade: conferir, mod por mod, se o que cada missão entrega é o que o mod pede.
+3. Configurar dificuldade, drops e o bloqueio de progressão.
 
 ## Para quem mexe no pacote
+
+**Mapa do repositório e passo a passo de trabalho:** `CLAUDE.md`. **Testar no Minecraft de verdade (servidor + jogo numa tela virtual):** `testes/LEIA-ME.md`.
 
 O pacote é gerenciado com o [packwiz](https://packwiz.infra.link/), e cada mod é um arquivo `.pw.toml` em `pack/mods/`.
 

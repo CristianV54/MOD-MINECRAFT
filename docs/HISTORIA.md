@@ -39,7 +39,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Se você mudar de base, a missão "Chamar o Mestre" traz ele até você.
 
 **Tarefa:** Li a carta do Mestre
-**Recompensas:** Pão x8; Tocha x16; Livro de habilidade: Rolar (use com o botão direito para aprender o movimento)
+**Recompensas:** minecraft:bread x8; minecraft:torch x16; Livro de habilidade: Rolar (use com o botão direito para aprender o movimento)
 
 ### 2. Chamar o Mestre  (opcional, repetível)
 **Depois de:** O Chamado
@@ -83,7 +83,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Pegue a recompensa: 1 ponto extra nas árvores de Combate e Vida, e um escudo.
 
 **Tarefa:** Entendi
-**Recompensas:** Escudo; Bife x12; +1 ponto na árvore de Combate; +1 ponto na árvore de Vida
+**Recompensas:** minecraft:shield; minecraft:cooked_beef x12; +1 ponto na árvore de Combate; +1 ponto na árvore de Vida
 
 ### 4. Escolha seu Caminho
 *Só dá para escolher uma vez*
@@ -180,8 +180,8 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 >
 > Faça uma picareta de ferro.
 
-**Tarefa:** Obter Picareta de Ferro
-**Recompensas:** 3 níveis de XP; Lingote de Ferro x4
+**Tarefa:** Obter minecraft:iron_pickaxe
+**Recompensas:** 3 níveis de XP; minecraft:iron_ingot x4
 
 ### 11. Uma Mochila de Verdade
 **Depois de:** Uma Picareta de Ferro
@@ -190,7 +190,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Depois, você poderá melhorá-la com cobre, ferro, ouro e outros materiais.
 
 **Tarefa:** Obter Mochila
-**Recompensas:** 2 níveis de XP; Couro x4
+**Recompensas:** 2 níveis de XP; minecraft:leather x4
 
 ### 12. Abrigo Seguro
 **Depois de:** Uma Picareta de Ferro
@@ -199,7 +199,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Faça uma cama e durma para pular a noite e marcar seu ponto de renascer.
 
 **Tarefa:** Dormir em uma cama
-**Recompensas:** Lampião x4; Costeleta de Porco Assada x8
+**Recompensas:** minecraft:lantern x4; minecraft:cooked_porkchop x8
 
 ### 13. Uma Vila Amiga
 **Depois de:** Uma Mochila de Verdade e Abrigo Seguro
@@ -209,7 +209,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Encontre uma vila. Muitas delas têm um Obelisco (Waystone), uma pedra que te teleporta entre lugares já visitados.
 
 **Tarefa:** Encontrar uma vila
-**Recompensas:** 3 níveis de XP; Esmeralda x8
+**Recompensas:** 3 níveis de XP; minecraft:emerald x8
 
 ### 14. Treino de Combate
 **Depois de:** Guerreiro ou Tanque ou Assassino ou Mago ou Caçador
@@ -223,7 +223,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Derrote 10 zumbis e 10 esqueletos. Os dois contam ao mesmo tempo: uma noite lá fora já adianta as duas tarefas.
 
 **Tarefa:** Derrotar 10 zumbis; Derrotar 10 esqueletos
-**Recompensas:** 6 níveis de XP; Cenoura Dourada x2; Flecha x32
+**Recompensas:** 6 níveis de XP; minecraft:golden_carrot x2; minecraft:arrow x32
 
 ### 15. Algo no Pântano
 *Primeiro fragmento*
@@ -239,7 +239,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Luta de perto? Os dois primeiros chefes voam. Junto com a isca vem um arco com flechas: use nos momentos em que eles estiverem longe.
 
 **Tarefa:** Estou pronto
-**Recompensas:** Isca Fóssil; Poção de Cura x2; Arco; Flecha x32
+**Recompensas:** Isca Fóssil; Poção (healing) x2; minecraft:bow; minecraft:arrow x32
 
 ### 16. Chefe: Swampjaw  (chefe)
 **Depois de:** Algo no Pântano
@@ -255,7 +255,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Se morrer, a isca é gasta. Volte aqui: a missão "Mais uma Isca" dá outra.
 
 **Tarefa:** Derrotar Swampjaw
-**Recompensas:** Fragmento do Selo; Livro de habilidade: Ascensão fantasma; 5 níveis de XP; Diamante
+**Recompensas:** Fragmento do Selo; Livro de habilidade: Ascensão fantasma; 5 níveis de XP; minecraft:diamond
 
 ### 17. Mais uma Isca  (opcional, repetível)
 **Depois de:** Algo no Pântano
@@ -278,7 +278,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Equipamento recomendado: ferro ou diamante. Ele é rápido: guarde a esquiva para quando ele avançar.
 
 **Tarefa:** Obter um peitoral de ferro
-**Recompensas:** Sino Assombrado; Poção de Cura x3
+**Recompensas:** Sino Assombrado; Poção (healing) x3
 
 ### 19. Chefe: Bellringer  (chefe)
 **Depois de:** O Sino Assombrado
@@ -293,7 +293,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Se morrer, o sino é gasto. A missão "Outro Sino" dá outro.
 
 **Tarefa:** Derrotar o Bellringer
-**Recompensas:** Fragmento do Selo; Livro de habilidade: Técnico; 7 níveis de XP; Diamante x2
+**Recompensas:** Fragmento do Selo; Livro de habilidade: Técnico; 7 níveis de XP; minecraft:diamond x2
 
 ### 20. Outro Sino  (opcional, repetível)
 **Depois de:** O Sino Assombrado
@@ -317,7 +317,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Bússola: a recompensa traz uma bússola que aponta direto para o lugar. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar.
 
 **Tarefa:** Obter o mapa
-**Recompensas:** Mapa: Câmara Forjada e bússola; Poção de Visão Noturna x2
+**Recompensas:** Mapa: Câmara Forjada e bússola; Poção (night_vision) x2
 
 ### 22. A Câmara Forjada  (opcional)
 **Depois de:** Rumores na Vila
@@ -327,7 +327,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Dica: os mapas do Xaero ajudam a marcar o caminho (tecla B para criar um ponto de referência).
 
 **Tarefa:** Encontrar a Câmara Forjada
-**Recompensas:** 3 níveis de XP; Poção de Força x2
+**Recompensas:** 3 níveis de XP; Poção (strength) x2
 
 ### 23. Chefe: Cavaleiro Forjado  (chefe)
 **Depois de:** Rumores na Vila
@@ -342,7 +342,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Mago: guarde a mana para a hora em que o machado está preso.
 
 **Tarefa:** Derrotar o Cavaleiro Forjado
-**Recompensas:** Fragmento do Selo; Livro de habilidade: Espadachim; 7 níveis de XP; Diamante x2
+**Recompensas:** Fragmento do Selo; Livro de habilidade: Espadachim; 7 níveis de XP; minecraft:diamond x2
 
 ### 24. Relatório ao Mestre
 *Fim do Ato 1*
@@ -359,7 +359,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Na aba do Ato 2, a missão "O Guardião dos Dragões" já está liberada: um ovo de dragão te espera. Com ele, a viagem pelas Terras Selvagens fica bem mais rápida.
 
 **Tarefa:** Entregar o relatório
-**Recompensas:** Planador; Diamante x3; Maçã Dourada x2; 10 níveis de XP
+**Recompensas:** Planador; minecraft:diamond x3; minecraft:golden_apple x2; 10 níveis de XP
 
 ### 25. Bússolas de Novo  (opcional, repetível)
 **Depois de:** O Chamado
@@ -391,7 +391,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Você pode fazer as quatro frentes na ordem que quiser.
 
 **Tarefa:** Partir para as Terras Selvagens
-**Recompensas:** Bife x16; Cenoura Dourada x8; 3 níveis de XP
+**Recompensas:** minecraft:cooked_beef x16; minecraft:golden_carrot x8; 3 níveis de XP
 
 ### 2. Mochila Maior  (opcional)
 **Depois de:** Terras Selvagens
@@ -399,15 +399,15 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Viagens longas pedem espaço. Melhore sua mochila para a de ferro.
 
 **Tarefa:** Obter Mochila de Ferro
-**Recompensas:** 3 níveis de XP; Lingote de Ferro x8
+**Recompensas:** 3 níveis de XP; minecraft:iron_ingot x8
 
 ### 3. Conhecimento Arcano  (opcional)
 **Depois de:** Terras Selvagens
 
 > Monstros das Terras Selvagens batem forte. Faça uma mesa de encantamento.
 
-**Tarefa:** Obter Mesa de Encantamentos
-**Recompensas:** Lápis-Lazúli x16; Estante x4; 5 níveis de XP
+**Tarefa:** Obter minecraft:enchanting_table
+**Recompensas:** minecraft:lapis_lazuli x16; minecraft:bookshelf x4; 5 níveis de XP
 
 ### 4. Seu Próprio Obelisco  (opcional)
 **Depois de:** Terras Selvagens
@@ -431,7 +431,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Bússola: a recompensa traz uma bússola que aponta direto para o lugar. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar.
 
 **Tarefa:** Obter o mapa do gelo
-**Recompensas:** Mapa: Covil do Frostmaw e bússola; Salmão Assado x12
+**Recompensas:** Mapa: Covil do Frostmaw e bússola; minecraft:cooked_salmon x12
 
 ### 6. O Covil Congelado  (opcional)
 **Depois de:** O Gelo Eterno
@@ -450,7 +450,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Depois da luta, procure o Cristal de Gelo perto dele: é uma arma muito poderosa.
 
 **Tarefa:** Derrotar o Frostmaw
-**Recompensas:** Fragmento do Selo; Livro de habilidade: Hiper Vitalidade; 10 níveis de XP; Diamante x3
+**Recompensas:** Fragmento do Selo; Livro de habilidade: Hiper Vitalidade; 10 níveis de XP; minecraft:diamond x3
 
 ### 8. As Savanas Queimadas
 *Frente da Savana*
@@ -464,7 +464,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Bússola: a recompensa traz uma bússola que aponta direto para o lugar. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar.
 
 **Tarefa:** Obter o mapa da savana
-**Recompensas:** Mapa: Bosque dos Umvuthana e bússola; Poção de Resistência ao Fogo x2
+**Recompensas:** Mapa: Bosque dos Umvuthana e bússola; Poção (fire_resistance) x2
 
 ### 9. O Bosque dos Umvuthana  (opcional)
 **Depois de:** As Savanas Queimadas
@@ -472,7 +472,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Siga o mapa até o bosque, em uma savana.
 
 **Tarefa:** Encontrar o bosque
-**Recompensas:** 3 níveis de XP; Poção de Cura x2
+**Recompensas:** 3 níveis de XP; Poção (healing) x2
 
 ### 10. Chefe: Umvuthi  (chefe)
 **Depois de:** As Savanas Queimadas
@@ -482,7 +482,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Dica: ele invoca raios de sol e guerreiros que o curam. Derrube os curandeiros primeiro.
 
 **Tarefa:** Derrotar Umvuthi
-**Recompensas:** Fragmento do Selo; Livro de habilidade: Salto de Demolição; 10 níveis de XP; Diamante x3
+**Recompensas:** Fragmento do Selo; Livro de habilidade: Salto de Demolição; 10 níveis de XP; minecraft:diamond x3
 
 ### 11. O Mar Congelado
 *Frente do Mar*
@@ -498,7 +498,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Bússola: a recompensa traz uma bússola que aponta direto para o lugar. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar.
 
 **Tarefa:** Obter o mapa do mar
-**Recompensas:** Mapa: Labirinto de Gelo e bússola; Bote de Carvalho; Poção de Respiração Aquática x2
+**Recompensas:** Mapa: Labirinto de Gelo e bússola; minecraft:oak_boat; Poção (water_breathing) x2
 
 ### 12. O Labirinto de Gelo  (opcional)
 **Depois de:** O Mar Congelado
@@ -520,7 +520,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Ela também aparece às vezes em baús dos navios congelados.
 
 **Tarefa:** Obter o Chifre de Concha
-**Recompensas:** Chifre de Concha; Poção de Cura x3; Poção Arremessável de Fraqueza (longa) x3
+**Recompensas:** Chifre de Concha; Poção (healing) x3; Poção (weakness) (longa) x3
 
 ### 14. Chefe: Capitã Cornelia  (chefe)
 **Depois de:** O Chifre de Concha
@@ -537,7 +537,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Dica: lute em terra firme ou em cima do gelo, nunca dentro da água.
 
 **Tarefa:** Derrotar a Capitã Cornelia
-**Recompensas:** Fragmento do Selo; Livro de habilidade: Esmagamento Meteoro; 10 níveis de XP; Diamante x3
+**Recompensas:** Fragmento do Selo; Livro de habilidade: Esmagamento Meteoro; 10 níveis de XP; minecraft:diamond x3
 
 ### 15. Outro Chifre  (opcional, repetível)
 **Depois de:** O Chifre de Concha
@@ -546,7 +546,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Vem junto mais uma Poção de Fraqueza arremessável.
 
 **Tarefa:** Entregar 6 lingotes de ouro (os itens são consumidos)
-**Recompensas:** Chifre de Concha; Poção Arremessável de Fraqueza (longa)
+**Recompensas:** Chifre de Concha; Poção (weakness) (longa)
 
 ### 16. A Mãe do Labirinto  (opcional)
 **Depois de:** O Mar Congelado
@@ -555,7 +555,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Derrote-a se tiver coragem.
 
 **Tarefa:** Derrotar a Mãe do Labirinto
-**Recompensas:** Diamante x2; 5 níveis de XP
+**Recompensas:** minecraft:diamond x2; 5 níveis de XP
 
 ### 17. A Aposta do Diabo
 *Frente da Fortuna*
@@ -569,7 +569,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Equipamento recomendado: diamante.
 
 **Tarefa:** Obter um peitoral de diamante
-**Recompensas:** Aposta do Diabo; Poção de Regeneração x2
+**Recompensas:** Aposta do Diabo; Poção (regeneration) x2
 
 ### 18. Chefe: Dame Fortuna  (chefe)
 **Depois de:** A Aposta do Diabo
@@ -581,7 +581,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Dica: ela troca de padrão de ataque como quem embaralha cartas. Observe antes de atacar.
 
 **Tarefa:** Derrotar Dame Fortuna
-**Recompensas:** Fragmento do Selo; Livro de habilidade: Saqueador de Estamina; 10 níveis de XP; Diamante x3
+**Recompensas:** Fragmento do Selo; Livro de habilidade: Saqueador de Estamina; 10 níveis de XP; minecraft:diamond x3
 
 ### 19. Nova Aposta  (opcional, repetível)
 **Depois de:** A Aposta do Diabo
@@ -605,7 +605,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Fim do Ato 2. O Ato 3 (Abismo e Fogo) já está liberado no livro.
 
 **Tarefa:** Entregar o relatório
-**Recompensas:** Obsidiana x10; Pederneira; Poção de Resistência ao Fogo x4; Diamante x5; 15 níveis de XP
+**Recompensas:** minecraft:obsidian x10; minecraft:flint_and_steel; Poção (fire_resistance) x4; minecraft:diamond x5; 15 níveis de XP
 
 ### 21. O Guardião dos Dragões
 *Um velho amigo da Ordem*
@@ -736,7 +736,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > A missão completa sozinha quando você voar montado no seu dragão.
 
 **Tarefa:** Voar montado no seu dragão
-**Recompensas:** Maçã Dourada x3; Bife x32; 10 níveis de XP; O Gabriel fica sabendo do seu voo
+**Recompensas:** minecraft:golden_apple x3; minecraft:cooked_beef x32; 10 níveis de XP; O Gabriel fica sabendo do seu voo
 
 ### 30. Bússolas de Novo  (opcional, repetível)
 **Depois de:** Terras Selvagens
@@ -769,7 +769,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Bússola: a recompensa traz uma bússola que aponta direto para o lugar. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar.
 
 **Tarefa:** Entrar no Nether
-**Recompensas:** Poção de Resistência ao Fogo (longa) x3; Capacete de Ouro; 5 níveis de XP; Bússola e coordenadas: Fortaleza do Nether
+**Recompensas:** Poção (fire_resistance) (longa) x3; minecraft:golden_helmet; 5 níveis de XP; Bússola e coordenadas: Fortaleza do Nether
 
 ### 2. A Fortaleza Negra
 **Depois de:** Abismo e Fogo
@@ -778,7 +778,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Encontre uma. Você vai precisar voltar lá para o chefe final deste ato.
 
 **Tarefa:** Encontrar uma fortaleza do Nether
-**Recompensas:** 4 níveis de XP; Poção de Cura x3
+**Recompensas:** 4 níveis de XP; Poção (healing) x3
 
 ### 3. Varas de Blaze  (opcional)
 **Depois de:** A Fortaleza Negra
@@ -787,15 +787,15 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Guarde algumas: elas vão ser importantes no fim da jornada.
 
 **Tarefa:** Obter 8 varas de blaze
-**Recompensas:** 5 níveis de XP; Pérola de Ender x4
+**Recompensas:** 5 níveis de XP; minecraft:ender_pearl x4
 
 ### 4. Metal das Profundezas  (opcional)
 **Depois de:** Abismo e Fogo
 
 > Missão extra. Os detritos antigos ficam escondidos no fundo do Nether. Faça um lingote de netherita.
 
-**Tarefa:** Obter Lingote de Netherita
-**Recompensas:** 8 níveis de XP; Molde de Ferraria
+**Tarefa:** Obter minecraft:netherite_ingot
+**Recompensas:** 8 níveis de XP; minecraft:netherite_upgrade_smithing_template
 
 ### 5. A Forja das Almas
 *Primeira frente*
@@ -817,7 +817,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Vá até as coordenadas e encontre a Forja das Almas.
 
 **Tarefa:** Encontrar a Forja das Almas
-**Recompensas:** 4 níveis de XP; Poção de Força x2
+**Recompensas:** 4 níveis de XP; Poção (strength) x2
 
 ### 7. Chefe: Monstruosidade de Netherita  (chefe)
 **Depois de:** A Forja das Almas
@@ -827,7 +827,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Dica: ela é lenta, mas cada golpe é devastador. Fique fora do alcance dos socos e cuidado com as bombas de lava. Leve blocos para fazer plataformas e saiba por onde fugir antes de acordá-la.
 
 **Tarefa:** Derrotar a Monstruosidade de Netherita
-**Recompensas:** Fragmento do Selo; Livro de habilidade: Resistência; 12 níveis de XP; Diamante x4
+**Recompensas:** Fragmento do Selo; Livro de habilidade: Resistência; 12 níveis de XP; minecraft:diamond x4
 
 ### 8. A Arena Ardente
 *Segunda frente*
@@ -859,7 +859,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Equipamento recomendado: diamante encantado ou netherita. Leve muitas poções de resistência ao fogo.
 
 **Tarefa:** Obter as Cinzas Flamejantes
-**Recompensas:** Cinzas Flamejantes; Poção de Resistência ao Fogo (longa) x2; Poção de Cura (forte) x3
+**Recompensas:** Cinzas Flamejantes; Poção (fire_resistance) (longa) x2; Poção (healing) (forte) x3
 
 ### 11. Chefe: Ignis  (chefe)
 **Depois de:** Cinzas Flamejantes
@@ -869,7 +869,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Dica: ele tem três fases e fica mais rápido em cada uma. Na última, o escudo dele quebra: é a hora de atacar.
 
 **Tarefa:** Derrotar Ignis
-**Recompensas:** Fragmento do Selo; Livro de habilidade: Furioso; 12 níveis de XP; Diamante x4
+**Recompensas:** Fragmento do Selo; Livro de habilidade: Furioso; 12 níveis de XP; minecraft:diamond x4
 
 ### 12. Mais Cinzas  (opcional, repetível)
 **Depois de:** Cinzas Flamejantes
@@ -909,7 +909,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Dica: quando o olho vermelho dela brilhar, ela vai disparar um laser. Saia da linha de visão: atrás de um pilar ou de blocos que você colocar.
 
 **Tarefa:** Derrotar a Manopla do Nether
-**Recompensas:** Fragmento do Selo; Livro de habilidade: Fuga de Emergência; 12 níveis de XP; Diamante x4
+**Recompensas:** Fragmento do Selo; Livro de habilidade: Fuga de Emergência; 12 níveis de XP; minecraft:diamond x4
 
 ### 16. O Que Despertou
 *O último fragmento do Nether*
@@ -925,7 +925,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Junte 3 crânios de esqueleto wither (das fortalezas) e 4 areias das almas.
 
 **Tarefa:** Obter 3 crânios de esqueleto wither; Obter 4 areias das almas
-**Recompensas:** Poção de Cura (forte) x4; Poção de Força (forte) x2; Maçã Dourada x4
+**Recompensas:** Poção (healing) (forte) x4; Poção (strength) (forte) x2; minecraft:golden_apple x4
 
 ### 17. Chefe: O Wither  (chefe)
 **Depois de:** O Que Despertou
@@ -936,7 +936,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Dica: invoque num lugar fechado no subsolo, para ele não fugir voando. Quando a vida dele cair pela metade, ele fica imune a flechas.
 
 **Tarefa:** Derrotar o Wither
-**Recompensas:** Fragmento do Selo; Livro de habilidade: Colheita da Morte; 20 níveis de XP; Diamante x6
+**Recompensas:** Fragmento do Selo; Livro de habilidade: Colheita da Morte; 20 níveis de XP; minecraft:diamond x6
 
 ### 18. Relatório: Abismo e Fogo
 *Fim do Ato 3*
@@ -952,7 +952,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Fim do Ato 3. O Ato 4 (Além do Céu) já está liberado no livro.
 
 **Tarefa:** Entregar o relatório
-**Recompensas:** Lingote de Netherita; Diamante x8; Maçã Dourada Encantada; 25 níveis de XP
+**Recompensas:** minecraft:netherite_ingot; minecraft:diamond x8; minecraft:enchanted_golden_apple; 25 níveis de XP
 
 ### 19. Bússolas de Novo  (opcional, repetível)
 **Depois de:** Abismo e Fogo
@@ -997,7 +997,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Os cantos da moldura precisam de tijolo: cada portal leva 14 blocos. O Mestre mandou 16 de cada tipo, então sobram 2 de reserva.
 
 **Tarefa:** Encontrar a casa do Guardião
-**Recompensas:** 5 níveis de XP; Bife x16
+**Recompensas:** 5 níveis de XP; minecraft:cooked_beef x16
 
 ### 3. Everbright
 *O mundo da luz e do gelo*
@@ -1009,7 +1009,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Os minérios e madeiras daqui são diferentes. As ferramentas feitas com eles funcionam melhor neste mundo.
 
 **Tarefa:** Entrar no Everbright
-**Recompensas:** 5 níveis de XP; Poção de Visão Noturna (longa) x2
+**Recompensas:** 5 níveis de XP; Poção (night_vision) (longa) x2
 
 ### 4. Everdawn
 *O mundo do amanhecer eterno*
@@ -1021,7 +1021,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Os minérios e madeiras daqui são diferentes. As ferramentas feitas com eles funcionam melhor neste mundo.
 
 **Tarefa:** Entrar no Everdawn
-**Recompensas:** 5 níveis de XP; Poção de Resistência ao Fogo (longa) x2
+**Recompensas:** 5 níveis de XP; Poção (fire_resistance) (longa) x2
 
 ### 5. Masmorra do Invocador
 **Depois de:** Everbright
@@ -1033,7 +1033,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Bússola: a recompensa traz uma bússola que aponta direto para o lugar. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar.
 
 **Tarefa:** Pedir a localização da masmorra
-**Recompensas:** Bússola e coordenadas: Masmorra do Invocador; Poção de Cura x3
+**Recompensas:** Bússola e coordenadas: Masmorra do Invocador; Poção (healing) x3
 
 ### 6. Entrar na masmorra  (opcional)
 **Depois de:** Masmorra do Invocador
@@ -1063,7 +1063,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Dica: ele invoca ajudantes sem parar. Derrube os ajudantes rápido e ataque o Summoner entre uma invocação e outra.
 
 **Tarefa:** Derrotar Summoner
-**Recompensas:** Fragmento do Selo; Livro de habilidade: Revelação; 15 níveis de XP; Diamante x4
+**Recompensas:** Fragmento do Selo; Livro de habilidade: Revelação; 15 níveis de XP; minecraft:diamond x4
 
 ### 9. Masmorra da Natureza
 **Depois de:** Chefe: Summoner
@@ -1075,7 +1075,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Bússola: a recompensa traz uma bússola que aponta direto para o lugar. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar.
 
 **Tarefa:** Pedir a localização da masmorra
-**Recompensas:** Bússola e coordenadas: Masmorra da Natureza; Poção de Cura x3
+**Recompensas:** Bússola e coordenadas: Masmorra da Natureza; Poção (healing) x3
 
 ### 10. Entrar na masmorra  (opcional)
 **Depois de:** Masmorra da Natureza
@@ -1103,7 +1103,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Dica: ele é lento mas bate muito forte. Fique sempre se movendo e ataque pelas costas.
 
 **Tarefa:** Derrotar Starlit Crusher
-**Recompensas:** Fragmento do Selo; Livro de habilidade: Força Proibida; 15 níveis de XP; Diamante x4
+**Recompensas:** Fragmento do Selo; Livro de habilidade: Força Proibida; 15 níveis de XP; minecraft:diamond x4
 
 ### 13. Masmorra do Alquimista
 **Depois de:** Everdawn
@@ -1115,7 +1115,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Bússola: a recompensa traz uma bússola que aponta direto para o lugar. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar.
 
 **Tarefa:** Pedir a localização da masmorra
-**Recompensas:** Bússola e coordenadas: Masmorra do Alquimista; Poção de Cura x3
+**Recompensas:** Bússola e coordenadas: Masmorra do Alquimista; Poção (healing) x3
 
 ### 14. Entrar na masmorra  (opcional)
 **Depois de:** Masmorra do Alquimista
@@ -1145,7 +1145,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Dica: ele joga poções que mudam o chão da arena. Leve leite: ele tira os efeitos ruins mais comuns.
 
 **Tarefa:** Derrotar Alchemist
-**Recompensas:** Fragmento do Selo; Livro de habilidade: Pele Adaptativa; 15 níveis de XP; Diamante x5
+**Recompensas:** Fragmento do Selo; Livro de habilidade: Pele Adaptativa; 15 níveis de XP; minecraft:diamond x5
 
 ### 17. Masmorra do Veneno
 **Depois de:** Chefe: Alchemist
@@ -1157,7 +1157,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Bússola: a recompensa traz uma bússola que aponta direto para o lugar. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar.
 
 **Tarefa:** Pedir a localização da masmorra
-**Recompensas:** Bússola e coordenadas: Masmorra do Veneno; Poção de Cura x3
+**Recompensas:** Bússola e coordenadas: Masmorra do Veneno; Poção (healing) x3
 
 ### 18. Entrar na masmorra  (opcional)
 **Depois de:** Masmorra do Veneno
@@ -1185,7 +1185,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Dica: leve muito leite e poções de cura. O veneno dela é o perigo maior, não as mordidas.
 
 **Tarefa:** Derrotar Arachnarch
-**Recompensas:** Fragmento do Selo; Livro de habilidade: Vingança; 15 níveis de XP; Diamante x5
+**Recompensas:** Fragmento do Selo; Livro de habilidade: Vingança; 15 níveis de XP; minecraft:diamond x5
 
 ### 21. Relatório: Além do Céu
 *Fim do Ato 4*
@@ -1203,7 +1203,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Fim do Ato 4. O Ato 5 (O Fim do Selo) já está liberado no livro.
 
 **Tarefa:** Entregar o relatório
-**Recompensas:** Olho de Ender x12; Diamante x10; Maçã Dourada Encantada x2; 30 níveis de XP
+**Recompensas:** minecraft:ender_eye x12; minecraft:diamond x10; minecraft:enchanted_golden_apple x2; 30 níveis de XP
 
 ### 22. Bússolas de Novo  (opcional, repetível)
 **Depois de:** Além do Céu
@@ -1234,7 +1234,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Bússola: a recompensa traz uma bússola que aponta direto para o lugar. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar.
 
 **Tarefa:** Começar a última jornada
-**Recompensas:** Bússola e coordenadas: Fortaleza do End; Olho de Ender x4; 5 níveis de XP
+**Recompensas:** Bússola e coordenadas: Fortaleza do End; minecraft:ender_eye x4; 5 níveis de XP
 
 ### 2. A Fortaleza Escondida
 **Depois de:** O Fim do Selo
@@ -1243,7 +1243,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Coloque Olhos do Ender em todas as molduras para ativar o portal.
 
 **Tarefa:** Encontrar a fortaleza
-**Recompensas:** 5 níveis de XP; Poção de Queda Lenta (longa) x3
+**Recompensas:** 5 níveis de XP; Poção (slow_falling) (longa) x3
 
 ### 3. O Vazio
 **Depois de:** A Fortaleza Escondida
@@ -1253,7 +1253,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Dica: leve blocos para construir, uma abóbora na cabeça se os endermen te incomodarem (com ela eles não te atacam quando você olha para eles, mas a visão fica menor) e muitas flechas para destruir os cristais.
 
 **Tarefa:** Entrar no End
-**Recompensas:** 5 níveis de XP; Abóbora Esculpida
+**Recompensas:** 5 níveis de XP; minecraft:carved_pumpkin
 
 ### 4. Chefe: Dragão do Ender  (chefe)
 **Depois de:** O Vazio
@@ -1263,15 +1263,15 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Dica: quando ele pousar no centro, é a hora de atacar de perto. Cuidado com o sopro roxo no chão.
 
 **Tarefa:** Derrotar o Dragão do Ender
-**Recompensas:** Fragmento do Selo; Livro de habilidade: Defesa de Impacto; 20 níveis de XP; Diamante x6
+**Recompensas:** Fragmento do Selo; Livro de habilidade: Defesa de Impacto; 20 níveis de XP; minecraft:diamond x6
 
 ### 5. Asas do Fim  (opcional)
 **Depois de:** Chefe: Dragão do Ender
 
 > Missão extra. Nas ilhas de fora existem cidades do End, e algumas têm navios com asas (élitros). Consiga um par.
 
-**Tarefa:** Obter Élitros
-**Recompensas:** Fogo de Artifício x32; 10 níveis de XP
+**Tarefa:** Obter minecraft:elytra
+**Recompensas:** minecraft:firework_rocket x32; 10 níveis de XP
 
 ### 6. A Cidadela Arruinada
 *Primeiro guardião do vazio*
@@ -1288,7 +1288,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Bússola: a recompensa traz uma bússola que aponta direto para o lugar. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar.
 
 **Tarefa:** Pedir a localização da Cidadela
-**Recompensas:** Bússola e coordenadas: Cidadela Arruinada; Pérola de Ender x8
+**Recompensas:** Bússola e coordenadas: Cidadela Arruinada; minecraft:ender_pearl x8
 
 ### 7. Dentro da Cidadela  (opcional)
 **Depois de:** A Cidadela Arruinada
@@ -1297,7 +1297,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Cuidado com os Golens do Ender pelo caminho.
 
 **Tarefa:** Encontrar a Cidadela Arruinada
-**Recompensas:** 5 níveis de XP; Poção de Cura (forte) x3
+**Recompensas:** 5 níveis de XP; Poção (healing) (forte) x3
 
 ### 8. Chefe: Guardião Ender  (chefe)
 **Depois de:** A Cidadela Arruinada
@@ -1307,7 +1307,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Dica: ele invoca runas do vazio no chão. Não fique parado em cima delas.
 
 **Tarefa:** Derrotar o Guardião Ender
-**Recompensas:** Fragmento do Selo; Livro de habilidade: Viciado em Adrenalina; 20 níveis de XP; Diamante x6
+**Recompensas:** Fragmento do Selo; Livro de habilidade: Viciado em Adrenalina; 20 níveis de XP; minecraft:diamond x6
 
 ### 9. O Monolito Negro
 *Segundo guardião do vazio*
@@ -1323,7 +1323,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Bússola: a recompensa traz uma bússola que aponta direto para o lugar. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar.
 
 **Tarefa:** Pedir a localização da Arena de Obsidiana
-**Recompensas:** Bússola e coordenadas: Arena de Obsidiana; Olho de Ender x4
+**Recompensas:** Bússola e coordenadas: Arena de Obsidiana; minecraft:ender_eye x4
 
 ### 10. A Arena de Obsidiana  (opcional)
 **Depois de:** O Monolito Negro
@@ -1341,7 +1341,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Dica: ele não se mexe, mas atira pilares e ondas de choque. Quando ele brilhar, se afaste.
 
 **Tarefa:** Derrotar o Obsidilith
-**Recompensas:** Fragmento do Selo; Livro de habilidade: Quebra-Ossos; 20 níveis de XP; Diamante x6
+**Recompensas:** Fragmento do Selo; Livro de habilidade: Quebra-Ossos; 20 níveis de XP; minecraft:diamond x6
 
 ### 12. A Verdade sobre o Selo
 *O coração do Selo*
@@ -1362,7 +1362,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Bússola: a recompensa traz uma bússola que aponta direto para o lugar. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar.
 
 **Tarefa:** Obter uma Estrela do Nether
-**Recompensas:** Bússola e coordenadas: Fábrica Antiga; Poção de Cura (forte) x4; Poção de Força (forte) x2; Maçã Dourada Encantada x2
+**Recompensas:** Bússola e coordenadas: Fábrica Antiga; Poção (healing) (forte) x4; Poção (strength) (forte) x2; minecraft:enchanted_golden_apple x2
 
 ### 13. A Fábrica Antiga  (opcional)
 **Depois de:** A Verdade sobre o Selo
@@ -1385,7 +1385,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > O núcleo dele guarda mais do que um fragmento.
 
 **Tarefa:** Derrotar o Arauto
-**Recompensas:** Fragmento do Selo; Livro de habilidade: Catarse; 30 níveis de XP; Lingote de Netherita x2
+**Recompensas:** Fragmento do Selo; Livro de habilidade: Catarse; 30 níveis de XP; minecraft:netherite_ingot x2
 
 ### 15. A Porta do Submundo
 *O verdadeiro mal antigo*
@@ -1405,7 +1405,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Bússola: a recompensa traz uma bússola que aponta direto para o lugar. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar.
 
 **Tarefa:** Estou pronto
-**Recompensas:** Bússola e coordenadas: Arena do Submundo; Poção de Resistência ao Fogo (longa) x3; Poção de Cura (forte) x4; Maçã Dourada Encantada x2
+**Recompensas:** Bússola e coordenadas: Arena do Submundo; Poção (fire_resistance) (longa) x3; Poção (healing) (forte) x4; minecraft:enchanted_golden_apple x2
 
 ### 16. A Arena do Submundo
 **Depois de:** A Porta do Submundo
@@ -1417,7 +1417,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Mestre Vellan: "Quando chegar lá, pegue a recompensa. A Ordem guardou a chave da porta por trezentos anos, esperando este dia."
 
 **Tarefa:** Encontrar a Arena do Submundo
-**Recompensas:** Chave da Arena do Submundo; 15 níveis de XP; Poção de Força (forte) x2; Poção de Regeneração (forte) x2
+**Recompensas:** Chave da Arena do Submundo; 15 níveis de XP; Poção (strength) (forte) x2; Poção (regeneration) (forte) x2
 
 ### 17. Outra Chave da Arena  (opcional, repetível)
 **Depois de:** A Arena do Submundo
@@ -1445,7 +1445,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Se ele cair de joelhos, é a sua chance: ataque com tudo.
 
 **Tarefa:** Derrotar Helvar
-**Recompensas:** 50 níveis de XP; Estrela do Nether; Lingote de Netherita x2; O Mestre Vellan sente a queda de Helvar (automática)
+**Recompensas:** 50 níveis de XP; minecraft:nether_star; minecraft:netherite_ingot x2; O Mestre Vellan sente a queda de Helvar (automática)
 
 ### 19. O Selo Restaurado
 *Fim da história*
@@ -1463,7 +1463,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Depois do final, os Desafios Lendários e as Caçadas continuam abertos para quem quer mais.
 
 **Tarefa:** Restaurar o Selo com o Mestre Vellan
-**Recompensas:** Sinalizador; Lingote de Netherita x4; Maçã Dourada Encantada x4; Bloco de Diamante x8; 50 níveis de XP
+**Recompensas:** minecraft:beacon; minecraft:netherite_ingot x4; minecraft:enchanted_golden_apple x4; minecraft:diamond_block x8; 50 níveis de XP
 
 ### 20. Desafios Lendários  (opcional)
 **Depois de:** O Selo Restaurado
@@ -1492,7 +1492,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Dica: ela solta espinhos do chão. Fique se movendo.
 
 **Tarefa:** Derrotar a Flor do Vazio
-**Recompensas:** Bloco de Diamante x4; 25 níveis de XP
+**Recompensas:** minecraft:diamond_block x4; 25 níveis de XP
 
 ### 23. A Cidade Afundada  (opcional)
 **Depois de:** Desafios Lendários
@@ -1507,7 +1507,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Bússola: a recompensa traz uma bússola que aponta direto para o lugar. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar.
 
 **Tarefa:** Pedir a localização
-**Recompensas:** Bússola e coordenadas: Cidade Afundada; Sacrifício Abissal; Poção de Respiração Aquática (longa) x4
+**Recompensas:** Bússola e coordenadas: Cidade Afundada; Sacrifício Abissal; Poção (water_breathing) (longa) x4
 
 ### 24. Lendário: O Leviatã  (chefe, opcional)
 **Depois de:** A Cidade Afundada
@@ -1515,7 +1515,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Derrote o Leviatã.
 
 **Tarefa:** Derrotar o Leviatã
-**Recompensas:** Bloco de Diamante x4; 25 níveis de XP
+**Recompensas:** minecraft:diamond_block x4; 25 níveis de XP
 
 ### 25. Outro Sacrifício Abissal  (opcional, repetível)
 **Depois de:** A Cidade Afundada
@@ -1550,7 +1550,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Todas as caçadas são opcionais e podem ser feitas em qualquer ordem. Elas estão apresentadas em ordem aproximada de dificuldade. Cada fera deixa um tesouro próprio, e quem derrotar todas vira Mestre Caçador.
 
 **Tarefa:** Quero caçar
-**Recompensas:** Luneta
+**Recompensas:** minecraft:spyglass
 
 ### 2. Caçada: Sirok  (opcional)
 *Mais fácil: depois do Ato 2*
@@ -1569,7 +1569,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Bússola: a recompensa traz uma bússola que aponta direto para o lugar. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar.
 
 **Tarefa:** Pedir a localização
-**Recompensas:** Bússola e coordenadas: Sirok; Balde de Leite
+**Recompensas:** Bússola e coordenadas: Sirok; minecraft:milk_bucket
 
 ### 3. Sirok, a Minhoca de Areia  (chefe, opcional)
 **Depois de:** Caçada: Sirok
@@ -1579,7 +1579,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Pode deixar a Manopla de Sirok, que atira veneno.
 
 **Tarefa:** Derrotar Sirok
-**Recompensas:** 10 níveis de XP; Diamante x2; Fragmentos de Netherita
+**Recompensas:** 10 níveis de XP; minecraft:diamond x2; minecraft:netherite_scrap
 
 ### 4. Caçada: Tongbi  (opcional)
 *Fácil: depois do Ato 2*
@@ -1598,7 +1598,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Bússola: a recompensa traz uma bússola que aponta direto para o lugar. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar.
 
 **Tarefa:** Pedir a localização
-**Recompensas:** Bússola e coordenadas: Tongbi; Poção de Queda Lenta (longa) x2
+**Recompensas:** Bússola e coordenadas: Tongbi; Poção (slow_falling) (longa) x2
 
 ### 5. Tongbi, o Escultor  (chefe, opcional)
 **Depois de:** Caçada: Tongbi
@@ -1608,7 +1608,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Pode deixar o Cajado do Escultor e as roupas do Geomante.
 
 **Tarefa:** Derrotar Tongbi
-**Recompensas:** 10 níveis de XP; Diamante x2; Fragmentos de Netherita
+**Recompensas:** 10 níveis de XP; minecraft:diamond x2; minecraft:netherite_scrap
 
 ### 6. Caçada: O Lich da Noite  (opcional)
 *Médio: depois do Ato 3*
@@ -1627,7 +1627,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Bússola: a recompensa traz uma bússola que aponta direto para o lugar. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar.
 
 **Tarefa:** Pedir a localização
-**Recompensas:** Bússola e coordenadas: O Lich da Noite; Poção de Resistência ao Fogo (longa) x2
+**Recompensas:** Bússola e coordenadas: O Lich da Noite; Poção (fire_resistance) (longa) x2
 
 ### 7. O Lich da Noite  (chefe, opcional)
 **Depois de:** Caçada: O Lich da Noite
@@ -1637,7 +1637,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Pode deixar a Ânima Antiga e diamantes.
 
 **Tarefa:** Derrotar O Lich da Noite
-**Recompensas:** 15 níveis de XP; Diamante x3; Fragmentos de Netherita
+**Recompensas:** 15 níveis de XP; minecraft:diamond x3; minecraft:netherite_scrap
 
 ### 8. Caçada: Skor  (opcional)
 *Médio: depois do Ato 3*
@@ -1656,7 +1656,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Bússola: a recompensa traz uma bússola que aponta direto para o lugar. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar.
 
 **Tarefa:** Pedir a localização
-**Recompensas:** Bússola e coordenadas: Skor; Poção de Cura (forte) x2
+**Recompensas:** Bússola e coordenadas: Skor; Poção (healing) (forte) x2
 
 ### 9. Skor, o Yeti  (chefe, opcional)
 **Depois de:** Caçada: Skor
@@ -1666,7 +1666,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Pode deixar a Manopla de Skor, que congela o alvo e solta espinhos de gelo.
 
 **Tarefa:** Derrotar Skor
-**Recompensas:** 15 níveis de XP; Diamante x3; Fragmentos de Netherita
+**Recompensas:** 15 níveis de XP; minecraft:diamond x3; minecraft:netherite_scrap
 
 ### 10. Caçada: Rosalyne  (opcional)
 *Difícil: depois do Ato 4*
@@ -1693,7 +1693,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Pode deixar a Flor Violeta.
 
 **Tarefa:** Derrotar Rosalyne
-**Recompensas:** 18 níveis de XP; Diamante x3; Fragmentos de Netherita x2
+**Recompensas:** 18 níveis de XP; minecraft:diamond x3; minecraft:netherite_scrap x2
 
 ### 12. Caçada: Ashlord  (opcional)
 *Difícil: depois do Ato 4*
@@ -1712,7 +1712,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Bússola: a recompensa traz uma bússola que aponta direto para o lugar. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar.
 
 **Tarefa:** Pedir a localização
-**Recompensas:** Bússola e coordenadas: Ashlord; Poção de Resistência ao Fogo (longa) x4
+**Recompensas:** Bússola e coordenadas: Ashlord; Poção (fire_resistance) (longa) x4
 
 ### 13. Ashlord, o Dragão Infernal  (chefe, opcional)
 **Depois de:** Caçada: Ashlord
@@ -1722,7 +1722,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Pode deixar ossos de dragão para fabricar uma armadura de ossos de dragão.
 
 **Tarefa:** Derrotar Ashlord
-**Recompensas:** 18 níveis de XP; Diamante x4; Fragmentos de Netherita x2
+**Recompensas:** 18 níveis de XP; minecraft:diamond x4; minecraft:netherite_scrap x2
 
 ### 14. Caçada: O Remanescente Antigo  (opcional)
 *Muito difícil: depois da história*
@@ -1741,7 +1741,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Bússola: a recompensa traz uma bússola que aponta direto para o lugar. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar.
 
 **Tarefa:** Pedir a localização
-**Recompensas:** Bússola e coordenadas: O Remanescente Antigo; Pincel
+**Recompensas:** Bússola e coordenadas: O Remanescente Antigo; minecraft:brush
 
 ### 15. O Remanescente Antigo  (chefe, opcional)
 **Depois de:** Caçada: O Remanescente Antigo
@@ -1751,7 +1751,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Pode deixar a Tempestade de Areia na Garrafa e metal antigo.
 
 **Tarefa:** Derrotar O Remanescente Antigo
-**Recompensas:** 20 níveis de XP; Diamante x4; Fragmentos de Netherita x3
+**Recompensas:** 20 níveis de XP; minecraft:diamond x4; minecraft:netherite_scrap x3
 
 ### 16. Caçada: Maledictus  (opcional)
 *Muito difícil: depois da história*
@@ -1770,7 +1770,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Bússola: a recompensa traz uma bússola que aponta direto para o lugar. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar.
 
 **Tarefa:** Pedir a localização
-**Recompensas:** Bússola e coordenadas: Maledictus; Alavanca; Tocha de Redstone x2
+**Recompensas:** Bússola e coordenadas: Maledictus; minecraft:lever; minecraft:redstone_torch x2
 
 ### 17. Maledictus  (chefe, opcional)
 **Depois de:** Caçada: Maledictus
@@ -1780,7 +1780,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Pode deixar o Lingote de Cursium.
 
 **Tarefa:** Derrotar Maledictus
-**Recompensas:** 20 níveis de XP; Diamante x4; Fragmentos de Netherita x3
+**Recompensas:** 20 níveis de XP; minecraft:diamond x4; minecraft:netherite_scrap x3
 
 ### 18. Caçada: Nerakyss  (opcional)
 *Muito difícil: depois da história*
@@ -1799,7 +1799,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Bússola: a recompensa traz uma bússola que aponta direto para o lugar. Segure na mão e ande para onde a agulha aponta. Ela só funciona no mundo do lugar.
 
 **Tarefa:** Pedir a localização
-**Recompensas:** Bússola e coordenadas: Nerakyss; Poção de Respiração Aquática (longa) x4
+**Recompensas:** Bússola e coordenadas: Nerakyss; Poção (water_breathing) (longa) x4
 
 ### 19. Nerakyss, o Kraken  (chefe, opcional)
 **Depois de:** Caçada: Nerakyss
@@ -1809,7 +1809,7 @@ Onde aparece **[seu nome]**, o jogo coloca o nome do jogador.
 > Pode deixar o Dente do Kraken para fabricar um tridente que puxa os inimigos.
 
 **Tarefa:** Derrotar Nerakyss
-**Recompensas:** 20 níveis de XP; Diamante x4; Fragmentos de Netherita x3
+**Recompensas:** 20 níveis de XP; minecraft:diamond x4; minecraft:netherite_scrap x3
 
 ### 20. Mestre Caçador  (opcional)
 *Todas as feras derrotadas*

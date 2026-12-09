@@ -7,7 +7,8 @@ gerar_missoes.py, então o documento sempre bate com o que está no jogo.
 
 Uso: python3 -B tools/gerar_historia.py [pasta com os .jar dos mods] [pasta assets do Minecraft]
 Os dois argumentos são opcionais e só servem para mostrar o nome dos itens em
-português. Sem eles, os itens aparecem pelo código (ex.: minecraft:bread).
+português. Sem eles, usa as pastas do testes/montar.sh (/tmp/sealcraft-teste); se não
+existirem, os itens aparecem pelo código (ex.: minecraft:bread).
 """
 import glob
 import json
@@ -228,7 +229,12 @@ def secao_npc(saida, titulo, preset, intro):
 
 
 def main():
-    carregar_nomes(*(sys.argv[1:3]))
+    args = sys.argv[1:3]
+    if not args:  # sem argumentos: usa o que o testes/montar.sh baixou, se existir
+        base = os.environ.get("SEALCRAFT_TESTE", "/tmp/sealcraft-teste")
+        if os.path.isdir(os.path.join(base, "mods-todos")):
+            args = [os.path.join(base, "mods-todos"), os.path.join(base, "cliente", "assets")]
+    carregar_nomes(*args)
     saida = [
         "# A história do SealCraft",
         "",
@@ -266,7 +272,7 @@ def main():
               "Clique nele com o botão direito. Ele mostra a fala do ato mais avançado que o jogador já terminou.")
     secao_npc(saida, "Falas do Gabriel, o Guardião dos Dragões", g.gabriel(),
               "Aparece no fim do Ato 2. A fala muda depois de \"Estou pronto\" e depois do primeiro voo.")
-    destino = os.path.join(RAIZ, "HISTORIA.md")
+    destino = os.path.join(RAIZ, "docs", "HISTORIA.md")
     with open(destino, "w", encoding="utf-8") as f:
         f.write("\n".join(saida).rstrip() + "\n")
     print("escrito:", os.path.relpath(destino))

@@ -2,3 +2,4 @@
 !download/*.zip
 *.mrpack
 .DS_Store
+__pycache__/
