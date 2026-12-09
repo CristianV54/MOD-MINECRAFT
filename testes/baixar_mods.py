@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 """Baixa os .jar dos mods listados em pack/mods/*.pw.toml (o mesmo que o CurseForge baixa).
 
-Uso: python3 testes/baixar_mods.py <pasta_destino> <lado: server | client | todos>
+Uso: python3 testes/baixar_mods.py <pasta_do_pack> <pasta_destino> <lado: server | client | todos>
   server  -> mods com side "server" ou "both"  (para o servidor de teste)
   client  -> mods com side "client" ou "both"  (para o jogo de teste)
-  todos   -> todos (usado pela auditoria e pelo gerar_historia, para ler nomes e IDs)
+  todos   -> todos (para ler nomes, IDs e o código dos mods)
 Arquivos que já existem com o hash certo não são baixados de novo. Jars que não estão mais
-no pack são apagados da pasta, para ela ficar igual ao pack.
+no pack são apagados da pasta, para ela ficar igual ao pack (menos os "zz-extra-*.jar", que são
+os jars do seu próprio mod copiados pelo servidor.sh atualizar).
 """
 import glob
 import hashlib
@@ -17,8 +18,7 @@ import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
-RAIZ = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
-UA = {"User-Agent": "sealcraft-teste/1.0"}
+UA = {"User-Agent": "mc-teste/1.0"}
 
 
 def url_de(d):
@@ -45,17 +45,17 @@ def baixar(item):
     return "ok"
 
 
-def main(destino, lado):
+def main(pack, destino, lado):
     os.makedirs(destino, exist_ok=True)
     itens = []
-    for f in sorted(glob.glob(os.path.join(RAIZ, "pack", "mods", "*.pw.toml"))):
+    for f in sorted(glob.glob(os.path.join(pack, "mods", "*.pw.toml"))):
         d = tomllib.load(open(f, "rb"))
         s = d.get("side", "both")
         if lado == "todos" or s in ("both", lado):
             itens.append((d, destino))
     validos = {d["filename"] for d, _ in itens}
     for velho in glob.glob(os.path.join(destino, "*.jar")):
-        if os.path.basename(velho) not in validos:
+        if os.path.basename(velho) not in validos and not os.path.basename(velho).startswith("zz-extra-"):
             os.remove(velho)
     with ThreadPoolExecutor(8) as ex:
         res = list(ex.map(baixar, itens))
@@ -67,4 +67,4 @@ def main(destino, lado):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1], sys.argv[2])
+    main(sys.argv[1], sys.argv[2], sys.argv[3])

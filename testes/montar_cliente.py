@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Monta o Minecraft 1.20.1 + Forge (cliente) numa pasta, sem launcher, e gera o comando para abrir o jogo.
+"""Monta o Minecraft + Forge (cliente) numa pasta, sem launcher, e gera o comando para abrir o jogo.
 
 Uso: python3 testes/montar_cliente.py <pasta_cliente> <versão_mc> <versão_forge>
 Baixa: o JSON e o .jar da versão, as bibliotecas e as texturas (assets; os sons são pulados para
@@ -19,7 +19,7 @@ import uuid
 P, MC, FORGE = sys.argv[1:4]
 JOGO = os.path.join(P, "jogo")
 VFORGE = f"{MC}-forge-{FORGE}"
-UA = {"User-Agent": "sealcraft-teste/1.0"}  # o maven do Forge recusa pedidos sem User-Agent
+UA = {"User-Agent": "mc-teste/1.0"}  # o maven do Forge recusa pedidos sem User-Agent
 
 
 def baixar(url, dst):

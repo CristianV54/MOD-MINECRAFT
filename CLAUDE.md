@@ -22,7 +22,7 @@ missão entrega tem que ser o que o mod pede para jogar.
 | `pack/config/openloader/resources/sealcraft_visual/` | visual do pack (tela inicial etc.) | sim |
 | `pack/config/defaultoptions/` | opções e teclas padrão do jogador | sim |
 | `tools/` | geradores em Python (missões, história, habilidades, tradução, placas, arte) | sim |
-| `testes/` | kit para rodar servidor + jogo de verdade e auditar | sim |
+| `testes/` | kit genérico para rodar servidor + jogo de verdade (serve para qualquer projeto Forge) + auditoria das missões | sim |
 | `arte/` | logo, ícone, skins, capas, prints | sim |
 | `docs/` | `HISTORIA.md` (gerado), `AUDITORIA.md`, `PUBLICACAO.md` (textos do CurseForge/Modrinth) | sim |
 | `download/` | o zip atual + `LEIA-ME.md` (instalação para o jogador) | sim |
@@ -30,8 +30,9 @@ missão entrega tem que ser o que o mod pede para jogar.
 
 O identificador interno é `terras_partidas` (nome antigo). Não renomeie: quebraria mundos salvos.
 
-**Um projeto diferente (outro modpack ou um mod próprio em Java) não entra aqui:** crie outro repositório.
-Um mod de terceiros que vai **entrar no SealCraft** entra só como `.pw.toml` (ver "Adicionar um mod").
+**Este repositório é só do SealCraft.** Outro projeto (outro modpack ou um mod próprio em Java) vive em
+outro repositório e outro chat. O kit `testes/` é genérico: basta copiar a pasta para o outro repositório
+(ver `testes/LEIA-ME.md`, seção "Usar em outro projeto").
 
 ## Fluxo de trabalho de uma mudança
 
@@ -90,13 +91,13 @@ Além do `testes/auditar.py` (IDs, itens, estruturas, dependências), conferir c
 - cada chefe: como invocar/achar, se o jogador recebe o item ou bússola, se a dica bate com o mod;
 - mecânicas que o mod esconde (domar, crescer, recarregar, consertar, durabilidade, mana);
 - textos dizem a verdade sobre o que acontece no jogo, e o que muda num mundo antigo.
-Leia o código/dados do mod (`.jar` em `/tmp/sealcraft-teste/mods-todos`, `javap -c -p` para classes) em vez de supor.
+Leia o código/dados do mod (`.jar` em `/tmp/mc-teste/mods-todos`, `javap -c -p` para classes) em vez de supor.
 
 ## Testar no Minecraft de verdade
 
 Tudo em `testes/LEIA-ME.md`. Resumo:
 ```bash
-bash testes/montar.sh                 # 1ª vez ~15 min (servidor + jogo + mods em /tmp/sealcraft-teste)
+bash testes/montar.sh                 # 1ª vez ~15 min (servidor + jogo + mods em /tmp/mc-teste)
 bash testes/servidor.sh iniciar
 bash testes/servidor.sh cmd "give Jogador minecraft:cod 16"
 bash testes/cliente.sh iniciar        # jogo numa tela virtual, entra como "Jogador"

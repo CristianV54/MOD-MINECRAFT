@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Auditoria automática das missões (sem abrir o jogo).
+"""Auditoria automática das missões do SealCraft (sem abrir o jogo). Só serve para este pack.
 
 Confere, em pack/config/ftbquests/quests: se cada item, ícone, monstro, estrutura, bioma, conquista e
 "locate" citado existe de verdade nos mods (lendo os .jar baixados por testes/montar.sh), se nenhuma
@@ -10,7 +10,7 @@ de jogabilidade descrita no CLAUDE.md.
 """
 import zipfile, glob, re, os, json, sys
 R = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
-BASE = os.environ.get('SEALCRAFT_TESTE', '/tmp/sealcraft-teste')
+BASE = os.environ.get('MC_TESTE', '/tmp/mc-teste')
 jars = set(glob.glob(BASE + '/mods-todos/*.jar')) | set(glob.glob(BASE + '/cliente/versions/1.20.1/1.20.1.jar'))
 if len(jars) < 50:
     sys.exit('Faltam os .jar dos mods: rode antes  bash testes/montar.sh')

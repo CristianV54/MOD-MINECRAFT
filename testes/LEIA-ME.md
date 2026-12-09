@@ -1,25 +1,40 @@
-# Kit de teste do SealCraft
+# Kit de teste do Minecraft (Forge)
 
-Roda o SealCraft de verdade numa máquina Linux sem tela (como as sessões do Claude na nuvem):
-um **servidor Forge** com os mods do pack e o **jogo (cliente)** numa tela virtual, que entra
-sozinho no servidor com o jogador `Jogador`. Serve para testar missões, funções, NPCs e tirar prints.
+Roda o Minecraft de verdade numa máquina Linux sem tela (como as sessões do Claude na nuvem):
+um **servidor Forge** e o **jogo (cliente)** numa tela virtual, que entra sozinho no servidor com o
+jogador `Jogador`. Serve para testar mods, modpacks, funções e NPCs, rodar comandos e tirar prints.
 
-Tudo fica em `/tmp/sealcraft-teste` (uns 2 GB, fora do repositório). Para usar outra pasta:
-`export SEALCRAFT_TESTE=/outra/pasta`.
+Funciona para **qualquer projeto Forge**, não só o SealCraft:
+
+| Projeto | Como o kit acha os mods e a versão |
+|---|---|
+| Modpack do packwiz | lê `pack/pack.toml` (versões) e `pack/mods/*.pw.toml` (baixa os mods); copia `pack/config/` |
+| Mod próprio em Java | copia os `.jar` de `build/libs/` (saída do `./gradlew build`) para o servidor e o jogo |
+| Nenhum dos dois | Minecraft 1.20.1 + Forge 47.4.29 puro (mude com `MC_VERSAO` e `FORGE_VERSAO`) |
+
+Outras pastas: `export MC_PACK=/caminho/do/pack`, `export MC_JARS=/pasta/com/jars`.
+Tudo é instalado em `/tmp/mc-teste` (uns 2 GB, fora do repositório); mude com `export MC_TESTE=/outra/pasta`.
+
+## Usar em outro projeto (outro repositório)
+
+Copie a pasta `testes/` inteira para o outro repositório (o `auditar.py` é só do SealCraft, pode apagar).
+Nada mais é preciso: o `montar.sh` baixa e instala tudo sozinho. Cada sessão nova na nuvem começa
+numa máquina limpa, então a primeira vez em cada sessão leva uns 10-15 minutos (sem ninguém precisar
+pesquisar nada); depois disso é instantâneo.
 
 ## Precisa ter
 
 Java 17+ (`java`), Python 3.11+, `curl`, `Xvfb`, `import` (ImageMagick) e o módulo Python `Xlib`
 (`pip install python-xlib`). Nas sessões na nuvem do Claude tudo isso já vem instalado.
 
-## Montar (uma vez por sessão)
+## Montar
 
 ```bash
 bash testes/montar.sh
 ```
 
-Baixa: os 119 mods (`mods-todos/`, usados pela auditoria e pelo `gerar_historia.py`), instala o
-servidor Forge (`servidor/`) e o jogo (`cliente/`), e copia configs, missões e datapack do repositório.
+Instala o servidor Forge (`servidor/`) e o jogo (`cliente/`), baixa os mods do pack (também em
+`mods-todos/`, para ler nomes, IDs e o código dos mods) e copia configs e jars do projeto.
 Rodar de novo é rápido: só baixa o que mudou.
 
 ## Servidor
@@ -27,16 +42,17 @@ Rodar de novo é rápido: só baixa o que mudou.
 ```bash
 bash testes/servidor.sh iniciar                  # liga (1-3 min) e dá op ao Jogador
 bash testes/servidor.sh cmd "say oi"             # comando no console + resposta
-bash testes/servidor.sh cmd "execute as Jogador at @s run function terras_partidas:ovo/ovo_fogo" 3
+bash testes/servidor.sh cmd "give Jogador minecraft:diamond 5" 3   # 3 = segundos esperando a resposta
 bash testes/servidor.sh log 50
-bash testes/servidor.sh atualizar                # copia de novo o que mudou no repositório
-bash testes/servidor.sh cmd reload               # recarrega o datapack sem reiniciar
+bash testes/servidor.sh atualizar                # copia de novo configs e jars do projeto
+bash testes/servidor.sh cmd reload               # recarrega datapacks sem reiniciar
 bash testes/servidor.sh parar
 bash testes/servidor.sh mundo-novo               # apaga o mundo (servidor parado)
 ```
 
-Missões novas ou alteradas do FTB Quests precisam de `parar` + `iniciar`.
-Muitos comandos precisam de um jogador online (`@p`, `{p}`, `@initiator`): ligue o cliente antes.
+Jar novo do seu mod, configs de mod e missões do FTB Quests precisam de `atualizar` + `parar` + `iniciar`
+(e do cliente também, se o mod tem parte visual).
+Muitos comandos precisam de um jogador online (`@p`, `@s`): ligue o cliente antes.
 
 ## Jogo (cliente)
 
@@ -53,20 +69,17 @@ bash testes/cliente.sh parar
 
 - Dá para clicar e apertar teclas, mas **não dá para jogar de verdade**: o clique direito em NPC
   e em bicho falha quase sempre, e lutar contra chefe não dá.
-- Por isso, para testar um botão de NPC ou uma recompensa, rode **no console o mesmo comando** que
-  o botão ou a missão roda (estão em `tools/gerar_missoes.py`) e confira o efeito com
-  `data get entity ...`, `tag ... list` etc.
-- Cuidado com teste no ar: o jogador "voa" no criativo, e um bicho invocado ao lado cai e morre.
+- Para testar um botão, item ou recompensa, rode **no console o mesmo comando** que ele roda e
+  confira o efeito com `data get entity ...`, `tag ... list` etc.
+- Cuidado com teste no ar: um bicho invocado ao lado do jogador voando cai e morre.
   Faça um chão antes: `execute at Jogador run fill ~-4 ~-1 ~-4 ~4 ~-1 ~4 minecraft:stone`.
 - Acelerar coisas lentas: `gamerule randomTickSpeed 3000` (ovos chocando, plantas), `time set day`.
-- O que só o jogador humano pega: a sensação do combate, a dificuldade, e coisas que dependem do
-  clique (ex.: dar comida na mão de um bicho). Pergunte ao usuário.
+- Ler o código de um mod: o `.jar` está em `/tmp/mc-teste/mods-todos`; `javap -c -p` mostra as classes.
+- O que só o jogador humano pega: a sensação do combate, a dificuldade e o que depende do clique
+  (ex.: dar comida na mão de um bicho). Pergunte ao usuário.
 
-## Auditoria automática
+## Só do SealCraft: auditoria das missões
 
 ```bash
 python3 testes/auditar.py      # tem que terminar com "PROBLEMAS: 0"
 ```
-
-Confere se itens, monstros, estruturas, biomas e conquistas citados nas missões existem nos mods,
-e se o caminho entre as missões está inteiro. A auditoria de **jogabilidade** está no `CLAUDE.md`.

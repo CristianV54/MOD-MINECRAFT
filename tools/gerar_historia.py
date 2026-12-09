@@ -7,7 +7,7 @@ gerar_missoes.py, então o documento sempre bate com o que está no jogo.
 
 Uso: python3 -B tools/gerar_historia.py [pasta com os .jar dos mods] [pasta assets do Minecraft]
 Os dois argumentos são opcionais e só servem para mostrar o nome dos itens em
-português. Sem eles, usa as pastas do testes/montar.sh (/tmp/sealcraft-teste); se não
+português. Sem eles, usa as pastas do testes/montar.sh (/tmp/mc-teste); se não
 existirem, os itens aparecem pelo código (ex.: minecraft:bread).
 """
 import glob
@@ -231,7 +231,7 @@ def secao_npc(saida, titulo, preset, intro):
 def main():
     args = sys.argv[1:3]
     if not args:  # sem argumentos: usa o que o testes/montar.sh baixou, se existir
-        base = os.environ.get("SEALCRAFT_TESTE", "/tmp/sealcraft-teste")
+        base = os.environ.get("MC_TESTE", "/tmp/mc-teste")
         if os.path.isdir(os.path.join(base, "mods-todos")):
             args = [os.path.join(base, "mods-todos"), os.path.join(base, "cliente", "assets")]
     carregar_nomes(*args)
