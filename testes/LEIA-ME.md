@@ -42,6 +42,7 @@ Muitos comandos precisam de um jogador online (`@p`, `{p}`, `@initiator`): ligue
 
 ```bash
 bash testes/cliente.sh iniciar                   # 3-6 min: sem placa de vídeo, o processador desenha a tela
+                                                 # o Jogador entra protegido (Resistência V); tire com: effect clear Jogador
 bash testes/cliente.sh print /tmp/print.png      # print da tela (abra a imagem com a ferramenta Read)
 bash testes/cliente.sh mouse move 800 450 click
 bash testes/cliente.sh mouse tecla e             # abre o inventário

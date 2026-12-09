@@ -13,7 +13,14 @@ case "$1" in
     nohup bash -c "mapfile -t A < '$CLI/cmd.txt'; DISPLAY=$TELA LIBGL_ALWAYS_SOFTWARE=1 \"\${A[@]}\"" \
       > "$CLI/cliente.log" 2>&1 &
     for _ in $(seq 1 120); do
-      grep -q "Jogador joined" "$SERV/teste.log" 2>/dev/null && { echo "Jogador entrou no servidor"; exit 0; }
+      if grep -q "Jogador joined" "$SERV/teste.log" 2>/dev/null; then
+        # protegido para os testes (tire com: effect clear Jogador); renasce na hora se morrer
+        for c in "gamerule doImmediateRespawn true" "effect give Jogador minecraft:resistance 1000000 4 true" \
+                 "effect give Jogador minecraft:fire_resistance 1000000 0 true" "time set day"; do
+          echo "$c" > "$SERV/fifo"; sleep 0.5
+        done
+        echo "Jogador entrou no servidor (protegido: Resistência V e Resistência ao Fogo)"; exit 0
+      fi
       grep -qE 'Crash report|Exception in thread "main"' "$CLI/cliente.log" && { echo "o jogo travou:"; tail -30 "$CLI/cliente.log"; exit 1; }
       sleep 5
     done

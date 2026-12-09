@@ -10,6 +10,7 @@ ou seja, o jogo abre e já entra no servidor de teste com o jogador "Jogador".
 import concurrent.futures as cf
 import json
 import os
+import shutil
 import subprocess
 import sys
 import urllib.request
@@ -94,9 +95,12 @@ for lib in f["libraries"] + v["libraries"]:
         continue
     vistos.add(chave)
     cp.append(os.path.join(P, "libraries", a["path"]))
-cp.append(os.path.join(P, "versions", VFORGE, f"{VFORGE}.jar"))
-if not os.path.exists(cp[-1]):
-    cp[-1] = os.path.join(vdir, f"{MC}.jar")
+# O launcher oficial copia o jar do Minecraft com o nome da versão do Forge. Tem que ser esse nome:
+# o Forge ignora "${version_name}.jar" no classpath (com o nome 1.20.1.jar o jogo trava ao abrir).
+jar_forge = os.path.join(P, "versions", VFORGE, f"{VFORGE}.jar")
+if not os.path.exists(jar_forge):
+    shutil.copy(os.path.join(vdir, f"{MC}.jar"), jar_forge)
+cp.append(jar_forge)
 var = {"natives_directory": os.path.join(P, "natives"), "launcher_name": "x", "launcher_version": "1",
        "classpath": ":".join(cp), "library_directory": os.path.join(P, "libraries"), "classpath_separator": ":",
        "version_name": VFORGE, "auth_player_name": "Jogador", "version_type": "release", "game_directory": JOGO,
